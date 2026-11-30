@@ -83,6 +83,7 @@ body{margin:0;background:#070031}
 .bn-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;min-width:0}
 .bn-item{display:flex;gap:16px;align-items:center;padding:12px 18px 12px 12px;border-radius:18px;background:rgba(255,255,255,0.05);border:1px solid var(--line)}
 .bn-item img{flex:0 0 72px;width:72px;height:72px;object-fit:cover;border-radius:12px}
+.bn-item:not(:has(img)){padding:14px 18px}
 .bn-item-t{font-size:18px;font-weight:700;color:#fff}
 .bn-item-d{font-size:14px;color:var(--muted)}
 .bn-flag{font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--pink)}
@@ -299,15 +300,12 @@ body{margin:0;background:#070031}
 <ul class="bn-list">
 <li class="bn-label" style="color: #FF4FB8; padding: 0 4px">Il tagliere di dicembre</li>
 <li class="bn-item">
-<img src="/_blob/610cc65d4ff46161395d4e6ab089e922" alt="Pollo croccante con salsa gochujang, assaggio del tagliere World Tour" loading="lazy" decoding="async">
 <div style="display: flex; flex-direction: column; gap: 3px; min-width: 0"><span class="bn-flag">Corea</span><span class="bn-item-t">Pollo croccante con salsa gochujang</span><span class="bn-item-d">Tre pezzi, croccanti fuori e succosi dentro.</span></div>
 </li>
 <li class="bn-item">
-<img src="/_blob/0aec7b04b6449163d4470cde51d890b7" alt="Tostones con pico de gallo, assaggio del tagliere World Tour" loading="lazy" decoding="async">
 <div style="display: flex; flex-direction: column; gap: 3px; min-width: 0"><span class="bn-flag">Venezuela</span><span class="bn-item-t">Tostones con pico de gallo</span><span class="bn-item-d">Due tostones di platano verde con pico de gallo fresco.</span></div>
 </li>
 <li class="bn-item">
-<img src="/_blob/fb130c7b5fa8bf3ac9a36808079af0c0" alt="Falafel con hummus, assaggio del tagliere World Tour" loading="lazy" decoding="async">
 <div style="display: flex; flex-direction: column; gap: 3px; min-width: 0"><span class="bn-flag">Medio Oriente</span><span class="bn-item-t">Falafel con hummus</span><span class="bn-item-d">Due falafel con il nostro hummus fatto in casa.</span></div>
 </li>
 <li class="bn-item" style="border: 1px dashed rgba(250,230,9,0.6); background: rgba(250,230,9,0.06)">
