@@ -19,7 +19,7 @@ Repository: `staffquest-cf/keik-sito` (pubblico).
 - Ogni testo nuovo va tradotto in `site-build/dict_all.json` (formato `"testo italiano": ["inglese", "spagnolo", "francese"]`).
 - Se manca un'informazione, chiederla a Elena: mai inventare prezzi, orari, ingredienti.
 - KEIK non è una "bakery" e non fa bubble tea. Il sito accompagna un soft rebrand verso bistrot/ristorante, non bar-pasticceria.
-- Orari: tutti i giorni 10–20, venerdì e sabato fino alle 22. Cucina fino alle 19:30, venerdì e sabato fino alle 21:30.
+- Orari (dal 30/11/2026): da domenica a mercoledì 10–20, giovedì, venerdì e sabato 10–22. Cucina fino alle 19:30, giovedì, venerdì e sabato fino alle 21:30. Giovedì, venerdì e sabato dalle 19:00 c'è il menu cena KEIK by Night. Gli orari sono anche in `site-build/restaurant_ld.json` (Google), in `Contatti.dc.html` (funzione `late`) e in Brady (`brady-keik.txt`, `brady-istruzioni.txt`, risposta di base in `brady.js`).
 - Non scrivere mai "niente coperto" (in futuro potrebbe esserci).
 - Il panino del giorno dopo il Ringraziamento: mai la parola "avanzi".
 - L'asterisco `*` sui piatti = "prodotto surgelato all'origine".
@@ -66,7 +66,7 @@ Repository: `staffquest-cf/keik-sito` (pubblico).
 
 ## Da fare / in sospeso
 
-- Orari speciali 16–22 novembre 2026 (come la settimana 9–15): popup in home e banner in Prenota (funzione `osRows` in `Main.dc.html` e `Prenota.dc.html`) spariscono da soli dopo sabato 21; il Crispy di venerdì 20 è 17–20 (6° elemento `'20:00'` nell'elenco `fridays` di `Eventi.dc.html`). Dopo il 22/11 si può togliere il codice e la riga "ORARI SPECIALI" da `brady/solo-keikit/dati/privato/brady-keik.txt`. Per un avviso futuro basta cambiare le righe di `osRows` (date, testi) e aggiungere le traduzioni. Il prerender imposta `window.__KK_PRERENDER__`: gli avvisi temporanei non finiscono nell'HTML per Google.
+- Orari speciali 16–22 novembre 2026 (come la settimana 9–15): popup in home e banner in Prenota (funzione `osRows` in `Main.dc.html` e `Prenota.dc.html`) spariscono da soli dopo sabato 21; il Crispy di venerdì 20 è 17–20 (6° elemento `'20:00'` nell'elenco `fridays` di `Eventi.dc.html`). Dopo il 22/11 si può togliere il codice (la riga "ORARI SPECIALI" di Brady è già stata tolta il 30/11). Per un avviso futuro basta cambiare le righe di `osRows` (date, testi) e aggiungere le traduzioni. Il prerender imposta `window.__KK_PRERENDER__`: gli avvisi temporanei non finiscono nell'HTML per Google.
 - Eventi: la pagina passa da ottobre a novembre da sola il 1/11; entro inizio dicembre serve la pagina di dicembre, e con lei `brady/sito/dati/eventi.json` di dicembre. Dopo novembre togliere la riga Merenda Social Club dalla home.
 - SSL keik.it (Let's Encrypt con AutoSSL): il certificato attuale scade il 26/11/2026. Il 3/11 è stato tolto dal Zone Editor il record AAAA di keik.it che puntava ancora a Shopify (bloccava il rinnovo e mandava su Shopify chi si collega in IPv6); ora keik.it, www e mail superano il controllo. Sempre il 3/11 cpanel, webmail, ftp, whm, webdisk, cpcalendars, cpcontacts sono stati rimessi su `192.250.229.195` (`app.keik.it` punta ancora a Shopify, lasciato com'è). Verso il 20/11 controllare che il certificato nuovo sia installato (cPanel → SSL/TLS Status).
 - Fra 2–3 settimane dalla migrazione (27/10/2026): togliere il dominio da Shopify, chiudere il piano, cancellare `public_html-backup-2026-10-27` su FastComet.

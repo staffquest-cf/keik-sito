@@ -117,7 +117,7 @@
       const list = events().filter((e) => !gone(e));
       return { reply: list.map((e) => `${e.titolo} · ${e.quando}`).join('\n') || f.unknown, chips: list.filter((e) => e.modulo).slice(0, 2).map((e) => f.book + e.titolo) };
     }
-    if (/orari|hours|horario|horaire|apert|open|abiert|ouvert|chiud|closed/.test(t)) return { reply: 'Aperti 7 giorni su 7: 10–20, venerdì e sabato fino alle 22. Cucina fino alle 19:30, venerdì e sabato fino alle 21:30.' };
+    if (/orari|hours|horario|horaire|apert|open|abiert|ouvert|chiud|closed/.test(t)) return { reply: 'Aperti 7 giorni su 7: 10–20, giovedì, venerdì e sabato fino alle 22. Cucina fino alle 19:30, giovedì, venerdì e sabato fino alle 21:30.' };
     if (/parchegg|parking|aparca|garer|dove|where|d[oó]nde|où|indirizzo|address|direcci|adresse/.test(t)) return { reply: 'Via Canalino 51, Modena, in ZTL. Si parcheggia sui viali entrando da via Saragozza o da via Gallucci, poi pochi minuti a piedi.\nhttps://maps.google.com/?q=Via+Canalino+51+Modena' };
     if (/celiac|cel[ií]ac|coeliac|glutin|gluten/.test(t)) return { reply: 'Abbiamo un menu senza glutine, ma non è adatto ai celiaci: in cucina lavoriamo farine ogni giorno e non possiamo garantire l\'assenza di tracce.' };
     // Saluto di chiusura: il cliente ringrazia o ha finito
