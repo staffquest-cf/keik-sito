@@ -94,7 +94,8 @@ body{margin:0;background:#070031}
 .bn-card-img img{display:block;width:100%;height:230px;object-fit:cover}
 .bn-cut img{object-fit:contain;padding:16px 18px 8px;box-sizing:border-box;filter:drop-shadow(0 10px 18px rgba(0,0,0,0.55)) drop-shadow(0 0 22px rgba(255,170,90,0.28))}
 .bn-cut-burger img{padding:14px 12px 6px 78px}
-.bn-fries{position:absolute;z-index:2;right:12px;bottom:12px;padding:6px 12px;border-radius:999px;background:var(--night);border:1.5px solid var(--pink);color:#fff;font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;box-shadow:0 0 14px rgba(255,79,184,0.45)}
+.bn-fries-banner{display:flex;align-items:center;gap:12px;margin:0 0 22px;padding:14px 20px;border-radius:16px;border:1.5px solid var(--yellow);background:rgba(250,230,9,0.08);box-shadow:0 0 18px rgba(250,230,9,0.18);color:#fff;font-weight:700;font-size:16px;line-height:1.4}
+.bn-fries-banner .bn-dot{flex:none;background:var(--yellow);box-shadow:0 0 8px var(--yellow),0 0 18px var(--yellow)}
 .bn-card-img::after{content:"";position:absolute;left:0;right:0;bottom:0;height:70px;background:linear-gradient(180deg,transparent,var(--panel))}
 .bn-card-b{padding:18px 24px 26px;display:flex;flex-direction:column;gap:8px}
 .bn-card-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
@@ -325,13 +326,14 @@ body{margin:0;background:#070031}
 <h2 id="bn-cena" class="bn-display bn-h2">Burger, burrito e <span class="bn-neon">piatti dal mondo</span></h2>
 <p class="bn-lead">Ogni piatto ti porta in un paese diverso. Burger con carne da 150 g e burrito arrivano con patatine crispy e salsa Keik. Hai voglia di qualcosa di più leggero? Scegli la Tijuana Caesar o Hummus &amp; Falafel. Siete in tanti? Mettete un cesto al centro del tavolo.</p>
 </div>
+<p class="bn-fries-banner"><span class="bn-dot" aria-hidden="true"></span>Tutti i nostri burger e burrito sono accompagnati da patatine crispy</p>
 <div class="bn-grid bn-scroll">
 <article class="bn-card bn-season">
-<div class="bn-card-img bn-cut bn-cut-burger"><span class="bn-badge" aria-label="Burger della stagione">Burger<br>della stagione</span><img src="/_blob/1e4e0139563f965884e0ea3e84251ecf" alt="Il Seoul After Dark: pollo croccante glassato con sesamo, cipollotto, cetriolini e iceberg" loading="lazy" decoding="async"><span class="bn-fries">+ patatine crispy</span></div>
+<div class="bn-card-img bn-cut bn-cut-burger"><span class="bn-badge" aria-label="Burger della stagione">Burger<br>della stagione</span><img src="/_blob/1e4e0139563f965884e0ea3e84251ecf" alt="Il Seoul After Dark: pollo croccante glassato con sesamo, cipollotto, cetriolini e iceberg" loading="lazy" decoding="async"></div>
 <div class="bn-card-b"><div class="bn-card-top"><span class="bn-flag">Corea</span><span class="bn-price">15,90 €</span></div><h3 class="bn-name">Seoul After Dark</h3><p class="bn-desc">Pollo croccante con glassatura YangNyeom dolce e piccante, lattuga iceberg, cetriolini, sesamo tostato, cipollotto e un velo di maionese che smorza il gusto deciso della glassa coreana. Accompagnato da patatine crispy e salsa Keik.</p><button type="button" class="bn-faq-q" onClick="{{toggleYn}}" aria-expanded="{{ynExp}}">Cos’è la glassa YangNyeom? <span aria-hidden="true">{{ynIcon}}</span></button><sc-if value="{{ynOpen}}" hint-placeholder-val="{{ false }}"><p class="bn-faq-a">È la glassa del pollo fritto più amato di Seoul: dolce e piccante, lucida e un po’ appiccicosa. La prepariamo con gochujang (pasta di peperoncino coreana fermentata), soia, miele e aglio, e la passiamo sul pollo appena fritto, così resta croccante.</p></sc-if></div>
 </article>
 <article class="bn-card bn-season">
-<div class="bn-card-img bn-cut bn-cut-burger"><span class="bn-badge" aria-label="Burger della stagione">Burger<br>della stagione</span><img src="/_blob/ebc69d9bb06c876535571445a2400e11" alt="Lo Zermatt: manzo, raclette fusa, cipolla caramellata, speck croccante e senape" loading="lazy" decoding="async"><span class="bn-fries">+ patatine crispy</span></div>
+<div class="bn-card-img bn-cut bn-cut-burger"><span class="bn-badge" aria-label="Burger della stagione">Burger<br>della stagione</span><img src="/_blob/ebc69d9bb06c876535571445a2400e11" alt="Lo Zermatt: manzo, raclette fusa, cipolla caramellata, speck croccante e senape" loading="lazy" decoding="async"></div>
 <div class="bn-card-b"><div class="bn-card-top"><span class="bn-flag">Svizzera · d’inverno</span><span class="bn-price">16,90 €</span></div><h3 class="bn-name">Zermatt</h3><p class="bn-desc">Manzo, raclette fusa, cipolla caramellata, speck croccante e senape dolce. Accompagnato da patatine crispy e salsa Keik.</p></div>
 </article>
 <article class="bn-card">
