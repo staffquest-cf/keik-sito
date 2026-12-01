@@ -10104,11 +10104,6 @@
   "Un aperitivo venezolano, galletas de Navidad para decorar en inglés, pintura sobre lienzo y la fiesta de los suéteres feos. Las plazas son pocas: mira el panel y reserva la tuya.",
   "Un apéritif vénézuélien, des biscuits de Noël à décorer en anglais, de la peinture sur toile et la fête des pulls moches. Les places sont rares : regardez le tableau et réservez la vôtre."
  ],
- "Un biscotto di pan di zenzero decorato da Babbo Natale, davanti alle luci dell’albero": [
-  "A gingerbread cookie decorated as Santa Claus, in front of the Christmas tree lights",
-  "Una galleta de jengibre decorada como Papá Noel, delante de las luces del árbol",
-  "Un biscuit en pain d’épices décoré en Père Noël, devant les lumières du sapin"
- ],
  "Una ragazza dipinge una luna sul mare su una tela, durante un aperitivo creativo": [
   "A young woman paints a moon over the sea on canvas, during a creative aperitivo",
   "Una chica pinta una luna sobre el mar en un lienzo, durante un aperitivo creativo",
@@ -10193,5 +10188,10 @@
   "Caracas at sunset: the city lights below El Ávila mountain",
   "Caracas al atardecer: las luces de la ciudad bajo el Ávila",
   "Caracas au coucher du soleil : les lumières de la ville sous la montagne de l’Ávila"
+ ],
+ "Lo staff di KEIK festeggia il Natale in sala, tra maglioni di Natale, cappelli da Babbo Natale e decorazioni": [
+  "The KEIK team celebrating Christmas in the dining room, with Christmas sweaters, Santa hats and decorations",
+  "El equipo de KEIK celebra la Navidad en la sala, con suéteres navideños, gorros de Papá Noel y adornos",
+  "L’équipe de KEIK fête Noël en salle, entre pulls de Noël, bonnets de Père Noël et décorations"
  ]
 }

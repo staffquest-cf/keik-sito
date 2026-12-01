@@ -28,6 +28,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 .e-final{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:40px;align-items:center}
 .e-drink{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,480px);gap:56px;align-items:center}
 @media (min-width:961px){img.e-tall{height:360px !important}}
+@media (max-width:960px){img.e-heroimg{height:auto !important;aspect-ratio:4/3}}
 .e-nav{display:flex}
 .e-sticky{display:none}
 .e-pick{transition:background-color .2s ease,border-color .2s ease}
@@ -86,7 +87,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 </div>
 </div>
 <div style="position: relative; min-width: 0">
-<img src="{{heroImg}}" alt="{{heroAlt}}" style="display: block; width: 100%; height: 420px; object-fit: cover; object-position: {{heroPos}}; border-radius: 28px">
+<img src="{{heroImg}}" alt="{{heroAlt}}" class="e-heroimg" style="display: block; width: 100%; height: 420px; object-fit: cover; object-position: {{heroPos}}; border-radius: 28px">
 <div style="position: absolute; right: -14px; top: 24px; background: #FAE609; color: #1E0623; border-radius: 14px; padding: 10px 14px; box-shadow: 0 16px 36px rgba(0,0,0,0.35); display: flex; flex-direction: column; gap: 2px; transform: rotate(3deg)">
 <span style="font-family: 'Space Mono', monospace; font-size: 10px; letter-spacing: 0.14em">PROSSIMO IMBARCO</span>
 <span style="font-family: 'Big Shoulders Display', sans-serif; font-weight: 800; font-size: 23px">{{nextLabel}}</span>
@@ -398,9 +399,9 @@ class Component extends DCLogic {
       { code: 'USA', name: 'Stati Uniti', text: 'Il Crispy Friday con le patatine dal mondo, l’Aperitivo in lingua, il Friendsgiving a tema Friends e il panino del giorno dopo.' }
     ];
     const past = pastAll.slice(-4);
-    const heroImg = '/_blob/6b7560ff3dc28d958cb6cc9c13dce706';
-    const heroAlt = 'Un biscotto di pan di zenzero decorato da Babbo Natale, davanti alle luci dell’albero';
-    const heroPos = 'center 50%';
+    const heroImg = '/_blob/a6acf013bd9da3b321be5a4736ef8598';
+    const heroAlt = 'Lo staff di KEIK festeggia il Natale in sala, tra maglioni di Natale, cappelli da Babbo Natale e decorazioni';
+    const heroPos = 'center 40%';
     const kps = this.state || {};
     const wdIt = { MER: 'Mer', SAB: 'Sab', DOM: 'Dom', LUN: 'Lun', MAR: 'Mar', GIO: 'Gio', VEN: 'Ven' };
     const monIt = { OTT: 'ottobre', NOV: 'novembre', DIC: 'dicembre' };
