@@ -10244,16 +10244,6 @@
   "Decoramos juntos las galletas de Navidad, y en la mesa se habla solo inglés: una forma divertida de practicar el idioma con las manos en el glaseado. Lo organizamos con Wonder English.",
   "On décore ensemble les biscuits de Noël, et à table on ne parle qu’anglais : une façon amusante de pratiquer la langue, les mains dans le glaçage. On l’organise avec Wonder English."
  ],
- "Si prenota direttamente con Wonder English: orario e dettagli li danno loro": [
-  "Booked directly with Wonder English: they’ll give you the time and details",
-  "Se reserva directamente con Wonder English: ellos te dan el horario y los detalles",
-  "Se réserve directement auprès de Wonder English : ils vous donnent l’horaire et les détails"
- ],
- "Il Cookie Lab si prenota direttamente con Wonder English: sono loro a darti l’orario e tutti i dettagli. Se ti servono i loro contatti, scrivici su WhatsApp.": [
-  "The Cookie Lab is booked directly with Wonder English: they’ll give you the time and all the details. If you need their contact details, message us on WhatsApp.",
-  "El Cookie Lab se reserva directamente con Wonder English: ellos te dan el horario y todos los detalles. Si necesitas sus contactos, escríbenos por WhatsApp.",
-  "Le Cookie Lab se réserve directement auprès de Wonder English : ce sont eux qui vous donnent l’horaire et tous les détails. Si vous avez besoin de leurs coordonnées, écrivez-nous sur WhatsApp."
- ],
  "Aperitivo e cena in centro a Modena · KEIK by Night": [
   "Aperitivo and dinner in central Modena · KEIK by Night",
   "Aperitivo y cena en el centro de Módena · KEIK by Night",
@@ -11058,5 +11048,20 @@
   "Gochujang crispy chicken",
   "Pollo crujiente gochujang",
   "Poulet croustillant gochujang"
+ ],
+ "Si prenota direttamente con Wonder English, con il loro modulo": [
+  "Booked directly with Wonder English, using their form",
+  "Se reserva directamente con Wonder English, con su formulario",
+  "Se réserve directement auprès de Wonder English, avec leur formulaire"
+ ],
+ "Il Cookie Lab si prenota direttamente con Wonder English, con il loro modulo: orario e dettagli li trovi lì. Per altre domande scrivici su WhatsApp.": [
+  "The Cookie Lab is booked directly with Wonder English, using their form: you’ll find the time and details there. For any other questions, message us on WhatsApp.",
+  "El Cookie Lab se reserva directamente con Wonder English, con su formulario: ahí encuentras el horario y los detalles. Para otras preguntas, escríbenos por WhatsApp.",
+  "Le Cookie Lab se réserve directement auprès de Wonder English, avec leur formulaire : vous y trouverez l’horaire et les détails. Pour toute autre question, écrivez-nous sur WhatsApp."
+ ],
+ "Prenota con Wonder English": [
+  "Book with Wonder English",
+  "Reserva con Wonder English",
+  "Réserver avec Wonder English"
  ]
 }

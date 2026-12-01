@@ -161,7 +161,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <p style="margin: 0; padding: 24px 24px 16px; font-size: 16px; line-height: 1.55; color: #3B0B40">{{cur.info}}</p>
 <div style="display: flex; flex-wrap: wrap; gap: 10px; padding: 0 24px 24px">
 <sc-for list="{{cur.book}}" as="b" hint-placeholder-count="1">
-<a href="{{b.href}}" style="display: inline-flex; align-items: center; justify-content: center; flex: 1 1 200px; min-height: 52px; padding: 0 20px; border-radius: 14px; border: 1.5px solid #91007D; background: {{b.bg}}; color: {{b.fg}}; text-decoration: none; font-weight: 600; font-size: 16px">{{b.label}}</a>
+<a href="{{b.href}}" target="{{b.target}}" rel="noopener" style="display: inline-flex; align-items: center; justify-content: center; flex: 1 1 200px; min-height: 52px; padding: 0 20px; border-radius: 14px; border: 1.5px solid #91007D; background: {{b.bg}}; color: {{b.fg}}; text-decoration: none; font-weight: 600; font-size: 16px">{{b.label}}</a>
 </sc-for>
 </div>
 </sc-if>
@@ -345,6 +345,8 @@ class Component extends DCLogic {
     const endOf = (d) => new Date(d + 'T23:59:59+01:00').getTime();
     // Moduli Pienissimo dedicati agli eventi (prenotabili solo nel giorno dell'evento)
     const FORM_CARACAS = 'https://forms.pienissimo.pro/?hashform=pw2h42fpguiftebdugzkzw6g3ce2zowg&id=L3CL2J';
+    // Modulo di prenotazione del Cookie Lab (Google Moduli di Wonder English): si apre come link, non dentro la pagina
+    const FORM_COOKIE = 'https://docs.google.com/forms/d/e/1FAIpQLSeATFilwI9ZZ6I_QciuPc4t2vP5VjP2yZAb2_PXOQ5a_V7vkw/viewform';
     const FORM_SWEATER = 'https://forms.pienissimo.pro/?hashform=pw2h42fpguiftebdugzkzw6g3ce2zowg&id=omHSVS';
     const pc = 'https://wa.me/393465829849?text=' + encodeURIComponent('Ciao! Vorrei prenotare l’Aperitivo creativo da KEIK di giovedì 17 dicembre');
     const data = [
@@ -354,10 +356,10 @@ class Component extends DCLogic {
         img: '/_blob/5b0990180551ecfbf12c456d32b1f607', alt: 'Caracas al tramonto: le luci della città sotto la montagna dell’Ávila', pos: 'center 58%', cta: 'Prenota il tavolo', form: FORM_CARACAS, close: '2026-12-12', msg: 'Ciao KEIK! Vorrei prenotare un tavolo per il Natale di Caracas di sabato 12 dicembre' },
       { date: '2026-12-14', dow: 'LUN', day: '14', mon: 'DIC', title: 'Cookie Lab in English', short: 'Con Wonder English · biscotti di Natale in inglese', tag: 'LABORATORIO · CON WONDER ENGLISH', when: 'LUNEDÌ 14 DICEMBRE · CON WONDER ENGLISH',
         text: 'Decoriamo insieme i biscotti di Natale, e al tavolo si parla solo inglese: un modo divertente per allenare la lingua con le mani nella glassa. Lo organizziamo con Wonder English.',
-        facts: ['Decorazione dei biscotti di Natale', 'Tutto in inglese, per allenare la lingua giocando', 'Si prenota direttamente con Wonder English: orario e dettagli li danno loro'],
+        facts: ['Decorazione dei biscotti di Natale', 'Tutto in inglese, per allenare la lingua giocando', 'Si prenota direttamente con Wonder English, con il loro modulo'],
         img: '/_blob/2b2247c3a4c59d94cf6129ab40af0927', alt: 'Biscotti di Natale decorati con la glassa: omini di pan di zenzero, bastoncino di zucchero, alberello e pupazzo di neve', pos: 'center', cta: 'Come prenotare', noForm: true,
-        info: 'Il Cookie Lab si prenota direttamente con Wonder English: sono loro a darti l’orario e tutti i dettagli. Se ti servono i loro contatti, scrivici su WhatsApp.',
-        book: [{ href: wa('Ciao KEIK! Vorrei i contatti di Wonder English per il Cookie Lab in English di lunedì 14 dicembre'), label: 'Scrivici su WhatsApp' }], msg: 'Ciao KEIK! Vorrei i contatti di Wonder English per il Cookie Lab in English di lunedì 14 dicembre' },
+        info: 'Il Cookie Lab si prenota direttamente con Wonder English, con il loro modulo: orario e dettagli li trovi lì. Per altre domande scrivici su WhatsApp.',
+        book: [{ href: FORM_COOKIE, label: 'Prenota con Wonder English' }, { href: wa('Ciao KEIK! Vorrei informazioni sul Cookie Lab in English di lunedì 14 dicembre'), label: 'Domande? Scrivici' }], msg: 'Ciao KEIK! Vorrei informazioni sul Cookie Lab in English di lunedì 14 dicembre' },
       { date: '2026-12-17', dow: 'GIO', day: '17', mon: 'DIC', title: 'Aperitivo creativo', short: '18:30 – 20:30 · pittura su tela e DJ set', tag: 'CON PENSIERI A COLORI · EDIZIONE NATALIZIA', when: 'GIOVEDÌ 17 DICEMBRE · 18:30 – 20:30',
         text: 'Con Pensieri a Colori, un momento per rallentare tra arte e convivialità: aperitivo, pittura su tela e DJ set, nella sua edizione di Natale.',
         facts: ['Aperitivo, pittura su tela e DJ set', '35 € a persona, kit incluso: tela, colori e pennelli', 'Per maggiorenni · posti limitati', 'Prenotazione obbligatoria al 346 5829849'],
@@ -387,7 +389,7 @@ class Component extends DCLogic {
     const cur = Object.assign({ fit: 'cover', fitBg: 'transparent', imgCls: '', info: '', book: [] }, c, { facts: c.facts.map((t) => ({ t: t })), wa: wa(c.msg), isOpen: evOpen, isClosed: !c.noForm && !evOpen, isInfo: !!c.noForm, hasForm: !c.noForm, form: c.form || '', openLabel: c.noForm ? c.cta : 'Prenota il tuo posto', cta: c.noForm || evOpen ? c.cta : 'Prenotazioni chiuse: scrivici' });
     // Evento senza modulo già passato: niente "tienimi un posto", solo un contatto per sapere quando torna
     if (c.noForm && isPast(c)) Object.assign(cur, { cta: 'Già partito: scrivici', openLabel: 'Già partito: scrivici', info: 'Questo evento è già partito. Scrivici su WhatsApp per sapere quando torna.', book: [{ href: wa('Ciao KEIK! Vorrei sapere quando torna ' + c.title), label: 'Scrivici su WhatsApp' }] });
-    cur.book = (cur.book || []).map((b, i) => ({ href: b.href, label: b.label, bg: i === 0 ? '#91007D' : '#FFFFFF', fg: i === 0 ? '#FFFFFF' : '#91007D' }));
+    cur.book = (cur.book || []).map((b, i) => ({ href: b.href, target: /^https:/.test(b.href) ? '_blank' : '_self', label: b.label, bg: i === 0 ? '#91007D' : '#FFFFFF', fg: i === 0 ? '#FFFFFF' : '#91007D' }));
     const pastAll = [
       { code: 'MEX', name: 'Messico', text: 'All you can nachos, Colora il tuo vaso, Aperitivo in lingua e il torneo di Throw Throw Burrito.' },
       { code: 'KOR', name: 'Corea', text: 'La serie di aperitivi coreani, con piatti e drink a tema.' },
