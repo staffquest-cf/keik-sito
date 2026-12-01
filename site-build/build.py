@@ -14,11 +14,14 @@ PAGES = {
     'Vegano': 'vegano-senza-glutine', 'ChiSiamo': 'chi-siamo', 'Eventi': 'eventi', 'Menu': 'menu',
     'Aziende': 'aziende', 'BuoniRegalo': 'buoni-regalo', 'LavoraConNoi': 'lavora-con-noi',
     'Contatti': 'contatti', 'Prenota': 'prenota', 'FAQ': 'faq', '404': '404',
-    'EventiOttobre': 'eventi-ottobre',
+    'EventiOttobre': 'eventi-ottobre', 'EventiNovembre': 'eventi-novembre',
     'Passaporto': 'passaporto-del-gusto',
 }
-# Cambio mese automatico della pagina Eventi: fino a questa data si vede eventi-ottobre.html
-EV_SWITCH = '2026-11-01T00:00:00+01:00'
+# Cambio mese automatico della pagina Eventi: fino a EV_SWITCH eventi.html rimanda all'archivio del mese prima (EV_PREV)
+EV_SWITCH = '2026-12-01T00:00:00+01:00'
+EV_PREV = 'eventi-novembre'
+# Archivi dei mesi passati (noindex, canonical verso eventi.html): da questa data rimandano a eventi.html
+EV_ARCHIVI = {'eventi-ottobre': '2026-11-01T00:00:00+01:00', 'eventi-novembre': EV_SWITCH}
 
 if os.path.exists(OUT):
     shutil.rmtree(OUT)
@@ -89,9 +92,9 @@ def build(name, slug, override=None):
         head_extra = ("<script>(function(){var p=location.pathname.split('/');"
                       "if(/github\\.io$/.test(location.hostname)&&p.length>2&&p[1]){document.write('<base href=\"/'+p[1]+'/\">');}})();</script>\n")
     if slug == 'eventi':
-        head_extra += ("<script>if(!navigator.webdriver&&Date.now()<Date.parse('" + EV_SWITCH + "'))location.replace('eventi-ottobre.html'+location.search+location.hash);</script>\n")
-    if slug == 'eventi-ottobre':
-        head_extra += ("<script>if(!navigator.webdriver&&Date.now()>=Date.parse('" + EV_SWITCH + "'))location.replace('eventi.html'+location.search+location.hash);</script>\n")
+        head_extra += ("<script>if(!navigator.webdriver&&Date.now()<Date.parse('" + EV_SWITCH + "'))location.replace('" + EV_PREV + ".html'+location.search+location.hash);</script>\n")
+    if slug in EV_ARCHIVI:
+        head_extra += ("<script>if(!navigator.webdriver&&Date.now()>=Date.parse('" + EV_ARCHIVI[slug] + "'))location.replace('eventi.html'+location.search+location.hash);</script>\n")
     if slug == 'menu-tavolo':
         _tm = json.load(open(SCR + '/site-build/tavolo_meta.json', encoding='utf-8'))
         title = _tm['title']
@@ -111,7 +114,7 @@ def build(name, slug, override=None):
               '<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n'
               '<meta name="twitter:card" content="summary_large_image">\n')
     # Indirizzo ufficiale di ogni pagina (evita doppioni come / e /index.html)
-    if slug not in ('404', 'menu-tavolo', 'eventi-ottobre'):
+    if slug not in ('404', 'menu-tavolo') and slug not in EV_ARCHIVI:
         OG += '<link rel="canonical" href="' + SITE + ('/' if slug == 'index' else '/' + slug + '.html') + '">\n'
     # Scheda "organizzazione" per Google e assistenti IA (solo home)
     if slug == 'index':
@@ -127,7 +130,7 @@ def build(name, slug, override=None):
                  'inLanguage': 'it', 'publisher': {'@id': SITE + '/#organization'}}
         OG += '<script type="application/ld+json">' + json.dumps(_site, ensure_ascii=False) + '</script>\n'
     # Scheda "pagina" con la data di aggiornamento (le IA preferiscono contenuti datati): ogni pagina pubblica, data della costruzione
-    if slug not in ('404', 'menu-tavolo', 'eventi-ottobre'):
+    if slug not in ('404', 'menu-tavolo') and slug not in EV_ARCHIVI:
         _u = SITE + ('/' if slug == 'index' else '/' + slug + '.html')
         _wp = {'@context': 'https://schema.org', '@type': 'WebPage', '@id': _u + '#webpage', 'url': _u, 'name': __import__('html').unescape(re.sub(r'<[^>]+>', '', title)).strip(),
                'inLanguage': 'it', 'isPartOf': {'@id': SITE + '/#website'}, 'about': {'@id': SITE + '/#restaurant'},
@@ -158,7 +161,7 @@ def build(name, slug, override=None):
                'fbq("init",PX);fbq("track","PageView");}'
                'if(ok(window.__kkConsent))go();document.addEventListener("kk-consent",function(e){if(ok(e.detail))go();});})();</script>\n')
     # B6: menu al tavolo (QR) mai indicizzato, canonical verso menu.html (anche su FastComet)
-    if slug == 'eventi-ottobre':
+    if slug in EV_ARCHIVI:
         ROBOTS = '<meta name="robots" content="noindex, follow">\n<link rel="canonical" href="' + SITE + '/eventi.html">\n'
     if slug == 'menu-tavolo':
         ROBOTS = '<meta name="robots" content="noindex, follow">\n<link rel="canonical" href="' + SITE + '/menu.html">\n'
