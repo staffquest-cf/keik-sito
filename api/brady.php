@@ -17,7 +17,7 @@ header('Referrer-Policy: same-origin');
 
 date_default_timezone_set('Europe/Rome');
 
-const IDS_PRENOTABILI = ['crispy', 'lingua', 'friendsgiving', 'panino', 'festa', 'tavolo'];
+// Eventi prenotabili dalla carta d'imbarco: si calcolano da dati/eventi.json (quelli con "modulo"), più festa e tavolo
 
 function rispondi(int $status, array $dati): void {
     http_response_code($status);
@@ -105,6 +105,12 @@ $gusti = json_decode((string)@file_get_contents($base . '/privato/crispy-gusti.j
 $keik = (string)@file_get_contents($base . '/privato/brady-keik.txt');
 $istruzioni = (string)@file_get_contents($base . '/privato/brady-istruzioni.txt');
 if ($istruzioni === '' || !$eventi) rispondi(500, ['ok' => false, 'error' => 'dati']);
+$IDS_PRENOTABILI = [];
+foreach (($eventi['eventi'] ?? []) as $e) {
+    if (!empty($e['modulo']) && !empty($e['id'])) $IDS_PRENOTABILI[] = (string)$e['id'];
+}
+$IDS_PRENOTABILI[] = 'festa';
+$IDS_PRENOTABILI[] = 'tavolo';
 
 $GIORNI = ['domenica', 'lunedì', 'martedì', 'mercoledì', 'giovedì', 'venerdì', 'sabato'];
 $MESI = ['', 'gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre'];
@@ -124,7 +130,7 @@ foreach (($eventi['eventi'] ?? []) as $e) {
     if (!empty($e['stato'])) $r .= '  Stato: ' . $e['stato'] . "\n";
     $r .= '  ' . $e['descrizione'] . "\n";
     foreach (($e['dettagli'] ?? []) as $d) $r .= '  · ' . $d . "\n";
-    $r .= '  Prenotazione: ' . (!empty($e['modulo']) ? 'con il modulo online (pulsante sulla carta d\'imbarco) oppure su WhatsApp' : 'non si prenota') . "\n";
+    $r .= '  Prenotazione: ' . (!empty($e['modulo']) ? 'con il modulo online (pulsante sulla carta d\'imbarco) oppure su WhatsApp' : (string)($e['prenotazione'] ?? 'non si prenota')) . "\n";
     $righe[] = $r;
 }
 if (!empty($eventi['feste_private'])) {
@@ -143,7 +149,7 @@ $sistema = strtr($istruzioni, [
     '{{EVENTI}}' => implode("\n", $righe),
     '{{GUSTI}}' => $svelati ? implode("\n", $svelati) : 'Nessuno ancora: il prossimo si svela il mercoledì prima del venerdì, alle 10.',
     '{{KEIK}}' => $keik,
-    '{{IDS}}' => implode('|', IDS_PRENOTABILI),
+    '{{IDS}}' => implode('|', $IDS_PRENOTABILI),
 ]);
 
 // Lingua in cui sta scrivendo il cliente (la stima la pagina): indicazione esplicita, fuori dalla parte in cache
@@ -168,7 +174,7 @@ $corpo = [
                 'booking' => [
                     'type' => ['object', 'null'],
                     'properties' => [
-                        'event' => ['type' => 'string', 'enum' => IDS_PRENOTABILI],
+                        'event' => ['type' => 'string', 'enum' => $IDS_PRENOTABILI],
                         'date' => ['type' => ['string', 'null'], 'description' => 'AAAA-MM-GG, solo se detta dal cliente'],
                         'turno' => ['type' => ['string', 'null'], 'description' => 'HH:MM, solo se detto dal cliente'],
                         'persone' => ['type' => ['integer', 'null'], 'description' => 'Solo se detto dal cliente'],
@@ -225,7 +231,7 @@ if (!is_array($json) || !is_string($json['reply'] ?? null) || trim($json['reply'
 }
 
 $booking = null;
-if (is_array($json['booking'] ?? null) && in_array($json['booking']['event'] ?? '', IDS_PRENOTABILI, true)) {
+if (is_array($json['booking'] ?? null) && in_array($json['booking']['event'] ?? '', $IDS_PRENOTABILI, true)) {
     $b = $json['booking'];
     $booking = [
         'event' => $b['event'],

@@ -32,7 +32,7 @@
       thinking: 'Il capitano controlla la rotta…', pass: "Carta d'imbarco", data: 'Data', turno: 'Turno', persone: 'Persone',
       form: 'Prenota il tuo posto', wa: 'Scrivi su WhatsApp', table: 'Prenota un tavolo',
       note: 'Il posto è confermato quando ricevi la conferma di KEIK.', all: "Cosa c'è questo mese?", party: 'Voglio fare una festa', book: 'Prenota ', tableQ: 'Prenota un tavolo', hoursQ: 'Orari e cena',
-      which: 'Volentieri. Per quale evento?', gift: 'La gift card del Black Friday non si prenota: si compra in cassa il 26 e 27 novembre, fino a esaurimento.',
+      which: 'Volentieri. Per quale evento?', gift: 'I buoni regalo KEIK non si prenotano: li trovi online nella pagina Buoni regalo del sito, oppure in cassa da noi.',
       ticket: "Ecco la carta d'imbarco: il pulsante ti porta al modulo giusto. Se preferisci, c'è anche WhatsApp.",
       unknown: `Questa preferisco chiederla allo staff, così non ti racconto rotte inventate. Scrivi su WhatsApp al ${WA_SHOW}.`,
       busy: 'Tanti passeggeri al gate in questo momento: ti rispondo con le informazioni di base.', gone: 'già partito', send: 'Invia', ph: 'Scrivi a Brady…'
@@ -42,7 +42,7 @@
       thinking: 'The captain is checking the route…', pass: 'Boarding pass', data: 'Date', turno: 'Seating', persone: 'Guests',
       form: 'Book your seat', wa: 'Message on WhatsApp', table: 'Book a table',
       note: 'Your seat is confirmed once KEIK confirms it.', all: "What's on this month?", party: 'Private party', book: 'Book ', tableQ: 'Book a table', hoursQ: 'Opening hours',
-      which: 'Happy to. Which event?', gift: "The Black Friday gift card can't be booked: you buy it at the till on 26 and 27 November, while they last.",
+      which: 'Happy to. Which event?', gift: "KEIK gift cards don't need booking: you'll find them online on the Gift cards page of our website, or at the till.",
       ticket: "Here's your boarding pass: the button takes you to the right booking form. WhatsApp works too.",
       unknown: `I'd rather ask the staff than make up a route. Message them on WhatsApp at ${WA_SHOW}.`,
       busy: "Busy gate right now: here's the basic information.", gone: 'departed', send: 'Send', ph: 'Message Brady…'
@@ -52,7 +52,7 @@
       thinking: 'El capitán está revisando la ruta…', pass: 'Tarjeta de embarque', data: 'Fecha', turno: 'Turno', persone: 'Personas',
       form: 'Reserva tu plaza', wa: 'Escribir por WhatsApp', table: 'Reservar mesa',
       note: 'Tu plaza está confirmada cuando KEIK te la confirma.', all: '¿Qué hay este mes?', party: 'Fiesta privada', book: 'Reservar ', tableQ: 'Reservar una mesa', hoursQ: 'Horarios y cena',
-      which: 'Claro. ¿Para qué evento?', gift: 'La gift card del Black Friday no se reserva: se compra en caja el 26 y 27 de noviembre, hasta agotar existencias.',
+      which: 'Claro. ¿Para qué evento?', gift: 'Los vales regalo de KEIK no se reservan: los encuentras online en la página de vales regalo de la web, o en caja.',
       ticket: 'Aquí tienes tu tarjeta de embarque: el botón te lleva al formulario correcto. También puedes usar WhatsApp.',
       unknown: `Prefiero preguntárselo al equipo antes que inventar una ruta. Escríbeles por WhatsApp al ${WA_SHOW}.`,
       busy: 'Mucha gente en la puerta ahora mismo: te respondo con la información básica.', gone: 'salido', send: 'Enviar', ph: 'Escribe a Brady…'
@@ -62,7 +62,7 @@
       thinking: 'Le capitaine vérifie la route…', pass: "Carte d'embarquement", data: 'Date', turno: 'Service', persone: 'Personnes',
       form: 'Réserver ma place', wa: 'Écrire sur WhatsApp', table: 'Réserver une table',
       note: 'Votre place est confirmée quand KEIK vous la confirme.', all: 'Quoi de neuf ce mois-ci ?', party: 'Fête privée', book: 'Réserver ', tableQ: 'Réserver une table', hoursQ: 'Horaires et dîner',
-      which: 'Avec plaisir. Pour quel événement ?', gift: "La gift card du Black Friday ne se réserve pas : elle s'achète en caisse les 26 et 27 novembre, dans la limite des stocks.",
+      which: 'Avec plaisir. Pour quel événement ?', gift: "Les cartes cadeaux KEIK ne se réservent pas : vous les trouvez en ligne sur la page Cartes cadeaux du site, ou en caisse.",
       ticket: "Voici votre carte d'embarquement : le bouton mène au bon formulaire. WhatsApp marche aussi.",
       unknown: `Je préfère demander à l'équipe plutôt qu'inventer une route. Écrivez-leur sur WhatsApp au ${WA_SHOW}.`,
       busy: "Beaucoup de monde à la porte : voici les informations de base.", gone: 'parti', send: 'Envoyer', ph: 'Écrire à Brady…'
@@ -90,11 +90,12 @@
   }
   function pickEvent(t) {
     return (
-      /friendsgiving|thanksgiving|ringraziamento|acci[oó]n de gracias|friends/.test(t) ? 'friendsgiving' :
-      /crispy|patatin|fries|papas|patatas|frites/.test(t) ? 'crispy' :
-      /lingua|language|idioma|langue|spagnol|spanish|español|intercambio|exchange|karaoke/.test(t) ? 'lingua' :
-      /gift|regal|tarjeta|carte cadeau|black friday/.test(t) ? 'giftcard' :
-      /panino|sandwich|bocadillo|moist maker|giorno dopo|day after/.test(t) ? 'panino' :
+      /sweater|maglion|su[eé]ter|jersey|\bpull/.test(t) ? 'uglysweater' :
+      /cookie|biscott|galleta|biscuit/.test(t) ? 'cookielab' :
+      /creativ|pittur|paint|pintur|peintur|\btela\b|canvas|toile|pensieri a colori/.test(t) ? 'creativo' :
+      /ponche|zabaione|eggnog|lait de poule|drink del mese|drink of the month|bebida del mes|boisson du mois/.test(t) ? 'ponche' :
+      /caracas|venezuel|pan de jam|gaita/.test(t) ? 'caracas' :
+      /gift|regal|tarjeta|carte cadeau|buono|voucher/.test(t) ? 'giftcard' :
       /festa|compleann|party|birthday|cumplea|fiesta|f[eê]te|anniversaire|laurea/.test(t) ? 'festa' : null);
   }
   function localAnswer(text, lang) {
@@ -104,6 +105,8 @@
     const ev = pick && byId(pick);
     if (wantsBook) {
       if (pick === 'giftcard') return { reply: f.gift };
+      // Eventi senza modulo online (es. si prenota al telefono o su WhatsApp): le istruzioni sono nei dettagli
+      if (ev && !ev.modulo && pick !== 'festa') return { reply: eventInfo(ev) };
       if (ev) {
         const m = t.match(/(?:per|for|para|pour|siamo(?: in)?|we are|somos|nous sommes)\s+(\d{1,2})\b|\b(\d{1,2})\s*(?:persone|people|personas|personnes|pax|ospiti|guests)/);
         const turno = /\b21(:00)?\b|9\s?pm/.test(t) ? '21:00' : (/\b19(:00)?\b|7\s?pm/.test(t) ? '19:00' : null);
@@ -268,10 +271,8 @@
     // Rete di sicurezza: se il cliente chiede di un evento prenotabile (o Brady nomina la carta) e la carta manca, la mostriamo
     if (!res.booking) {
       const q = text.toLowerCase();
-      const id = /friendsgiving|thanksgiving|ringraziamento|acci[oó]n de gracias/.test(q) ? 'friendsgiving' :
-        /crispy/.test(q) ? 'crispy' :
-        /aperitivo in lingua|language aperitivo|aperitivo de idiomas|intercambio|ap[ée]ro.{0,10}langue/.test(q) ? 'lingua' :
-        /moist maker|panino del giorno dopo|day.after|d[ií]a despu[ée]s|lendemain/.test(q) ? 'panino' : null;
+      const id = /ugly sweater|maglion|su[eé]ter|christmas sweater|pull de no[eë]l/.test(q) ? 'uglysweater' :
+        /natale di caracas|christmas in caracas|navidad de caracas|no[eë]l de caracas|aperitivo venezuelano|venezuelan aperitivo|aperitivo venezolano/.test(q) ? 'caracas' : null;
       const ev = id && byId(id);
       if (ev && ev.modulo && !gone(ev)) res.booking = { event: id };
       else if (/carta d.imbarco|boarding pass|tarjeta de embarque|carte d.embarquement/i.test(res.reply)) {
