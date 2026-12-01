@@ -121,6 +121,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 .e-private{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0}
 .e-final{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:40px;align-items:center}
 .e-drink{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,480px);gap:56px;align-items:center}
+@media (min-width:961px){img.e-tall{height:360px !important}}
 .e-nav{display:flex}
 .e-sticky{display:none}
 .e-pick{transition:background-color .2s ease,border-color .2s ease}
@@ -232,7 +233,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 </div>
 <article class="e-in" style="border-radius: 26px; overflow: hidden; border: 1px solid #ECE3EA; background: #FFFFFF; box-shadow: 0 24px 60px rgba(42,8,48,0.10)">
 <div style="position: relative">
-<img src="assets/img/62fcdd8098ff0f5575585c188af8fc9b-960.webp" alt="Due mani stringono una tazza calda con i marshmallow, tra pigne e maglioni di lana" style="display: block; width: 100%; height: 280px; object-fit: cover; object-position: center 55%; background: transparent" srcset="assets/img/62fcdd8098ff0f5575585c188af8fc9b-240.webp 240w, assets/img/62fcdd8098ff0f5575585c188af8fc9b-480.webp 480w, assets/img/62fcdd8098ff0f5575585c188af8fc9b-720.webp 720w, assets/img/62fcdd8098ff0f5575585c188af8fc9b-960.webp 960w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="1200" height="900" decoding="async" loading="lazy" data-kki="">
+<img src="assets/img/62fcdd8098ff0f5575585c188af8fc9b-960.webp" alt="Due mani stringono una tazza calda con i marshmallow, tra pigne e maglioni di lana" class="" style="display: block; width: 100%; height: 280px; object-fit: cover; object-position: center 55%; background: transparent" srcset="assets/img/62fcdd8098ff0f5575585c188af8fc9b-240.webp 240w, assets/img/62fcdd8098ff0f5575585c188af8fc9b-480.webp 480w, assets/img/62fcdd8098ff0f5575585c188af8fc9b-720.webp 720w, assets/img/62fcdd8098ff0f5575585c188af8fc9b-960.webp 960w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="1200" height="900" decoding="async" loading="lazy" data-kki="">
 <span style="position: absolute; left: 16px; top: 16px; background: #FFFFFF; color: #3B0B40; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 0.1em; padding: 6px 10px; border-radius: 6px">APERITIVO · NATALE VENEZUELANO</span>
 </div>
 <div style="padding: 26px 28px 28px; display: flex; flex-direction: column; gap: 16px">
@@ -513,7 +514,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 </div>
 <article class="e-in" style="border-radius: 26px; overflow: hidden; border: 1px solid #ECE3EA; background: #FFFFFF; box-shadow: 0 24px 60px rgba(42,8,48,0.10)">
 <div style="position: relative">
-<img src="{{cur.img}}" alt="{{cur.alt}}" style="display: block; width: 100%; height: 280px; object-fit: {{cur.fit}}; object-position: {{cur.pos}}; background: {{cur.fitBg}}">
+<img src="{{cur.img}}" alt="{{cur.alt}}" class="{{cur.imgCls}}" style="display: block; width: 100%; height: 280px; object-fit: {{cur.fit}}; object-position: {{cur.pos}}; background: {{cur.fitBg}}">
 <span style="position: absolute; left: 16px; top: 16px; background: #FFFFFF; color: #3B0B40; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 0.1em; padding: 6px 10px; border-radius: 6px">{{cur.tag}}</span>
 </div>
 <div style="padding: 26px 28px 28px; display: flex; flex-direction: column; gap: 16px">
@@ -769,7 +770,7 @@ class Component extends DCLogic {
       { date: '2026-12-18', dow: 'VEN', day: '18', mon: 'DIC', title: 'Ugly Sweater Party', short: '18:00 – 22:00 · col maglione il drink è offerto', tag: 'FESTA · MAGLIONI DI NATALE', when: 'VENERDÌ 18 DICEMBRE · 18:00 – 22:00',
         text: 'Vieni col maglione di Natale più brutto che hai: con la tua consumazione, il drink lo offriamo noi. Renne storte, pupazzi di neve e lucine: più è brutto, meglio è.',
         facts: ['Venerdì 18 dicembre, dalle 18:00 alle 22:00', 'Con il maglione di Natale e la consumazione, il drink è offerto', 'Esclusi Mango Mimosa e gin tonic', 'Prenotazione consigliata'],
-        img: 'assets/img/a6acf013bd9da3b321be5a4736ef8598.jpg', alt: 'Lo staff di KEIK sorride in sala, con il maglione di Natale e il cappello da Babbo Natale', pos: 'center 30%', cta: 'Prenota il tavolo', form: FORM_TAVOLO, close: '2026-12-18', msg: 'Ciao KEIK! Vorrei prenotare un tavolo per l’Ugly Sweater Party di venerdì 18 dicembre' }
+        img: 'assets/img/a6acf013bd9da3b321be5a4736ef8598.jpg', alt: 'Lo staff di KEIK sorride in sala, con il maglione di Natale e il cappello da Babbo Natale', pos: 'center 100%', imgCls: 'e-tall', cta: 'Prenota il tavolo', form: FORM_TAVOLO, close: '2026-12-18', msg: 'Ciao KEIK! Vorrei prenotare un tavolo per l’Ugly Sweater Party di venerdì 18 dicembre' }
     ];
     // Sul tabellone solo gli eventi ancora da fare, in ordine di data
     const isPast = (e) => now > endOf(e.date);
@@ -786,7 +787,7 @@ class Component extends DCLogic {
     }));
     const c = list.at(sel);
     const evOpen = !c.noForm && now < endOf(c.close);
-    const cur = Object.assign({ fit: 'cover', fitBg: 'transparent', info: '', book: [] }, c, { facts: c.facts.map((t) => ({ t: t })), wa: wa(c.msg), isOpen: evOpen, isClosed: !c.noForm && !evOpen, isInfo: !!c.noForm, hasForm: !c.noForm, form: c.form || '', openLabel: c.noForm ? c.cta : 'Prenota il tuo posto', cta: c.noForm || evOpen ? c.cta : 'Prenotazioni chiuse: scrivici' });
+    const cur = Object.assign({ fit: 'cover', fitBg: 'transparent', imgCls: '', info: '', book: [] }, c, { facts: c.facts.map((t) => ({ t: t })), wa: wa(c.msg), isOpen: evOpen, isClosed: !c.noForm && !evOpen, isInfo: !!c.noForm, hasForm: !c.noForm, form: c.form || '', openLabel: c.noForm ? c.cta : 'Prenota il tuo posto', cta: c.noForm || evOpen ? c.cta : 'Prenotazioni chiuse: scrivici' });
     // Evento senza modulo già passato: niente "tienimi un posto", solo un contatto per sapere quando torna
     if (c.noForm && isPast(c)) Object.assign(cur, { cta: 'Già partito: scrivici', openLabel: 'Già partito: scrivici', info: 'Questo evento è già partito. Scrivici su WhatsApp per sapere quando torna.', book: [{ href: wa('Ciao KEIK! Vorrei sapere quando torna ' + c.title), label: 'Scrivici su WhatsApp' }] });
     cur.book = (cur.book || []).map((b, i) => ({ href: b.href, label: b.label, bg: i === 0 ? '#91007D' : '#FFFFFF', fg: i === 0 ? '#FFFFFF' : '#91007D' }));
