@@ -345,20 +345,18 @@ class Component extends DCLogic {
     const endOf = (d) => new Date(d + 'T23:59:59+01:00').getTime();
     // Modulo Pienissimo per i tavoli (lo stesso del Crispy Friday): se crei un modulo dedicato a un evento, incolla qui il suo link
     const FORM_TAVOLO = 'https://forms.pienissimo.pro/?hashform=pw2h42fpguiftebdugzkzw6g3ce2zowg&id=vLZP8Y';
-    // Orario del Cookie Lab: quando è deciso scrivilo qui (es. '17:00') e la pagina si aggiorna da sola
-    const COOKIE_ORA = '';
     const pc = 'https://wa.me/393465829849?text=' + encodeURIComponent('Ciao! Vorrei prenotare l’Aperitivo creativo da KEIK di giovedì 17 dicembre');
     const data = [
       { date: '2026-12-12', dow: 'SAB', day: '12', mon: 'DIC', title: 'Il Natale di Caracas', short: 'Dalle 19:00 · aperitivo venezuelano', tag: 'APERITIVO · NATALE VENEZUELANO', when: 'SABATO 12 DICEMBRE · DALLE 19:00',
         text: 'Il Natale venezuelano, da noi in Via Canalino: un aperitivo con il pan de jamón, il pane ripieno delle feste, il ponche crema e la gaita, la musica che in Venezuela accompagna tutto il Natale.',
         facts: ['Pan de jamón, il pane delle feste venezuelane', 'Ponche crema, lo «zabaione» del Natale venezuelano', 'Gaita, la musica del Natale venezuelano', 'Sabato 12 dicembre dalle 19:00 · prenotazione consigliata'],
         img: '/_blob/5b0990180551ecfbf12c456d32b1f607', alt: 'Caracas al tramonto: le luci della città sotto la montagna dell’Ávila', pos: 'center 58%', cta: 'Prenota il tavolo', form: FORM_TAVOLO, close: '2026-12-12', msg: 'Ciao KEIK! Vorrei prenotare un tavolo per il Natale di Caracas di sabato 12 dicembre' },
-      { date: '2026-12-14', dow: 'LUN', day: '14', mon: 'DIC', title: 'Cookie Lab in English', short: COOKIE_ORA ? 'Ore ' + COOKIE_ORA + ' · biscotti di Natale in inglese' : 'Orario in arrivo · biscotti di Natale in inglese', tag: 'LABORATORIO · IN INGLESE', when: COOKIE_ORA ? 'LUNEDÌ 14 DICEMBRE · ORE ' + COOKIE_ORA : 'LUNEDÌ 14 DICEMBRE · ORARIO IN ARRIVO',
-        text: 'Decoriamo insieme i biscotti di Natale, e al tavolo si parla solo inglese: un modo divertente per allenare la lingua con le mani nella glassa.',
-        facts: ['Decorazione dei biscotti di Natale', 'Tutto in inglese, per allenare la lingua giocando', COOKIE_ORA ? 'Lunedì 14 dicembre alle ' + COOKIE_ORA : 'L’orario esatto arriva a breve: scrivici e ti teniamo il posto'],
-        img: '/_blob/2b2247c3a4c59d94cf6129ab40af0927', alt: 'Biscotti di Natale decorati con la glassa: omini di pan di zenzero, bastoncino di zucchero, alberello e pupazzo di neve', pos: 'center', cta: 'Tienimi un posto', noForm: true,
-        info: COOKIE_ORA ? 'Per il Cookie Lab scrivici su WhatsApp: ti confermiamo il posto e tutti i dettagli.' : 'Stiamo definendo l’orario del Cookie Lab. Scrivici su WhatsApp: ti teniamo il posto e ti avvisiamo appena l’orario è deciso.',
-        book: [{ href: wa('Ciao KEIK! Vorrei partecipare al Cookie Lab in English di lunedì 14 dicembre'), label: 'Scrivici su WhatsApp' }], msg: 'Ciao KEIK! Vorrei partecipare al Cookie Lab in English di lunedì 14 dicembre' },
+      { date: '2026-12-14', dow: 'LUN', day: '14', mon: 'DIC', title: 'Cookie Lab in English', short: 'Con Wonder English · biscotti di Natale in inglese', tag: 'LABORATORIO · CON WONDER ENGLISH', when: 'LUNEDÌ 14 DICEMBRE · CON WONDER ENGLISH',
+        text: 'Decoriamo insieme i biscotti di Natale, e al tavolo si parla solo inglese: un modo divertente per allenare la lingua con le mani nella glassa. Lo organizziamo con Wonder English.',
+        facts: ['Decorazione dei biscotti di Natale', 'Tutto in inglese, per allenare la lingua giocando', 'Si prenota direttamente con Wonder English: orario e dettagli li danno loro'],
+        img: '/_blob/2b2247c3a4c59d94cf6129ab40af0927', alt: 'Biscotti di Natale decorati con la glassa: omini di pan di zenzero, bastoncino di zucchero, alberello e pupazzo di neve', pos: 'center', cta: 'Come prenotare', noForm: true,
+        info: 'Il Cookie Lab si prenota direttamente con Wonder English: sono loro a darti l’orario e tutti i dettagli. Se ti servono i loro contatti, scrivici su WhatsApp.',
+        book: [{ href: wa('Ciao KEIK! Vorrei i contatti di Wonder English per il Cookie Lab in English di lunedì 14 dicembre'), label: 'Scrivici su WhatsApp' }], msg: 'Ciao KEIK! Vorrei i contatti di Wonder English per il Cookie Lab in English di lunedì 14 dicembre' },
       { date: '2026-12-17', dow: 'GIO', day: '17', mon: 'DIC', title: 'Aperitivo creativo', short: '18:30 – 20:30 · pittura su tela e DJ set', tag: 'CON PENSIERI A COLORI · EDIZIONE NATALIZIA', when: 'GIOVEDÌ 17 DICEMBRE · 18:30 – 20:30',
         text: 'Con Pensieri a Colori, un momento per rallentare tra arte e convivialità: aperitivo, pittura su tela e DJ set, nella sua edizione di Natale.',
         facts: ['Aperitivo, pittura su tela e DJ set', '35 € a persona, kit incluso: tela, colori e pennelli', 'Per maggiorenni · posti limitati', 'Prenotazione obbligatoria al 346 5829849'],
