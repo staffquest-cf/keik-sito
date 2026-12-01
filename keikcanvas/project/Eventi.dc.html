@@ -343,14 +343,15 @@ class Component extends DCLogic {
     const now = typeof st.now === 'number' ? st.now : Date.now();
     const wa = (t) => 'https://wa.me/393534732354?text=' + encodeURIComponent(t);
     const endOf = (d) => new Date(d + 'T23:59:59+01:00').getTime();
-    // Modulo Pienissimo per i tavoli (lo stesso del Crispy Friday): se crei un modulo dedicato a un evento, incolla qui il suo link
-    const FORM_TAVOLO = 'https://forms.pienissimo.pro/?hashform=pw2h42fpguiftebdugzkzw6g3ce2zowg&id=vLZP8Y';
+    // Moduli Pienissimo dedicati agli eventi (prenotabili solo nel giorno dell'evento)
+    const FORM_CARACAS = 'https://forms.pienissimo.pro/?hashform=pw2h42fpguiftebdugzkzw6g3ce2zowg&id=L3CL2J';
+    const FORM_SWEATER = 'https://forms.pienissimo.pro/?hashform=pw2h42fpguiftebdugzkzw6g3ce2zowg&id=omHSVS';
     const pc = 'https://wa.me/393465829849?text=' + encodeURIComponent('Ciao! Vorrei prenotare l’Aperitivo creativo da KEIK di giovedì 17 dicembre');
     const data = [
       { date: '2026-12-12', dow: 'SAB', day: '12', mon: 'DIC', title: 'Il Natale di Caracas', short: 'Dalle 19:00 · aperitivo venezuelano', tag: 'APERITIVO · NATALE VENEZUELANO', when: 'SABATO 12 DICEMBRE · DALLE 19:00',
         text: 'Il Natale venezuelano, da noi in Via Canalino: un aperitivo con il pan de jamón, il pane ripieno delle feste, il ponche crema e la gaita, la musica che in Venezuela accompagna tutto il Natale.',
         facts: ['Pan de jamón, il pane delle feste venezuelane', 'Ponche crema, lo «zabaione» del Natale venezuelano', 'Gaita, la musica del Natale venezuelano', 'Sabato 12 dicembre dalle 19:00 · prenotazione consigliata'],
-        img: '/_blob/5b0990180551ecfbf12c456d32b1f607', alt: 'Caracas al tramonto: le luci della città sotto la montagna dell’Ávila', pos: 'center 58%', cta: 'Prenota il tavolo', form: FORM_TAVOLO, close: '2026-12-12', msg: 'Ciao KEIK! Vorrei prenotare un tavolo per il Natale di Caracas di sabato 12 dicembre' },
+        img: '/_blob/5b0990180551ecfbf12c456d32b1f607', alt: 'Caracas al tramonto: le luci della città sotto la montagna dell’Ávila', pos: 'center 58%', cta: 'Prenota il tavolo', form: FORM_CARACAS, close: '2026-12-12', msg: 'Ciao KEIK! Vorrei prenotare un tavolo per il Natale di Caracas di sabato 12 dicembre' },
       { date: '2026-12-14', dow: 'LUN', day: '14', mon: 'DIC', title: 'Cookie Lab in English', short: 'Con Wonder English · biscotti di Natale in inglese', tag: 'LABORATORIO · CON WONDER ENGLISH', when: 'LUNEDÌ 14 DICEMBRE · CON WONDER ENGLISH',
         text: 'Decoriamo insieme i biscotti di Natale, e al tavolo si parla solo inglese: un modo divertente per allenare la lingua con le mani nella glassa. Lo organizziamo con Wonder English.',
         facts: ['Decorazione dei biscotti di Natale', 'Tutto in inglese, per allenare la lingua giocando', 'Si prenota direttamente con Wonder English: orario e dettagli li danno loro'],
@@ -366,7 +367,7 @@ class Component extends DCLogic {
       { date: '2026-12-18', dow: 'VEN', day: '18', mon: 'DIC', title: 'Ugly Sweater Party', short: '18:00 – 22:00 · col maglione il drink è offerto', tag: 'FESTA · MAGLIONI DI NATALE', when: 'VENERDÌ 18 DICEMBRE · 18:00 – 22:00',
         text: 'Vieni col maglione di Natale più brutto che hai: con la tua consumazione, il drink lo offriamo noi. Renne storte, pupazzi di neve e lucine: più è brutto, meglio è.',
         facts: ['Venerdì 18 dicembre, dalle 18:00 alle 22:00', 'Con il maglione di Natale e la consumazione, il drink è offerto', 'Esclusi Mango Mimosa e gin tonic', 'Prenotazione consigliata'],
-        img: '/_blob/a6acf013bd9da3b321be5a4736ef8598', alt: 'Lo staff di KEIK sorride in sala, con il maglione di Natale e il cappello da Babbo Natale', pos: 'center 100%', imgCls: 'e-tall', cta: 'Prenota il tavolo', form: FORM_TAVOLO, close: '2026-12-18', msg: 'Ciao KEIK! Vorrei prenotare un tavolo per l’Ugly Sweater Party di venerdì 18 dicembre' }
+        img: '/_blob/a6acf013bd9da3b321be5a4736ef8598', alt: 'Lo staff di KEIK sorride in sala, con il maglione di Natale e il cappello da Babbo Natale', pos: 'center 100%', imgCls: 'e-tall', cta: 'Prenota il tavolo', form: FORM_SWEATER, close: '2026-12-18', msg: 'Ciao KEIK! Vorrei prenotare un tavolo per l’Ugly Sweater Party di venerdì 18 dicembre' }
     ];
     // Sul tabellone solo gli eventi ancora da fare, in ordine di data
     const isPast = (e) => now > endOf(e.date);
