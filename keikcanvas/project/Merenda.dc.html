@@ -361,7 +361,7 @@ class Component extends DCLogic {
       : { bg: '#FFFFFF', fg: '#3B0B40', border: '#E6DAE4', pressed: 'false' };
     const I = {
       redvelvet: '/_blob/79ef73a26c4dc0b9272f52aeace1a41c', cbiscoff: '/_blob/cf35745659ce613a0e679df5fe1ee0cf', oreo: '/_blob/6fa5bbb208a5c9d089b3ae2d6f8e25b3',
-      peanut: '/_blob/0df9f73cd45d4e98f7251d8a37bc8955', brownie: '/_blob/1a7f8effc8ee93783ce0eb4c15c20cda', banana: '/_blob/bafbd90858218327a80fb29dd2fcab8b',
+      brownie: '/_blob/1a7f8effc8ee93783ce0eb4c15c20cda', banana: '/_blob/bafbd90858218327a80fb29dd2fcab8b',
       ube: '/_blob/321bf3c723e0b34ebf438b0e6943728c', pausa: '/_blob/f566b7dbc462fd97b2cd1fdb9d85dc44', brady: '/_blob/6e09c26506e7d4b39e303d385c4bc4de', biscoff: '/_blob/b48c3877e327120893bcf694065301a1',
       matcha: '/_blob/1f487479e8f411b993c5f4b3f78d96ef', ubelatte: '/_blob/cc1aad15a186a0ff6f4f3b7b1b5fe8ae', chai: '/_blob/a8a6da076541fd13399ba2053742dd5e', soda: '/_blob/9c990383cf0c24dfdc95c85acc48c868', mocktail: '/_blob/78f2b661852f066a1d514a2868fbac78'
     };
@@ -370,7 +370,6 @@ class Component extends DCLogic {
       { short: 'Red Velvet', name: 'Cupcake Red Velvet', code: 'MOD', price: 4.9, img: I.redvelvet, desc: 'Il nostro classico, in carta dal primo giorno.', t: T.top, k: 'rv' },
       { short: 'Biscoff · Bueno', name: 'Cupcake Biscoff, Bueno o Nutella', code: 'BEL', price: 4.9, img: I.cbiscoff, desc: 'Con il cuore di crema che scegli tu.', k: 'cr' },
       { short: 'Oreo', name: 'Cupcake Oreo', code: 'USA', price: 3.9, img: I.oreo, desc: 'Soffice e senza lattosio.', t: T.lf, k: 'or' },
-      { short: 'Peanut', name: 'Cupcake Peanut', code: 'USA', price: 3.9, img: I.peanut, desc: 'Al burro di arachidi.', k: 'pe' },
       { short: 'Brownie', name: 'Brownie', code: 'USA', price: 3.9, img: I.brownie, desc: 'Al cioccolato, senza lattosio.', t: T.lf, k: 'br' },
       { short: 'Banana bread', name: 'Banana bread', code: 'MOD', price: 3.9, img: I.banana, desc: 'Vegano, fatto da noi.', t: T.vegan, k: 'bb' }
     ];
@@ -381,8 +380,8 @@ class Component extends DCLogic {
       { short: 'Soda', name: 'Soda artigianale', code: 'MOD', price: 5.9, img: I.soda, k: 'so' },
       { short: 'Mocktail', name: 'Mocktail', code: 'MOD', price: 8, img: I.mocktail, k: 'mo' }
     ];
-    const best = { rv: 'ma', cr: 'ch', or: 'ub', pe: 'ch', br: 'ma', bb: 'ch' };
-    const why = { rv: 'Il matcha alleggerisce la dolcezza della crema al formaggio: un classico da KEIK.', cr: 'Le spezie del chai stanno benissimo con il caramello del Biscoff e la nocciola.', or: 'Ube e Oreo: vaniglia e cacao, un viaggio Manila–New York.', pe: 'Arachidi e spezie del chai: dolce e caldo insieme.', br: 'Il cioccolato del brownie e l’erba del matcha si bilanciano a vicenda.', bb: 'Banana e cannella del chai: sa di casa, ed è tutto vegetale se chiedi latte vegetale.' };
+    const best = { rv: 'ma', cr: 'ch', or: 'ub', br: 'ma', bb: 'ch' };
+    const why = { rv: 'Il matcha alleggerisce la dolcezza della crema al formaggio: un classico da KEIK.', cr: 'Le spezie del chai stanno benissimo con il caramello del Biscoff e la nocciola.', or: 'Ube e Oreo: vaniglia e cacao, un viaggio Manila–New York.', br: 'Il cioccolato del brownie e l’erba del matcha si bilanciano a vicenda.', bb: 'Banana e cannella del chai: sa di casa, ed è tutto vegetale se chiedi latte vegetale.' };
     const s = sw.at(si), d = dr.at(di);
     const match = best[s.k] === d.k;
     const bestDrink = dr.find((x) => x.k === best[s.k]);
