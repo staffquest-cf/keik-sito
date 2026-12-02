@@ -57,7 +57,8 @@ body{margin:0;background:#070031}
 .mn-name{margin:0;font-weight:800;font-size:20px;line-height:1.15;text-transform:uppercase;color:var(--plum)}
 #condividere .mn-name,#contorni .mn-name,#dolci .mn-name{color:#000}
 #contorni .mn-name,#dolci .mn-name{text-transform:none}
-.mn-fzn{font-size:0.7em;vertical-align:super;margin-left:2px;color:var(--plum)}
+.mn-fzn{font-size:0.35em;vertical-align:super;margin-left:2px;color:var(--plum)}
+.mn-fzd{font-size:0.5em;vertical-align:super}
 .mn-price{font-weight:800;font-size:20px;color:var(--magenta);white-space:nowrap}
 .mn-desc{margin:0;font-size:15px;line-height:1.5;color:var(--ink)}
 .mn-sauce{margin:0;font-size:15px;font-weight:700;color:var(--ink)}
@@ -394,8 +395,20 @@ class Component extends DCLogic {
     window.addEventListener('resize', fit);
   }
   renderVals() { return {}; }
+  // Il fiocco ❄ (surgelato) dentro le descrizioni è un carattere del testo: lo mettiamo in un <span> per farlo più piccolo (anche dopo il cambio lingua)
+  fiocchi() {
+    document.querySelectorAll('.mn-desc, .mn-notes p').forEach((p) => {
+      const w = document.createTreeWalker(p, NodeFilter.SHOW_TEXT); const ns = [];
+      while (w.nextNode()) { const n = w.currentNode; if (n.nodeValue.includes('❄') && !(n.parentNode.classList && (n.parentNode.classList.contains('mn-fzd') || n.parentNode.classList.contains('mn-fzn')))) ns.push(n); }
+      ns.forEach((n) => {
+        const fr = document.createDocumentFragment();
+        n.nodeValue.split('❄').forEach((part, i) => { if (i) { const s = document.createElement('span'); s.className = 'mn-fzd'; s.textContent = '❄'; fr.appendChild(s); } if (part) fr.appendChild(document.createTextNode(part)); });
+        n.parentNode.replaceChild(fr, n);
+      });
+    });
+  }
   componentDidMount() {
-    this.flap();
+    this.flap(); this.fiocchi();
     // La barra delle categorie resta sotto la barra del sito (che cambia altezza tra telefono e computer)
     const fit = () => { const b = document.querySelector('nav[aria-label="Pagine del sito"]'); if (b) document.documentElement.style.setProperty('--mn-top', b.offsetHeight + 'px'); };
     fit(); this._fit = fit; window.addEventListener('resize', fit);
@@ -408,7 +421,7 @@ class Component extends DCLogic {
       document.querySelectorAll('.mn-sec').forEach((s) => this._io.observe(s));
     }
   }
-  componentDidUpdate() { this.flap(); } // cambio lingua: il tabellone rilegge i testi
+  componentDidUpdate() { this.flap(); this.fiocchi(); } // cambio lingua: il tabellone rilegge i testi
   componentWillUnmount() { window.removeEventListener('resize', this._fit); if (this._io) this._io.disconnect(); }
 }
 </script>
