@@ -16,6 +16,7 @@ PAGES = {
     'Contatti': 'contatti', 'Prenota': 'prenota', 'FAQ': 'faq', '404': '404',
     'EventiOttobre': 'eventi-ottobre', 'EventiNovembre': 'eventi-novembre',
     'Passaporto': 'passaporto-del-gusto', 'ByNight': 'bynight', 'MenuNight': 'menu-bynight',
+    'PrenotaGoogle': 'prenota-google',
 }
 # Cambio mese automatico della pagina Eventi: fino a EV_SWITCH eventi.html rimanda all'archivio del mese prima (EV_PREV)
 EV_SWITCH = '2026-12-01T00:00:00+01:00'

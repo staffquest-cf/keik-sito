@@ -59,7 +59,7 @@ Repository: `staffquest-cf/keik-sito` (pubblico).
 - Pixel di Meta (ID 1066522540533719, lo stesso che usava Shopify): in `site-build/build.py`, solo su keik.it e solo dopo il consenso iubenda ai cookie di marketing (finalità 5; il servizio "pixel di Meta" è nella policy iubenda). Anche in brady.html tramite `deploy/brady-head.py`. Gli eventi di `kk-track.js` vanno anche a Meta: prenota_apri_modulo/modulo_esterno_click → Schedule, whatsapp/telefono → Contact, indicazioni → FindLocation, buono_regalo → InitiateCheckout, brady_carta_imbarco → Lead. Il pixel "KEIK PIENISSIMO" è di Pienissimo (dentro il modulo), non è nel nostro codice.
 - Google Analytics: `G-8TJZ0BY97T` · Microsoft Clarity: `z4auk6y1db` (partono solo su keik.it e solo dopo il consenso ai cookie di misurazione).
 - iubenda: siteId 418012, cookiePolicyId 680124. Google Maps si carica con il consenso "Esperienza" o al clic.
-- Moduli Pienissimo: `https://forms.pienissimo.pro/?hashform=pw2h42fpguiftebdugzkzw6g3ce2zowg&id=<ID>` · generale (tutto il sito) `vLZP8Y` · KEIK by Night (solo la pagina bynight) `MbjDTW` · Aperitivo in lingua `58ayJR` · Friendsgiving `QLRP7p` · panino del giorno dopo `ULHn9C` · Natale a Caracas `L3CL2J` · Ugly Sweater Party 2026 `omHSVS`.
+- Moduli Pienissimo: `https://forms.pienissimo.pro/?hashform=pw2h42fpguiftebdugzkzw6g3ce2zowg&id=<ID>` · generale (tutto il sito) `vLZP8Y` · KEIK by Night (solo la pagina bynight) `MbjDTW` · Aperitivo in lingua `58ayJR` · Friendsgiving `QLRP7p` · panino del giorno dopo `ULHn9C` · Natale a Caracas `L3CL2J` · Ugly Sweater Party 2026 `omHSVS` · GOOGLE ADS – SEARCH (solo `prenota-google.html`) `3pfsd8`.
 - Iscrizione al Passaporto del Gusto (fidelity Pienissimo), indirizzo completo: `https://pw2h42fpguiftebdugzkzw6g3ce2zowg.fidelity.pienissimo.pro/?id=1`. Non usare più lo shortlink `pro.pns.sm/y82wkxt` (stesso rischio Imunify dei link brevi). In `kk-track.js` i clic su questo indirizzo contano come `passaporto_click`.
 - Buoni regalo: Gift Up. Clienti: Pienissimo. WhatsApp: 353 4732354. Telefono: 059 8396468.
 - Search Console: proprietà Dominio `keik.it` (verificata con TXT), sitemap inviata.
@@ -80,6 +80,12 @@ Repository: `staffquest-cf/keik-sito` (pubblico).
 - Il menu del sito (`Menu.dc.html`, dati `D(...)`) segue il menu stampato «PRIMA - INVERNO MENU 2026 - V3» di Elena: Kevin e Carlitos un solo formato a 13,90 € (potato bun, 150 g di manzo), Apple pie (USA) e Cheesecake basca (Spagna, `ESP`) a 7,00 €, niente Cupcake Peanut, allergeni come sul cartaceo. Gli stessi prezzi/allergeni sono anche in `Main.dc.html` (burger), `Pranzo.dc.html`, `Vegano.dc.html` (`MENU`) e `Merenda.dc.html` (dolci). Con la Spagna i paesi del menu sono 13 («13 paesi» in Menu e home).
 - Foto di Apple pie e Cheesecake basca: originali di Elena scontornate, tela 840×420 (varianti 240/420/840).
 - Se cambia il menu stampato: confrontare piatto per piatto prezzi, descrizioni e allergeni e aggiornare tutte le pagine sopra (e le traduzioni).
+
+## Pagina per gli annunci Google (`prenota-google.html`, dal 2/12/2026)
+- Pagina `keikcanvas/project/PrenotaGoogle.dc.html` (copia di Prenota): è la pagina di arrivo della campagna Google Ads «KEIK Search». `noindex, nofollow`, non va in sitemap né nei menu del sito.
+- Modulo Pienissimo dedicato «GOOGLE ADS – SEARCH» `id=3pfsd8` (creato da Elena il 2/12/2026): va usato SOLO in questa pagina, così in Pienissimo le prenotazioni della Search restano separate da quelle di Maps («ALL DAY LONG – GOOGLE» `XhFpnh`, collegato alla scheda Google) e dal resto del sito (`vLZP8Y`).
+- Il link dell'annuncio sceglie il momento: `?m=brunch` | `pranzo` | `merenda` | `vegano` (codice in `componentDidMount`). Momenti: Brunch, Pranzo, Pomeriggio, Vegano, Gruppo o festa (niente aperitivo: la sera ha `bynight.html` e il suo modulo).
+- In Google Analytics gli eventi di questa pagina hanno `pagina = prenota-google`.
 
 ## KEIK by Night (pagina `bynight.html`, online dal 1/12/2026)
 - Pagina `keikcanvas/project/ByNight.dc.html`, stile «notte al neon», logo orizzontale in `imgcache/keik-by-night-oriz-*.webp`. Il ramo `sorgente-bynight` è stato unito in `sorgente` il 1/12/2026: da ora si lavora solo in `sorgente`.
