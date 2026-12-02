@@ -15,7 +15,7 @@ PAGES = {
     'Aziende': 'aziende', 'BuoniRegalo': 'buoni-regalo', 'LavoraConNoi': 'lavora-con-noi',
     'Contatti': 'contatti', 'Prenota': 'prenota', 'FAQ': 'faq', '404': '404',
     'EventiOttobre': 'eventi-ottobre', 'EventiNovembre': 'eventi-novembre',
-    'Passaporto': 'passaporto-del-gusto', 'ByNight': 'bynight',
+    'Passaporto': 'passaporto-del-gusto', 'ByNight': 'bynight', 'MenuNight': 'menu-bynight',
 }
 # Cambio mese automatico della pagina Eventi: fino a EV_SWITCH eventi.html rimanda all'archivio del mese prima (EV_PREV)
 EV_SWITCH = '2026-12-01T00:00:00+01:00'
@@ -104,7 +104,7 @@ def build(name, slug, override=None):
     if slug != '404':
         _md = re.search(r'<meta name="description" content="([^"]*)"', helmet)
         _desc = _md.group(1) if _md else ''
-        _img = slug if slug in ('brunch', 'pranzo', 'merenda', 'aperitivo', 'passaporto-del-gusto') else ('bynight' if slug == 'bynight' else 'home')
+        _img = slug if slug in ('brunch', 'pranzo', 'merenda', 'aperitivo', 'passaporto-del-gusto') else ('bynight' if slug in ('bynight', 'menu-bynight') else 'home')
         _url = SITE + ('/' if slug == 'index' else '/' + slug + '.html')
         OG = ('<meta property="og:type" content="website">\n<meta property="og:site_name" content="KEIK">\n'
               '<meta property="og:locale" content="it_IT">\n'
