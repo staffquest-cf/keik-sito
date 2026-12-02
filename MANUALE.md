@@ -76,6 +76,11 @@ Repository: `staffquest-cf/keik-sito` (pubblico).
 - Domande aperte per Elena: prezzo delle sole patatine Crispy.
 - Idee: sezione "Torte e box" nella pagina Pomeriggio; pagine statiche in inglese; FAQ/schema nelle pagine dei momenti.
 
+## Menu inverno 2026 (online dal 2/12/2026)
+- Il menu del sito (`Menu.dc.html`, dati `D(...)`) segue il menu stampato «PRIMA - INVERNO MENU 2026 - V3» di Elena: Kevin e Carlitos un solo formato a 13,90 € (potato bun, 150 g di manzo), Apple pie (USA) e Cheesecake basca (Spagna, `ESP`) a 7,00 €, niente Cupcake Peanut, allergeni come sul cartaceo. Gli stessi prezzi/allergeni sono anche in `Main.dc.html` (burger), `Pranzo.dc.html`, `Vegano.dc.html` (`MENU`) e `Merenda.dc.html` (dolci). Con la Spagna i paesi del menu sono 13 («13 paesi» in Menu e home).
+- Foto di Apple pie e Cheesecake basca: originali di Elena scontornate, tela 840×420 (varianti 240/420/840).
+- Se cambia il menu stampato: confrontare piatto per piatto prezzi, descrizioni e allergeni e aggiornare tutte le pagine sopra (e le traduzioni).
+
 ## KEIK by Night (pagina `bynight.html`, online dal 1/12/2026)
 - Pagina `keikcanvas/project/ByNight.dc.html`, stile «notte al neon», logo orizzontale in `imgcache/keik-by-night-oriz-*.webp`. Il ramo `sorgente-bynight` è stato unito in `sorgente` il 1/12/2026: da ora si lavora solo in `sorgente`.
 - Voce di menu «KEIK by Night» al posto di «Aperitivo» in tutte le pagine; nella mappa del sito (footer) «KEIK by Night» al posto di «Aperitivo e Il Turista». La pagina Aperitivo resta nel laboratorio ma su keik.it `aperitivo.html` (e i vecchi link Shopify `/pages/aperitivo…`) rimanda con 301 a `bynight.html` (`site-build/prod_extra/.htaccess`).

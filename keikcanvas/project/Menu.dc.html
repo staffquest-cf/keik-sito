@@ -297,7 +297,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <section id="in-breve" aria-label="KEIK in breve" style="display: flex; flex-direction: column; gap: 10px; padding: 24px; border-radius: 20px; border: 1.5px solid #E6DAE4; background: #FFFFFF; font-size: 15px; line-height: 1.6; color: #4A2350">
 <h2 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: 25px; color: #3B0B40">Il menu di KEIK in breve</h2>
 <p style="margin: 0">KEIK è un’all day kitchen internazionale nel centro storico di Modena, in Via Canalino 51, aperta dal 2013. La cucina è aperta tutti i giorni dalle 10 alle 19:30, il giovedì, il venerdì e il sabato fino alle 21:30. La sera, dalle 19, c’è il menu di <a href="ByNight.dc.html" style="color: #91007D; font-weight: 600">aperitivo e cena di KEIK by Night</a>.</p>
-<p style="margin: 0">Nel menu trovi pancakes dolci e salati a qualsiasi ora, benedict, avocado toast, burger, burritos, taglieri da condividere, cupcake e dolci fatti a mano, latte speciali e cocktail. I piatti sono ispirati a 12 paesi, dal Venezuela al Giappone. L’Americano ha il refill gratuito. I prezzi vanno da 1 € per un extra a 32,90 € per un tagliere da condividere.</p>
+<p style="margin: 0">Nel menu trovi pancakes dolci e salati a qualsiasi ora, benedict, avocado toast, burger, burritos, taglieri da condividere, cupcake e dolci fatti a mano, latte speciali e cocktail. I piatti sono ispirati a 13 paesi, dal Venezuela al Giappone. L’Americano ha il refill gratuito. I prezzi vanno da 1 € per un extra a 32,90 € per un tagliere da condividere.</p>
 <p style="margin: 0">Ci sono opzioni vegane e senza lattosio. Per chi evita il glutine c’è un menu dedicato, ma non è adatto ai celiaci. Si può prenotare online.</p>
 </section>
 
@@ -759,7 +759,7 @@ class Component extends DCLogic {
     const C = {
       PHL: ['🇵🇭', 'Filippine'], CAN: ['🇨🇦', 'Canada'], BEL: ['🇧🇪', 'Belgio'], USA: ['🇺🇸', 'USA'], JPN: ['🇯🇵', 'Giappone'],
       AUS: ['🇦🇺', 'Australia'], MEX: ['🇲🇽', 'Messico'], VEN: ['🇻🇪', 'Venezuela'], MED: ['🫒', 'Mediterraneo'], NOR: ['🇳🇴', 'Norvegia'],
-      KOR: ['🇰🇷', 'Corea'], IND: ['🇮🇳', 'India'], ITA: ['🇮🇹', 'Italia']
+      KOR: ['🇰🇷', 'Corea'], IND: ['🇮🇳', 'India'], ITA: ['🇮🇹', 'Italia'], ESP: ['🇪🇸', 'Spagna']
     };
     // Frasi a tema della carta d'imbarco (riprese dal menu Shopify)
     const PH = {
@@ -775,7 +775,8 @@ class Component extends DCLogic {
       NOR: ['Skål! Hai lo spirito del Nord', 'Il tuo viaggio segue i fiordi'],
       MED: ['Hai il Mediterraneo nel cuore', 'Il tuo viaggio segue il sole'],
       IND: ['Namaste! Viaggi con l’anima in India', 'Il tuo viaggio profuma di spezie'],
-      ITA: ['Giochi in casa: aperitivo all’italiana!', 'Il tuo viaggio parte e torna a Modena']
+      ITA: ['Giochi in casa: aperitivo all’italiana!', 'Il tuo viaggio parte e torna a Modena'],
+      ESP: ['¡Olé! Hai l’anima spagnola', 'Il tuo viaggio fa tappa a San Sebastián']
     };
     const D = (id, cat, code, name, desc, prices, base, allergens, extra) => Object.assign({ id, cat, code, name, desc, prices, base, allergens, tags: [], pair: '', note: '', tagline: '', faq: null }, extra || {});
     const T = {
@@ -786,12 +787,12 @@ class Component extends DCLogic {
     const icon = (w) => ({ label: w + ' ★ ICON', color: '#FFFFFF', bg: '#3B0B40' });
     const all = [
       D('traveler', 'sha', 'WLD', 'Brunch Traveler*', 'Pancakes, bacon, uova, mini avo toast e salmone, frutta fresca, Sweet Potato Fries.', '32,90 €', 32.9, '1 · 3 · 4 · 7 · 10 · 11', { note: 'Ideale per 2-3 persone' }),
-      D('turista', 'sha', 'WLD', 'Il Turista*', 'Mix di tapas dal mondo: tartine con formaggio alla piastra e pomodorini alla paprika, tostones con pico de gallo, falafel, sweet potatoes, nachos con guacamole e olive di Cerignola.', '20,90 €', 20.9, '1 · 6 · 7 · 9 · 10 · 11', { note: 'Ideale per 2 persone' }),
+      D('turista', 'sha', 'WLD', 'Il Turista*', 'Mix di tapas dal mondo: tartine con formaggio alla piastra e pomodorini alla paprika, tostones con pico de gallo, falafel, sweet potatoes, nachos con guacamole e olive di Cerignola.', '20,90 €', 20.9, '1 · 3 · 7 · 10 · 11', { note: 'Ideale per 2 persone' }),
       D('ube', 'pan', 'PHL', 'UBE lava pancakes', 'Pancakes lava con crema all’Ube, frutta fresca, mini marshmallow, granella di nocciola e crumble di Oreo.', '11,90 €', 11.9, '1 · 3 · 6 · 7 · 8', { tags: [T.nuovo], pair: 'Assaggialo con un Matcha Latte +4,50 €', faq: ['Cos’è l’ube?', 'Un tubero viola originario delle Filippine, dal sapore dolce, delicato, con note che ricordano vaniglia e cocco.'] }),
       D('pausa', 'pan', 'MOD', 'La pausa pancakes', 'Pancakes con crema a scelta, crumble di Oreo, granella di nocciola e fragole fresche.', 'Medium 9,90 €\nRegular 11,90 €', 9.9, '1 · 3 · 6 · 7 · 8', { tags: [icon('CHILL')], note: 'Scegli la tua crema: Nutella o Bueno' }),
       D('brady', 'pan', 'CAN', 'Brady pancakes', 'Pancakes con frutta fresca, granella di nocciola e autentico sciroppo d’acero canadese o Nutella.', 'Medium 8,90 €\nRegular 10,90 €', 8.9, '1 · 3 · 7 · 8'),
       D('biscoff', 'pan', 'BEL', 'Biscoff belgian pancakes', 'Pancakes con crema Biscoff Lotus, frutta fresca, crumble di Lotus e panna montata.', '11,90 €', 11.9, '1 · 3 · 6 · 7 · 8'),
-      D('nyc', 'pan', 'USA', 'NYC bacon & eggs*', 'Pancakes fatti in casa, bacon croccante, uova (strapazzate o all’occhio di bue).', 'Medium 10,90 €\nRegular 12,90 €', 10.9, '1 · 3 · 6 · 7', { tags: [icon('ALL DAY')], pair: 'Assaggialo con sciroppo d’acero +2,50 €' }),
+      D('nyc', 'pan', 'USA', 'NYC bacon & eggs*', 'Pancakes fatti in casa, bacon croccante, uova (strapazzate o all’occhio di bue).', 'Medium 10,90 €\nRegular 12,90 €', 10.9, '1 · 3 · 7', { tags: [icon('ALL DAY')], pair: 'Assaggialo con sciroppo d’acero +2,50 €' }),
       D('alaska', 'pan', 'USA', 'Alaska pancakes', 'Pancakes con salmone affumicato, uova all’occhio di bue, semi tostati e fiore edule.', '15,90 €', 15.9, '1 · 3 · 4 · 7 · 11', { pair: 'Abbinalo a un Sunset & Chill +8,00 €' }),
       D('osaka', 'pan', 'JPN', 'Osaka pancakes*', 'Soffici pancakes con filetti di pollo croccante glassati con la nostra salsa HoneyKara, formaggio cheddar e semi di sesamo nero.', '12,90 €', 12.9, '1 · 3 · 7 · 11', { tags: [T.hot], faq: ['Com’è la nostra salsa HoneyKara?', 'Una salsa dolce, leggermente piccante e avvolgente ispirata al Giappone, con una lucentezza ambrata che si scioglie in bocca a ogni morso.'] }),
       D('canberra', 'fus', 'AUS', 'Canberra breaky*', 'Uova strapazzate, bacon croccante, avocado fresco, semi misti tostati, insalata mista e fragole fresche.', '13,90 €', 13.9, '1 · 3 · 11'),
@@ -802,23 +803,24 @@ class Component extends DCLogic {
       D('oslo', 'toa', 'NOR', 'Oslo salmon toast', 'Salmone affumicato, avocado pestato, misticanza, omelette, semi misti tostati e spezie affumicate.', '14,90 €\nDoppio salmone 18,90 €', 14.9, '1 · 3 · 4 · 11', { tags: [icon('COMFORT')], pair: 'Abbinalo a uno Spritz +8,00 €' }),
       D('la', 'toa', 'USA', 'L.A. crispy avo toast*', 'Avocado pestato, bacon croccante, uova all’occhio di bue e spezie affumicate.', '10,90 €\nDoppio uovo 12,40 €', 10.9, '1 · 3 · 11'),
       D('reggie', 'toa', 'MOD', 'Reggie benedict', 'Due uova in camicia con salsa olandese, salmone affumicato, avocado fresco su un letto di insalata fresca e morbido pane di patate semidolce.', '15,90 €', 15.9, '1 · 3 · 4 · 7', { tags: [T.nuovo], faq: ['Cos’è la salsa olandese?', 'Salsa a base di tuorlo e burro, vellutata e leggermente acidula.'] }),
-      D('kevin', 'bur', 'USA', 'Kevin cheeseburger*', 'Manzo, cheddar, bacon croccante e salsa Keik.', 'Singolo 11,90 €\nDoppio 14,90 €', 11.9, '1 · 3 · 6 · 7 · 9 · 10', { note: 'Aggiungi: patatine +3,00 € · Sweet Potato Fries +5,00 €', pair: 'Abbinalo a una Birra La Mi’ +6,50 €' }),
-      D('carlitos', 'bur', 'VEN', 'Carlitos burger*', 'Manzo, uovo all’occhio di bue, cheddar, guacamole, lattuga, salsa chipotle.', 'Singolo 12,90 €\nDoppio 15,90 €', 12.9, '1 · 3 · 6 · 7', { tags: [icon('TRAVEL'), T.hot], note: 'Aggiungi: patatine +3,00 € · Sweet Potato Fries +5,00 €', pair: 'Assaggialo con bacon +3,00 €' }),
-      D('frida', 'bur', 'MEX', 'Frida burrito*', 'Burrito di carne con lattuga, guacamole, pico de gallo, cheddar e salsa chipotle.', '13,90 €\n+ Bacon 16,90 €', 13.9, '1 · 3 · 6 · 7', { tags: [T.hot], note: 'Aggiungi: patatine +3,00 € · Sweet Potato Fries +5,00 €', faq: ['Cos’è il chipotle?', 'Peperoncino jalapeño essiccato e affumicato: il suo sapore nasce da un’antica tecnica di conservazione messicana.'] }),
+      D('kevin', 'bur', 'USA', 'Kevin cheeseburger*', 'Potato bun con 150 g di manzo, cheddar e bacon croccante.', '13,90 €', 13.9, '1 · 3 · 6 · 7 · 9 · 10', { note: 'Aggiungi: patatine +3,00 € · Sweet Potato Fries +5,00 €', pair: 'Abbinalo a una Birra La Mi’ +6,50 €' }),
+      D('carlitos', 'bur', 'VEN', 'Carlitos burger*', 'Potato bun con 150 g di manzo, uovo all’occhio di bue, cheddar, guacamole, lattuga e salsa chipotle.', '13,90 €', 13.9, '1 · 3 · 6 · 7 · 10', { tags: [icon('TRAVEL'), T.hot], note: 'Aggiungi: patatine +3,00 € · Sweet Potato Fries +5,00 €', pair: 'Assaggialo con bacon +3,00 €' }),
+      D('frida', 'bur', 'MEX', 'Frida burrito*', 'Burrito di carne con lattuga, guacamole, pico de gallo, cheddar e salsa chipotle.', '13,90 €\n+ Bacon 16,90 €', 13.9, '1 · 3 · 6 · 7 · 10', { tags: [T.hot], note: 'Aggiungi: patatine +3,00 € · Sweet Potato Fries +5,00 €', faq: ['Cos’è il chipotle?', 'Peperoncino jalapeño essiccato e affumicato: il suo sapore nasce da un’antica tecnica di conservazione messicana.'] }),
       D('gangnam', 'bur', 'KOR', 'Gangnam burrito*', 'Pollo grigliato, kimchi, salsa tonkatsu, lattuga e pomodori datterini.', '13,90 €\n+ Avocado 17,40 €', 13.9, '1 · 6 · 9', { tagline: 'Con vero kimchi coreano', note: 'Aggiungi: patatine +3,00 € · Sweet Potato Fries +5,00 €', faq: ['Cos’è il kimchi?', 'Cavolo fermentato con peperoncino, aglio e zenzero, tradizione secolare della cucina coreana.'] }),
-      D('sweetfries', 'ext', 'MOD', 'Sweet potato fries*', 'Patate dolci fritte, dal gusto leggermente dolce, con salsa affumicata al bacon.', '5,90 €', 5.9, '1 · 3 · 9 · 10'),
-      D('fries', 'ext', 'MOD', 'Patatine classiche crispy*', 'Super croccanti, con salsa segreta Keik.', '4,00 €', 4, '1 · 3 · 10'),
+      D('sweetfries', 'ext', 'MOD', 'Sweet potato fries*', 'Patate dolci fritte, dal gusto leggermente dolce, con salsa affumicata al bacon.', '5,90 €', 5.9, '1 · 3 · 10'),
+      D('fries', 'ext', 'MOD', 'Patatine classiche crispy*', 'Super croccanti, per una pausa sfiziosa, con salsa segreta Keik.', '4,00 €', 4, '1 · 3 · 6 · 9 · 10'),
       D('falafel', 'ext', 'MED', 'Falafel*', 'Falafel gustosi e croccanti.', '5,90 €', 5.9, '1 · 11'),
       D('tostones', 'ext', 'VEN', 'Tostones', 'Chips venezuelane di platano artigianali accompagnate da guacamole.', '4,90 €', 4.9, '1'),
       D('honeykara', 'ext', 'JPN', 'Pollo HoneyKara*', 'Filetti di pollo impanati e glassati nella nostra salsa HoneyKara leggermente piccante.', '6,90 €', 6.9, '1'),
+      D('applepie', 'dol', 'USA', 'Apple pie', 'La torta di mele americana.', '7,00 €', 7, '1 · 8'),
+      D('cheesecake', 'dol', 'ESP', 'Cheesecake basca', 'La torta bruciata di San Sebastián.', '7,00 €', 7, '1 · 3 · 7'),
       D('redvelvet', 'dol', 'MOD', 'Cupcake Red Velvet', 'La nostra regina dal 2013.', '4,90 €', 4.9, '1 · 3 · 7'),
       D('oreo', 'dol', 'MOD', 'Cupcake Oreo', 'Un classico intramontabile.', '3,90 €', 3.9, '1 · 3 · 6', { tags: [T.lf] }),
       D('cbiscoff', 'dol', 'MOD', 'Cupcake Biscoff', 'La golosità in formato cupcake, con cuore di crema Biscoff.', '4,90 €', 4.9, '1 · 3 · 6 · 7'),
       D('chebueno', 'dol', 'MOD', 'Che Bueno', 'Non ha bisogno di presentazione: con cuore di crema Bueno.', '4,90 €', 4.9, '1 · 3 · 6 · 7 · 8'),
       D('cnutella', 'dol', 'ITA', 'Cupcake Nutella', 'Il gusto della merenda italiana, con cuore di Nutella.', '4,90 €', 4.9, '1 · 3 · 6 · 7 · 8'),
-      D('peanut', 'dol', 'MOD', 'Cupcake Peanut', 'Al burro d’arachidi.', '3,90 €', 3.9, '1 · 3 · 5 · 7 · 8'),
       D('brownie', 'dol', 'MOD', 'Brownie', 'Uno tira l’altro.', '3,90 €', 3.9, '1 · 3', { tags: [T.lf] }),
-      D('banana', 'dol', 'MOD', 'Banana bread', 'Gustoso e vegano.', '3,90 €', 3.9, '1', { tags: [T.vegan] }),
+      D('banana', 'dol', 'MOD', 'Banana bread', 'Gustoso e vegano.', '3,90 €', 3.9, '1 · 6', { tags: [T.vegan] }),
       D('pumpkin', 'caf', 'MOD', 'Pumpkin Spice Latte', 'Il latte d’autunno.', '5,00 €', 5, '7', { tags: [T.top] }),
       D('ubelatte', 'caf', 'PHL', 'UBE Latte', 'Gusto esotico vanigliato.', '4,50 €', 4.5, '7', { tags: [T.nuovo] }),
       D('matcha', 'caf', 'JPN', 'Matcha Latte', 'Classico o al mango.', 'Classico 4,50 €\nAl mango 5,50 €', 4.5, '7'),
@@ -871,12 +873,13 @@ class Component extends DCLogic {
       la: '/_blob/9d09328b1d500c5e647474aba9b01ba3', losroques: '/_blob/ac3f0a7ba12bb1b67e556969edefce66', matcha: '/_blob/1f487479e8f411b993c5f4b3f78d96ef',
       mimo: '/_blob/b9e90e271ca766d46ae5b9fe72103bc0', mocktail: '/_blob/78f2b661852f066a1d514a2868fbac78', negroni: '/_blob/3cbf56c6a7e8e1a27747baa3edbd3457',
       nyc: '/_blob/dd5ee3adad759efcc23f5abfbae45380', oreo: '/_blob/6fa5bbb208a5c9d089b3ae2d6f8e25b3', osaka: '/_blob/56567c93ebdfba82c89152277df8eb75',
-      oslo: '/_blob/4d21d77a29a6165cbb42e3ec611e6849', pausa: '/_blob/f566b7dbc462fd97b2cd1fdb9d85dc44', peanut: '/_blob/0df9f73cd45d4e98f7251d8a37bc8955',
+      oslo: '/_blob/4d21d77a29a6165cbb42e3ec611e6849', pausa: '/_blob/f566b7dbc462fd97b2cd1fdb9d85dc44',
       redvelvet: '/_blob/79ef73a26c4dc0b9272f52aeace1a41c', reggie: '/_blob/c8ddea2ebfa0a9bcfb5035d01a58a930', soda: '/_blob/9c990383cf0c24dfdc95c85acc48c868',
       spritz: '/_blob/bef0568669abbc6962302c86415dd744', sweetfries: '/_blob/1496fc17336980e10de59509e37bf3c5', tijuana: '/_blob/0862a7b60fa4d971d73b202557c035d3',
       tostones: '/_blob/0aec7b04b6449163d4470cde51d890b7', traveler: '/_blob/26cef8e9c0978e57162996a6258f71fc', turista: '/_blob/77cdd4ac11e858e1b0c68012b140357d',
       ube: '/_blob/321bf3c723e0b34ebf438b0e6943728c', ubelatte: '/_blob/cc1aad15a186a0ff6f4f3b7b1b5fe8ae',
-      gin: '/_blob/c92cfcfda3e824991977611df2453a2f', cnutella: '/_blob/a192c7f25aee3f34c2055aee51d26ed4', chebueno: '/_blob/557fb6d059e3bbd20ca73c35e9d298c0'
+      gin: '/_blob/c92cfcfda3e824991977611df2453a2f', cnutella: '/_blob/a192c7f25aee3f34c2055aee51d26ed4', chebueno: '/_blob/557fb6d059e3bbd20ca73c35e9d298c0',
+      applepie: '/_blob/9b6bc44001caaf6e4e157a72019eb63a', cheesecake: '/_blob/7d3406ee71f9be95051ba8c9726a476b'
     };
     const byId = {};
     all.forEach((d) => { byId[d.id] = d; });
@@ -1025,7 +1028,7 @@ class Component extends DCLogic {
       window.__KK_LD__ = {
         '@context': 'https://schema.org', '@type': 'Menu', '@id': 'https://keik.it/menu.html#menu',
         name: 'Menu KEIK Modena', url: 'https://keik.it/menu.html', inLanguage: 'it',
-        description: 'Menu completo di KEIK, all day kitchen internazionale in Via Canalino 51 a Modena: prezzi, allergeni e piatti da 12 paesi.',
+        description: 'Menu completo di KEIK, all day kitchen internazionale in Via Canalino 51 a Modena: prezzi, allergeni e piatti da 13 paesi.',
         hasMenuSection: catDefs.map((c) => ({
           '@type': 'MenuSection', name: c.name, description: c.intro || undefined,
           hasMenuItem: all.filter((d) => d.cat === c.id).map((d) => {

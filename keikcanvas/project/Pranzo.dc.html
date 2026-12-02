@@ -151,7 +151,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <p style="margin: 0; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 0.18em; color: #91007D">IL BURGER CON IL NOSTRO PASSAPORTO</p>
 <h2 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: clamp(41px, 4.37vw, 62px); line-height: 1; color: #3B0B40">Carlitos burger, <span class="p-serif" style="color: #91007D">sapore di Venezuela.</span></h2>
 <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #4A2350">Manzo, uovo all’occhio di bue, cheddar, guacamole, lattuga e salsa chipotle. Il burger con l’accento venezuelano, come le radici di KEIK.</p>
-<p style="margin: 0; display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px 14px"><span style="font-family: 'Big Shoulders Display', sans-serif; font-weight: 800; font-size: 44px; color: #3B0B40">12,90 €</span><span style="font-size: 15px; color: #6B4A70">doppio 15,90 € · bacon +3,00 € · patatine +3,00 €</span></p>
+<p style="margin: 0; display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px 14px"><span style="font-family: 'Big Shoulders Display', sans-serif; font-weight: 800; font-size: 44px; color: #3B0B40">13,90 €</span><span style="font-size: 15px; color: #6B4A70">bacon +3,00 € · patatine +3,00 €</span></p>
 <a href="#prenota" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; background: #3B0B40; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 16px; padding: 0 24px; min-height: 52px; border-radius: 999px">Prenota e assaggialo</a>
 </div>
 </div>
@@ -291,8 +291,8 @@ class Component extends DCLogic {
       : { bg: '#FFFFFF', fg: '#3B0B40', border: '#E6DAE4', pressed: 'false' };
     const T = { hot: { tag: 'PICCANTE', tagColor: '#B3261E' }, vegan: { tag: 'VEGANO', tagColor: '#2F7D4F' }, nuovo: { tag: 'NOVITÀ', tagColor: '#91007D' } };
     const all = [
-      { k: 'bur', code: 'VEN', name: 'Carlitos burger', desc: 'Manzo, uovo all’occhio di bue, cheddar, guacamole, lattuga e salsa chipotle.', price: 'Singolo 12,90 €\nDoppio 15,90 €', img: '/_blob/2b59242278e764972cb5814419a21009', t: T.hot, hot: true },
-      { k: 'bur', code: 'USA', name: 'Kevin cheeseburger', desc: 'Manzo, cheddar, bacon croccante e Keik sauce.', price: 'Singolo 11,90 €\nDoppio 14,90 €', img: '/_blob/a018e4da20410f427f6029f5301dee48' },
+      { k: 'bur', code: 'VEN', name: 'Carlitos burger', desc: 'Manzo, uovo all’occhio di bue, cheddar, guacamole, lattuga e salsa chipotle.', price: '13,90 €', img: '/_blob/2b59242278e764972cb5814419a21009', t: T.hot, hot: true },
+      { k: 'bur', code: 'USA', name: 'Kevin cheeseburger', desc: 'Manzo, cheddar e bacon croccante.', price: '13,90 €', img: '/_blob/a018e4da20410f427f6029f5301dee48' },
       { k: 'bur', code: 'MEX', name: 'Frida burrito', desc: 'Manzo, lattuga, guacamole, pico de gallo, cheddar e salsa chipotle.', price: '13,90 €\nCon bacon 16,90 €', img: '/_blob/74ef9e5ac177a5144eb40d7bfe6c055a', t: T.hot, hot: true },
       { k: 'bur', code: 'KOR', name: 'Gangnam burrito', desc: 'Pollo grigliato, kimchi, salsa tonkatsu, lattuga e pomodorini.', price: '13,90 €\nCon avocado 17,40 €', img: '/_blob/de798c5d6feb91ede10f998b8ef10945' },
       { k: 'fus', code: 'MEX', name: 'Tijuana caesar salad', desc: 'Pollo grigliato, pico de gallo, halloumi, crostini e salsa caesar.', price: '12,90 €', img: '/_blob/0862a7b60fa4d971d73b202557c035d3' },
