@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
-<script>(function(){var L=['it','en','es','fr'],l=null,q=(location.search.match(/[?&]lang=([a-z]{2})/)||[])[1];if(q&&L.indexOf(q)>=0){l=q;try{localStorage.setItem('keik-lang',q)}catch(e){}}if(!l){try{l=localStorage.getItem('keik-lang')}catch(e){}if(L.indexOf(l)<0)l=null;}if(!l&&/bot|crawl|spider|slurp|lighthouse|headless/i.test(navigator.userAgent))l='it';if(!l){var n=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||'it'],f=null;for(var i=0;i<n.length;i++){var c=String(n[i]).slice(0,2).toLowerCase();if(c==='it'){f='it';break;}if(!f&&L.indexOf(c)>0)f=c;}l=f||'en';}window.__KLANG__=l;document.documentElement.lang=l;if(l!=='it')document.write('<script src="assets/i18n/'+l+'.js?v=13be4703"><\/script>');})();</script>
+<script>(function(){var L=['it','en','es','fr'],l=null,q=(location.search.match(/[?&]lang=([a-z]{2})/)||[])[1];if(q&&L.indexOf(q)>=0){l=q;try{localStorage.setItem('keik-lang',q)}catch(e){}}if(!l){try{l=localStorage.getItem('keik-lang')}catch(e){}if(L.indexOf(l)<0)l=null;}if(!l&&/bot|crawl|spider|slurp|lighthouse|headless/i.test(navigator.userAgent))l='it';if(!l){var n=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||'it'],f=null;for(var i=0;i<n.length;i++){var c=String(n[i]).slice(0,2).toLowerCase();if(c==='it'){f='it';break;}if(!f&&L.indexOf(c)>0)f=c;}l=f||'en';}window.__KLANG__=l;document.documentElement.lang=l;if(l!=='it')document.write('<script src="assets/i18n/'+l+'.js?v=d209367f"><\/script>');})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Aperitivo e cena in centro a Modena · KEIK by Night</title>
 <meta property="og:type" content="website">
@@ -173,6 +173,9 @@ body{margin:0;background:#070031}
 .bn-ticket-stub{width:120px;flex-shrink:0;border-left:2px dashed rgba(7,0,49,0.45);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:16px;font-family:'Space Mono',monospace;font-size:11px;letter-spacing:0.12em;text-align:center}
 .bn-ticket::before,.bn-ticket::after{content:"";position:absolute;right:111px;width:18px;height:18px;border-radius:50%;background:var(--night)}
 .bn-ticket::before{top:-9px}.bn-ticket::after{bottom:-9px}
+.bn-wt-photo{margin:0;max-width:520px;border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,0.12);box-shadow:0 18px 40px rgba(0,0,0,0.45),0 0 0 6px rgba(250,230,9,0.08)}
+.bn-wt-photo img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:50% 85%}
+@media (max-width:900px){.bn-wt-photo img{aspect-ratio:4/5;object-position:50% 50%}}
 .bn-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;min-width:0}
 .bn-item{display:flex;gap:16px;align-items:center;padding:12px 18px 12px 12px;border-radius:18px;background:rgba(255,255,255,0.05);border:1px solid var(--line)}
 .bn-item img{flex:0 0 72px;width:72px;height:72px;object-fit:cover;border-radius:12px}
@@ -409,6 +412,7 @@ body{margin:0;background:#070031}
 </div>
 <div class="bn-ticket-stub" aria-hidden="true"><span>KB 1900</span><b style="font-size: 18px; letter-spacing: 0.04em">3</b><span>ASSAGGI</span></div>
 </div>
+<figure class="bn-wt-photo"><img src="assets/img/822ac942ed1ea20c43512025eab7bba3-960.webp" alt="Il tagliere World Tour di dicembre su un tavolo di KEIK: pollo croccante con salsa gochujang, tre tostones con pico de gallo e due falafel con hummus" loading="lazy" decoding="async" srcset="assets/img/822ac942ed1ea20c43512025eab7bba3-240.webp 240w, assets/img/822ac942ed1ea20c43512025eab7bba3-480.webp 480w, assets/img/822ac942ed1ea20c43512025eab7bba3-720.webp 720w, assets/img/822ac942ed1ea20c43512025eab7bba3-960.webp 960w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="1400" height="1867" data-kki=""></figure>
 </div>
 <ul class="bn-list">
 <li class="bn-label" style="color: #FF4FB8; padding: 0 4px">Il tagliere di dicembre</li>
@@ -772,6 +776,7 @@ body{margin:0;background:#070031}
 </div>
 <div class="bn-ticket-stub" aria-hidden="true"><span>KB 1900</span><b style="font-size: 18px; letter-spacing: 0.04em">3</b><span>ASSAGGI</span></div>
 </div>
+<figure class="bn-wt-photo"><img src="assets/img/822ac942ed1ea20c43512025eab7bba3.webp" alt="Il tagliere World Tour di dicembre su un tavolo di KEIK: pollo croccante con salsa gochujang, tre tostones con pico de gallo e due falafel con hummus" loading="lazy" decoding="async"></figure>
 </div>
 <ul class="bn-list">
 <li class="bn-label" style="color: #FF4FB8; padding: 0 4px">Il tagliere di dicembre</li>
@@ -1156,7 +1161,7 @@ class Component extends DCLogic {
 </script>
 <script>window.__DC_PROPS__ = {};window.__DC_OVERRIDE__ = {};</script>
 <script src="assets/js/morphdom.min.js?v=0b337db4"></script>
-<script src="assets/js/kimg.js?v=43b0a3b9"></script>
+<script src="assets/js/kimg.js?v=ff6668fa"></script>
 <script src="assets/js/keik-dc.js?v=b9e15fb6"></script>
 <script src="assets/js/kk-track.js?v=faba65d5"></script>
 <script>/* KK-HIDE: su iPhone la barra Prenota si nasconde scorrendo giù (Safari 26 la copre) e riappare scorrendo su */(function(){var y=0,d=document.documentElement;addEventListener("scroll",function(){var n=scrollY;if(Math.abs(n-y)<8)return;d.classList.toggle("kk-down",n>y&&n>160);y=n;},{passive:true});})();</script>
