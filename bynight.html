@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
-<script>(function(){var L=['it','en','es','fr'],l=null,q=(location.search.match(/[?&]lang=([a-z]{2})/)||[])[1];if(q&&L.indexOf(q)>=0){l=q;try{localStorage.setItem('keik-lang',q)}catch(e){}}if(!l){try{l=localStorage.getItem('keik-lang')}catch(e){}if(L.indexOf(l)<0)l=null;}if(!l&&/bot|crawl|spider|slurp|lighthouse|headless/i.test(navigator.userAgent))l='it';if(!l){var n=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||'it'],f=null;for(var i=0;i<n.length;i++){var c=String(n[i]).slice(0,2).toLowerCase();if(c==='it'){f='it';break;}if(!f&&L.indexOf(c)>0)f=c;}l=f||'en';}window.__KLANG__=l;document.documentElement.lang=l;if(l!=='it')document.write('<script src="assets/i18n/'+l+'.js?v=f2926133"><\/script>');})();</script>
+<script>(function(){var L=['it','en','es','fr'],l=null,q=(location.search.match(/[?&]lang=([a-z]{2})/)||[])[1];if(q&&L.indexOf(q)>=0){l=q;try{localStorage.setItem('keik-lang',q)}catch(e){}}if(!l){try{l=localStorage.getItem('keik-lang')}catch(e){}if(L.indexOf(l)<0)l=null;}if(!l&&/bot|crawl|spider|slurp|lighthouse|headless/i.test(navigator.userAgent))l='it';if(!l){var n=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||'it'],f=null;for(var i=0;i<n.length;i++){var c=String(n[i]).slice(0,2).toLowerCase();if(c==='it'){f='it';break;}if(!f&&L.indexOf(c)>0)f=c;}l=f||'en';}window.__KLANG__=l;document.documentElement.lang=l;if(l!=='it')document.write('<script src="assets/i18n/'+l+'.js?v=0a9e4e93"><\/script>');})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Aperitivo e cena in centro a Modena · KEIK by Night</title>
 <meta property="og:type" content="website">
@@ -272,6 +272,21 @@ body{margin:0;background:#070031}
 }
 @media (prefers-reduced-motion:reduce){.bn-flicker,.bn-dot,.bn-blink{animation:none !important}.bn-gate:hover,.bn-card:hover,.bn-btn-pink:hover{transform:none}}
 .kk-bar a[aria-current="page"]::before{background:#FF4FB8 !important}
+.bn-menu-band{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.bn-menucard{display:flex;flex-direction:column;gap:8px;padding:28px;border-radius:24px;background:#FFF8ED;color:#14102B !important;text-decoration:none;border:3px solid #000;box-shadow:6px 6px 0 #F2DB0D}
+.bn-menucard-k{font-family:'Space Mono',monospace;font-size:12px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:#A6038B}
+.bn-menucard-h{font-weight:800;font-size:clamp(24px,2.6vw,32px);line-height:1.1;text-transform:uppercase;color:#580259}
+.bn-menucard-d{font-size:15px;line-height:1.55;color:#4A4370}
+.bn-menucard-b{align-self:flex-start;margin-top:auto;display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:#F2DB0D;border:2px solid #000;font-weight:700;font-size:16px;color:#000}
+.bn-bqcard{display:grid;grid-template-columns:96px minmax(0,1fr);gap:18px;align-items:center;padding:24px;border-radius:24px;background:linear-gradient(160deg,#91007D 0%,#2A0830 80%);color:#FFFFFF !important;text-decoration:none;box-shadow:0 14px 30px rgba(0,0,0,0.35)}
+.bn-bqcard img{display:block;width:96px;height:auto;animation:bnbq 3.2s ease-in-out infinite;transform-origin:50% 90%}
+@keyframes bnbq{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-6px) rotate(3deg)}}
+.bn-bqcard-k{font-family:'Space Mono',monospace;font-size:11px;letter-spacing:0.14em;color:#F6E58D}
+.bn-bqcard-h{font-family:'Big Shoulders Display',sans-serif;font-weight:700;font-size:30px;line-height:1}
+.bn-bqcard-d{font-size:14px;line-height:1.45;color:#F0DDF0}
+.bn-bqcard-b{align-self:flex-start;display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;background:#F6E58D;color:#2A0830;font-weight:700;font-size:15px}
+@media (max-width:900px){.bn-menu-band{grid-template-columns:minmax(0,1fr) !important}.bn-menucard,.bn-bqcard{padding:22px}.bn-bqcard{grid-template-columns:72px minmax(0,1fr)}.bn-bqcard img{width:72px}}
+@media (prefers-reduced-motion:reduce){.bn-bqcard img{animation:none}}
 /* KK */ .kk-bar{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}.kk-bar::-webkit-scrollbar{display:none}.kk-bar a{flex-shrink:0;white-space:nowrap}[id]{scroll-margin-top:56px}.kk-bar a[aria-current="page"]::before{content:"";position:absolute;left:50%;top:calc(50% - 16px);width:5px;height:5px;border-radius:50%;background:#F2B8E6;transform:translateX(-50%)}.kk-bar[data-more]{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 56px),transparent)}.kk-bar[data-less]{-webkit-mask-image:linear-gradient(to right,transparent,#000 40px);mask-image:linear-gradient(to right,transparent,#000 40px)}.kk-bar[data-more][data-less]{-webkit-mask-image:linear-gradient(to right,transparent,#000 40px,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(to right,transparent,#000 40px,#000 calc(100% - 56px),transparent)}.kk-bar a:hover{background:rgba(255,255,255,0.12) !important}.kk-sitemap{display:grid;grid-template-columns:1.2fr repeat(3,minmax(0,1fr));gap:32px}.kk-sitemap a:hover{color:#FFFFFF !important}.kk-lang{display:inline-flex;gap:3px;flex-shrink:0;margin-left:6px}.kk-lang button{font:500 12px "Space Mono",monospace;min-width:36px;min-height:30px;border-radius:6px;border:1px solid rgba(255,255,255,0.28);background:transparent;color:#F1E3F0;cursor:pointer;padding:0 6px}.kk-lang button[aria-pressed="true"],.kk-langm[aria-pressed="true"]{background:#FFFFFF !important;color:#2A0830 !important;border-color:#FFFFFF !important}@media (max-width:960px){.kk-sitemap{grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:24px !important}.kk-inner{padding-left:16px !important;padding-right:16px !important}}
 </style>
 </head>
@@ -288,6 +303,7 @@ body{margin:0;background:#070031}
 <a href="#cena" style="color: #FFF8EE; text-decoration: none">Cena</a>
 <a href="#drink" style="color: #FFF8EE; text-decoration: none">Drink</a>
 <a href="#info" style="color: #FFF8EE; text-decoration: none">Info</a>
+<a href="menu-bynight.html" style="color: #FAE609; text-decoration: none">Menu completo</a>
 </nav>
 <a href="#prenota" class="bn-btn bn-btn-pink bn-headbtn" style="min-height: 46px; padding: 0 22px; font-size: 15px">Prenota il tavolo</a>
 </div>
@@ -307,7 +323,7 @@ body{margin:0;background:#070031}
 <p class="bn-label" style="display: flex; align-items: center; gap: 12px"><span class="bn-dot" aria-hidden="true"></span>Giovedì · Venerdì · Sabato · dalle 19:00</p>
 <h1 class="bn-display bn-h1"><span class="bn-h1-kw">Aperitivo e cena in centro a Modena</span>La sera,<br>il viaggio<br><span class="bn-neon bn-flicker">continua.</span></h1>
 <p class="bn-lead">Di giorno KEIK ti porta a fare brunch in giro per il mondo. La sera ti porta a cena: il tagliere World Tour con tre assaggi dal mondo, burger che hanno fatto il giro del pianeta e drink da condividere, nel centro storico di Modena.</p>
-<div style="display: flex; gap: 12px; flex-wrap: wrap"><a href="#prenota" class="bn-btn bn-btn-pink" style="min-height: 54px">Prenota il tavolo</a><a href="#cena" class="bn-btn bn-btn-ghost" style="min-height: 54px">Guarda cosa si mangia</a></div>
+<div style="display: flex; gap: 12px; flex-wrap: wrap"><a href="#prenota" class="bn-btn bn-btn-pink" style="min-height: 54px">Prenota il tavolo</a><a href="menu-bynight.html" class="bn-btn bn-btn-ghost" style="min-height: 54px">Sfoglia il menu</a></div>
 <p style="margin: 0; display: flex; flex-wrap: wrap; gap: 8px"><span class="bn-chip">19:00 – 22:00</span><span class="bn-chip">Via Canalino 51, Modena</span><span class="bn-chip">Gruppi da 4: meglio prenotare</span></p>
 </div>
 <figure class="bn-frame">
@@ -481,6 +497,27 @@ body{margin:0;background:#070031}
 </section>
 
 
+<section aria-label="Menu completo e Brady’s Quest" style="padding: 8px 0 72px; background: #070031">
+<div class="bn-wrap bn-menu-band">
+<a href="menu-bynight.html" class="bn-menucard" style="min-height: 120px">
+<span class="bn-menucard-k">Il menu completo</span>
+<span class="bn-menucard-h">Sfoglia il menu della sera</span>
+<span class="bn-menucard-d">Contorni, extra, cocktail, birre, bibite e dolci, con prezzi e allergeni. È il menu che trovi al tavolo, in italiano, inglese, spagnolo e francese.</span>
+<span class="bn-menucard-b">Apri il menu →</span>
+</a>
+<a href="https://gioco.keik.it" class="bn-bqcard" style="min-height: 120px">
+<img src="assets/img/edc45f5c564648d4837f9724b431c355-480.webp" alt="Brady, il bradipo aviatore di KEIK, con cuffia, occhialoni e sciarpa viola, che saluta" loading="lazy" decoding="async" srcset="assets/img/edc45f5c564648d4837f9724b431c355-240.webp 240w, assets/img/edc45f5c564648d4837f9724b431c355-480.webp 480w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="590" height="640" data-kki="">
+<span style="display: flex; flex-direction: column; gap: 6px; min-width: 0">
+<span class="bn-bqcard-k">🎮 MENTRE ASPETTI</span>
+<span class="bn-bqcard-h">Gioca a Brady’s Quest</span>
+<span class="bn-bqcard-d">Aiuta Brady a consegnare il caffè prima che chiuda l’imbarco!</span>
+<span class="bn-bqcard-b">Gioca ora →</span>
+</span>
+</a>
+</div>
+</section>
+
+
 <section id="drink" aria-labelledby="bn-drink" class="bn-sec bn-drink">
 <div class="bn-wrap bn-two">
 <div style="display: flex; flex-direction: column; gap: 28px; min-width: 0">
@@ -629,6 +666,7 @@ body{margin:0;background:#070031}
 <a href="#cena" style="color: #FFF8EE; text-decoration: none">Cena</a>
 <a href="#drink" style="color: #FFF8EE; text-decoration: none">Drink</a>
 <a href="#info" style="color: #FFF8EE; text-decoration: none">Info</a>
+<a href="menu-bynight.html" style="color: #FAE609; text-decoration: none">Menu completo</a>
 </nav>
 <a href="#prenota" class="bn-btn bn-btn-pink bn-headbtn" style="min-height: 46px; padding: 0 22px; font-size: 15px">Prenota il tavolo</a>
 </div>
@@ -648,7 +686,7 @@ body{margin:0;background:#070031}
 <p class="bn-label" style="display: flex; align-items: center; gap: 12px"><span class="bn-dot" aria-hidden="true"></span>Giovedì · Venerdì · Sabato · dalle 19:00</p>
 <h1 class="bn-display bn-h1"><span class="bn-h1-kw">Aperitivo e cena in centro a Modena</span>La sera,<br>il viaggio<br><span class="bn-neon bn-flicker">continua.</span></h1>
 <p class="bn-lead">Di giorno KEIK ti porta a fare brunch in giro per il mondo. La sera ti porta a cena: il tagliere World Tour con tre assaggi dal mondo, burger che hanno fatto il giro del pianeta e drink da condividere, nel centro storico di Modena.</p>
-<div style="display: flex; gap: 12px; flex-wrap: wrap"><a href="#prenota" class="bn-btn bn-btn-pink" style="min-height: 54px">Prenota il tavolo</a><a href="#cena" class="bn-btn bn-btn-ghost" style="min-height: 54px">Guarda cosa si mangia</a></div>
+<div style="display: flex; gap: 12px; flex-wrap: wrap"><a href="#prenota" class="bn-btn bn-btn-pink" style="min-height: 54px">Prenota il tavolo</a><a href="menu-bynight.html" class="bn-btn bn-btn-ghost" style="min-height: 54px">Sfoglia il menu</a></div>
 <p style="margin: 0; display: flex; flex-wrap: wrap; gap: 8px"><span class="bn-chip">19:00 – 22:00</span><span class="bn-chip">Via Canalino 51, Modena</span><span class="bn-chip">Gruppi da 4: meglio prenotare</span></p>
 </div>
 <figure class="bn-frame">
@@ -818,6 +856,27 @@ body{margin:0;background:#070031}
 <div class="bn-card-b"><div class="bn-card-top"><span class="bn-flag">Sei paesi · da condividere</span><span class="bn-price">20,90 €</span></div><h3 class="bn-name">Il Turista</h3><p class="bn-desc">Il tagliere da sei paesi: tartine al formaggio, tostones, falafel, patate dolci, nachos con guacamole e olive.</p></div>
 </article>
 </div>
+</div>
+</section>
+
+<!-- MENU COMPLETO E BRADY'S QUEST -->
+<section aria-label="Menu completo e Brady’s Quest" style="padding: 8px 0 72px; background: #070031">
+<div class="bn-wrap bn-menu-band">
+<a href="menu-bynight.html" class="bn-menucard" style="min-height: 120px">
+<span class="bn-menucard-k">Il menu completo</span>
+<span class="bn-menucard-h">Sfoglia il menu della sera</span>
+<span class="bn-menucard-d">Contorni, extra, cocktail, birre, bibite e dolci, con prezzi e allergeni. È il menu che trovi al tavolo, in italiano, inglese, spagnolo e francese.</span>
+<span class="bn-menucard-b">Apri il menu →</span>
+</a>
+<a href="https://gioco.keik.it" class="bn-bqcard" style="min-height: 120px">
+<img src="assets/img/edc45f5c564648d4837f9724b431c355.webp" alt="Brady, il bradipo aviatore di KEIK, con cuffia, occhialoni e sciarpa viola, che saluta" loading="lazy" decoding="async">
+<span style="display: flex; flex-direction: column; gap: 6px; min-width: 0">
+<span class="bn-bqcard-k">🎮 MENTRE ASPETTI</span>
+<span class="bn-bqcard-h">Gioca a Brady’s Quest</span>
+<span class="bn-bqcard-d">Aiuta Brady a consegnare il caffè prima che chiuda l’imbarco!</span>
+<span class="bn-bqcard-b">Gioca ora →</span>
+</span>
+</a>
 </div>
 </section>
 
@@ -1006,7 +1065,7 @@ class Component extends DCLogic {
 </script>
 <script>window.__DC_PROPS__ = {};window.__DC_OVERRIDE__ = {};</script>
 <script src="assets/js/morphdom.min.js?v=0b337db4"></script>
-<script src="assets/js/kimg.js?v=d5767023"></script>
+<script src="assets/js/kimg.js?v=87fb078d"></script>
 <script src="assets/js/keik-dc.js?v=b9e15fb6"></script>
 <script src="assets/js/kk-track.js?v=faba65d5"></script>
 <script>/* KK-HIDE: su iPhone la barra Prenota si nasconde scorrendo giù (Safari 26 la copre) e riappare scorrendo su */(function(){var y=0,d=document.documentElement;addEventListener("scroll",function(){var n=scrollY;if(Math.abs(n-y)<8)return;d.classList.toggle("kk-down",n>y&&n>160);y=n;},{passive:true});})();</script>
