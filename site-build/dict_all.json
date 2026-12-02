@@ -11508,5 +11508,35 @@
   "Full menu",
   "Menú completo",
   "Menu complet"
+ ],
+ "Partenze": [
+  "Departures",
+  "Salidas",
+  "Départs"
+ ],
+ "Imbarco 19:00": [
+  "Boarding 7 pm",
+  "Embarque 19:00",
+  "Embarquement 19h"
+ ],
+ "Volo KB 1900": [
+  "Flight KB 1900",
+  "Vuelo KB 1900",
+  "Vol KB 1900"
+ ],
+ "Destinazione?": [
+  "Destination?",
+  "¿Destino?",
+  "Destination ?"
+ ],
+ "+ patatine crispy": [
+  "+ crispy fries",
+  "+ patatas crujientes",
+  "+ frites crispy"
+ ],
+ "Passa sopra il tabellone": [
+  "Hover over the board",
+  "Pasa el ratón por el panel",
+  "Survole le tableau"
  ]
 }

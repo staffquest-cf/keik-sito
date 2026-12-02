@@ -72,7 +72,6 @@ body{margin:0;background:#070031}
 /* burger della stagione: riquadro lilla come sul cartaceo */
 .mn-season{position:relative;background:var(--lilac);border:3px solid var(--lilac-line);border-radius:16px;padding:26px 16px 14px;margin-top:12px}
 .mn-badge{position:absolute;top:-14px;left:50%;transform:translateX(-50%);padding:3px 16px;background:var(--lilac);border:3px solid var(--lilac-line);border-radius:8px;font-weight:800;font-size:12px;letter-spacing:0.06em;text-transform:uppercase;color:var(--plum);white-space:nowrap}
-.mn-fries{margin:0;align-self:flex-start;display:flex;align-items:center;gap:10px;padding:10px 16px;border:2px solid var(--yellow);border-radius:12px;background:#FFFBE0;font-weight:700;font-size:15px;color:var(--ink)}
 /* apericena World Tour */
 .mn-wt{grid-column:1/-1;display:flex;flex-direction:column;gap:4px;padding:22px 22px 20px;border-radius:18px;background:#FFFFFF;border:2px solid #000;box-shadow:4px 4px 0 var(--magenta)}
 .mn-wt-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:6px 16px}
@@ -155,6 +154,9 @@ body{margin:0;background:#070031}
 }
 @media (prefers-reduced-motion:reduce){.mn-bq-brady{animation:none}}
 
+.kk-flap{display:block;max-width:560px;min-height:128px;cursor:pointer}
+.kk-flap>span{display:none}
+.kk-flap{width:100%}
 /* KK */ .kk-bar{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}.kk-bar::-webkit-scrollbar{display:none}.kk-bar a{flex-shrink:0;white-space:nowrap}[id]{scroll-margin-top:56px}.kk-bar a[aria-current="page"]::before{content:"";position:absolute;left:50%;top:calc(50% - 16px);width:5px;height:5px;border-radius:50%;background:#F2B8E6;transform:translateX(-50%)}.kk-bar[data-more]{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 56px),transparent)}.kk-bar[data-less]{-webkit-mask-image:linear-gradient(to right,transparent,#000 40px);mask-image:linear-gradient(to right,transparent,#000 40px)}.kk-bar[data-more][data-less]{-webkit-mask-image:linear-gradient(to right,transparent,#000 40px,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(to right,transparent,#000 40px,#000 calc(100% - 56px),transparent)}.kk-bar a:hover{background:rgba(255,255,255,0.12) !important}.kk-sitemap{display:grid;grid-template-columns:1.2fr repeat(3,minmax(0,1fr));gap:32px}.kk-sitemap a:hover{color:#FFFFFF !important}.kk-lang{display:inline-flex;gap:3px;flex-shrink:0;margin-left:6px}.kk-lang button{font:500 12px "Space Mono",monospace;min-width:36px;min-height:30px;border-radius:6px;border:1px solid rgba(255,255,255,0.28);background:transparent;color:#F1E3F0;cursor:pointer;padding:0 6px}.kk-lang button[aria-pressed="true"],.kk-langm[aria-pressed="true"]{background:#FFFFFF !important;color:#2A0830 !important;border-color:#FFFFFF !important}@media (max-width:960px){.kk-sitemap{grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:24px !important}.kk-inner{padding-left:16px !important;padding-right:16px !important}}
 .kk-bar a[aria-current="page"]::before{background:#FF4FB8 !important}
 </style>
@@ -210,7 +212,7 @@ body{margin:0;background:#070031}
 <!-- DAL MONDO AL TAVOLO -->
 <section id="mondo" class="mn-sec" aria-labelledby="mn-s2">
 <div class="mn-tab"><span class="mn-tab-i" aria-hidden="true">🌍</span><h2 id="mn-s2" class="mn-tab-t">Dal mondo al tavolo</h2><span class="mn-tab-a" aria-hidden="true">↓</span></div>
-<p class="mn-fries"><span aria-hidden="true">🍟</span>Tutti i nostri burger e burrito sono accompagnati da patatine crispy</p>
+<div class="kk-flap" role="img" aria-label="Tutti i nostri burger e burrito sono accompagnati da patatine crispy"><span data-k="lab">Partenze</span><span data-k="st">Imbarco 19:00</span><span data-k="i1">Volo KB 1900</span><span data-k="i2">Destinazione?</span><span data-k="o1">Burger e burrito</span><span data-k="o2">+ patatine crispy</span><span data-k="hint">Passa sopra il tabellone</span></div>
 <div class="mn-grid">
 <article class="mn-item mn-season"><span class="mn-badge">Burger della stagione</span><div class="mn-txt"><div class="mn-head"><h3 class="mn-name"><span>Seoul After Dark</span></h3><span class="mn-price">15,90 €</span></div><p class="mn-desc">Pollo croccante con glassatura YangNyeom, lattuga iceberg, cetriolini, sesamo tostato, cipollotto e un velo di maionese</p><p class="mn-al"><span class="mn-al-l">Allergeni:</span><span class="mn-al-w">glutine</span><span class="mn-al-w">uova</span><span class="mn-al-w">soia</span><span class="mn-al-w">latte</span><span class="mn-al-w">sedano</span><span class="mn-al-w">senape</span><span class="mn-al-w">sesamo</span></p></div><figure class="mn-ph"><img src="/_blob/1e4e0139563f965884e0ea3e84251ecf" alt="Il burger Seoul After Dark con pollo croccante glassato" loading="lazy" decoding="async"><img src="/_blob/489e4f9d98e7992a779297b47d5beb00" alt="Corea del Sud" class="mn-pin" loading="lazy" decoding="async"></figure></article><article class="mn-item mn-season"><span class="mn-badge">Burger della stagione</span><div class="mn-txt"><div class="mn-head"><h3 class="mn-name"><span>Zermatt</span></h3><span class="mn-price">17,90 €</span></div><p class="mn-desc">Potato bun con 150 g di manzo, raclette fusa, cipolla caramellata, speck croccante e un velo di senape</p><p class="mn-al"><span class="mn-al-l">Allergeni:</span><span class="mn-al-w">glutine</span><span class="mn-al-w">uova</span><span class="mn-al-w">soia</span><span class="mn-al-w">latte</span><span class="mn-al-w">sedano</span><span class="mn-al-w">senape</span></p></div><figure class="mn-ph"><img src="/_blob/ebc69d9bb06c876535571445a2400e11" alt="Il burger Zermatt con raclette fusa e speck croccante" loading="lazy" decoding="async"><img src="/_blob/cf7a3d65a3fd3e8c57894359a9263f73" alt="Svizzera" class="mn-pin" loading="lazy" decoding="async"></figure></article><article class="mn-item"><div class="mn-txt"><div class="mn-head"><h3 class="mn-name"><span>Kevin cheeseburger</span></h3><span class="mn-price">16,90 €</span></div><p class="mn-desc">Potato bun con 150 g di manzo❄, cheddar, bacon❄ croccante, salsa Keik e patatine crunchy</p><p class="mn-al"><span class="mn-al-l">Allergeni:</span><span class="mn-al-w">glutine</span><span class="mn-al-w">uova</span><span class="mn-al-w">soia</span><span class="mn-al-w">latte</span><span class="mn-al-w">sedano</span><span class="mn-al-w">senape</span></p></div><figure class="mn-ph"><img src="/_blob/58f9983b53fdc82ecfc484a7c2779752" alt="Il Kevin cheeseburger con bacon" loading="lazy" decoding="async"><img src="/_blob/bc68bcc663feb3d3facefcd6bd33d368" alt="Stati Uniti" class="mn-pin" loading="lazy" decoding="async"></figure></article><article class="mn-item"><div class="mn-txt"><div class="mn-head"><h3 class="mn-name"><span>Carlitos</span></h3><span class="mn-price">16,90 €</span></div><p class="mn-desc">Potato bun con 150 g di manzo❄, uovo all’occhio, cheddar, guacamole, lattuga, salsa chipotle e patatine crunchy</p><p class="mn-al"><span class="mn-al-l">Allergeni:</span><span class="mn-al-w">glutine</span><span class="mn-al-w">uova</span><span class="mn-al-w">soia</span><span class="mn-al-w">latte</span><span class="mn-al-w">senape</span></p></div><figure class="mn-ph"><img src="/_blob/f122deef94330a42659aaa4880849498" alt="Il burger Carlitos con uovo all’occhio di bue" loading="lazy" decoding="async"><img src="/_blob/4436cb88579b48eae3d9e2c41638b4b7" alt="Venezuela" class="mn-pin" loading="lazy" decoding="async"></figure></article><article class="mn-item"><div class="mn-txt"><div class="mn-head"><h3 class="mn-name"><span>Frida</span></h3><span class="mn-price">16,90 €</span></div><p class="mn-desc">Burrito di carne❄ con lattuga, guacamole, pico de gallo, cheddar, salsa chipotle e patatine crunchy</p><p class="mn-al"><span class="mn-al-l">Allergeni:</span><span class="mn-al-w">glutine</span><span class="mn-al-w">uova</span><span class="mn-al-w">soia</span><span class="mn-al-w">latte</span><span class="mn-al-w">senape</span></p></div><figure class="mn-ph"><img src="/_blob/227cc7896b21c956c488a2ed83918e3b" alt="Il Frida burrito tagliato a metà" loading="lazy" decoding="async"><img src="/_blob/6523b6fcfebbacfe84256095ada0aed0" alt="Messico" class="mn-pin" loading="lazy" decoding="async"></figure></article><article class="mn-item"><div class="mn-txt"><div class="mn-head"><h3 class="mn-name"><span>Tijuana Caesar Salad</span></h3><span class="mn-price">12,90 €</span></div><p class="mn-desc">Insalata, pollo grigliato❄, pico de gallo, halloumi alla piastra, crostini e salsa caesar</p><p class="mn-al"><span class="mn-al-l">Allergeni:</span><span class="mn-al-w">glutine</span><span class="mn-al-w">uova</span><span class="mn-al-w">latte</span><span class="mn-al-w">sedano</span><span class="mn-al-w">sesamo</span></p></div><figure class="mn-ph"><img src="/_blob/0c692efc2570481be708c0fdc627c123" alt="La Tijuana caesar salad con pollo grigliato e halloumi" loading="lazy" decoding="async"><img src="/_blob/6523b6fcfebbacfe84256095ada0aed0" alt="Messico" class="mn-pin" loading="lazy" decoding="async"></figure></article><article class="mn-item"><div class="mn-txt"><div class="mn-head"><h3 class="mn-name"><span>Hummus &amp; Falafel</span></h3><span class="mn-price">13,90 €</span></div><p class="mn-desc">Hummus fatto in casa, falafel❄ croccanti, avocado, datterini, misticanza e olio alla paprika</p><p class="mn-al"><span class="mn-al-l">Allergeni:</span><span class="mn-al-w">glutine</span><span class="mn-al-w">sesamo</span></p><span class="mn-tag mn-tag-v">Vegano</span></div><figure class="mn-ph"><img src="/_blob/5abd8616245ff5a2d0c8773518e83c20" alt="Hummus e falafel con avocado e datterini" loading="lazy" decoding="async"><img src="/_blob/f94b6fa6664b6ea3d45a9ce8f93ac929" alt="Libano" class="mn-pin" loading="lazy" decoding="async"></figure></article>
 </div>
@@ -303,8 +305,97 @@ body{margin:0;background:#070031}
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":7400}}'>
 class Component extends DCLogic {
+  // Tabellone partenze (banner patatine): le lettere girano come in aeroporto. Al passaggio del mouse mostra «Burger e burrito + patatine crispy»;
+  // sul telefono gira da solo quando il tabellone entra nello schermo (e si può toccare). I testi sono negli <span data-k> della pagina, così si traducono.
+  // Il disegno vive in uno shadow DOM: così gli aggiornamenti della pagina (morphdom) non lo cancellano.
+  flap() {
+    const host = document.querySelector('.kk-flap');
+    if (!host || window.__KK_PRERENDER__) return;
+    if (host._kkRefresh) { host._kkRefresh(); return; }
+    const sr = host.attachShadow({ mode: 'open' });
+    sr.innerHTML = '<style>'
+      + ':host{display:block}'
+      + '.b{background:#0C0A16;border:1px solid rgba(255,255,255,0.10);border-radius:14px;padding:12px 16px 14px;box-shadow:0 12px 26px rgba(0,0,0,0.35),inset 0 1px 0 rgba(255,255,255,0.06);cursor:default;user-select:none;-webkit-tap-highlight-color:transparent}'
+      + '.h{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 0 10px;font-family:"Space Mono",monospace;font-size:11px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase}'
+      + '.l{color:#F2DB0D}.s{display:inline-flex;align-items:center;gap:7px;color:#C9C6EA}'
+      + '.s i{width:7px;height:7px;border-radius:50%;background:#FAE609;box-shadow:0 0 8px #FAE609;animation:bl 1.4s steps(2,end) infinite}'
+      + '@keyframes bl{50%{opacity:0.15}}'
+      + '.r{display:flex;gap:3px;margin-top:4px}'
+      + '.c{position:relative;flex:none;width:var(--cw,18px);height:calc(var(--cw,18px) * 1.42);border-radius:3px;background:linear-gradient(#262335 0 50%,#1B1928 50% 100%);box-shadow:inset 0 -1px 0 rgba(0,0,0,0.6);display:flex;align-items:center;justify-content:center;overflow:hidden}'
+      + '.c::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:rgba(0,0,0,0.75)}'
+      + '.c b{font-family:"Space Mono",monospace;font-weight:700;font-size:calc(var(--cw,18px) * 0.8);line-height:1;color:#FFF4C2}'
+      + ':host([data-state="on"]) .c b{color:#FAE609;text-shadow:0 0 10px rgba(250,230,9,0.35)}'
+      + '.c.f b{animation:fl 0.1s ease-in}'
+      + '@keyframes fl{0%{transform:scaleY(1)}50%{transform:scaleY(0.08)}100%{transform:scaleY(1)}}'
+      + '.t{display:none;margin:10px 0 0;font-family:"Space Mono",monospace;font-size:11px;letter-spacing:0.08em;color:#8F8AB0}'
+      + '@media (hover:hover){.t{display:block}}'
+      + '@media (prefers-reduced-motion:reduce){.s i{animation:none}}'
+      + '</style><div class="b" part="board"><div class="h"><span class="l"></span><span class="s"><i></i><span class="st"></span></span></div><div class="r"></div><div class="r"></div><p class="t"></p></div>';
+    const CH = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
+    const reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const hover = window.matchMedia && matchMedia('(hover: hover)').matches;
+    const rows = [...sr.querySelectorAll('.r')];
+    const txt = (k) => { const e = host.querySelector('[data-k="' + k + '"]'); return e ? e.textContent.replace(/\s+/g, ' ').trim() : ''; };
+    let state = 'idle', N = 0, timers = [], sig = '';
+    const texts = () => ({ idle: [txt('i1'), txt('i2')].map((s) => s.toUpperCase()), on: [txt('o1'), txt('o2')].map((s) => s.toUpperCase()) });
+    const fit = () => {
+      const w = host.clientWidth - 34;
+      const cw = Math.max(9, Math.min(32, Math.floor((w - (N - 1) * 3) / N)));
+      host.style.setProperty('--cw', cw + 'px');
+    };
+    const put = (c, ch) => { c.firstChild.textContent = ch === ' ' ? ' ' : ch; };
+    const show = (st, instant) => {
+      state = st; host.setAttribute('data-state', st);
+      timers.forEach(clearTimeout); timers = [];
+      const t = texts()[st];
+      rows.forEach((r, ri) => {
+        const line = (t[ri] || '').padEnd(N, ' ');
+        [...r.children].forEach((c, i) => {
+          const fin = line[i] || ' ';
+          const now = c.firstChild.textContent === ' ' ? ' ' : c.firstChild.textContent;
+          if (instant || reduce) { put(c, fin); return; }
+          if (now === fin) return;
+          let k = 4 + Math.floor(Math.random() * 6);
+          const step = () => {
+            c.classList.remove('f'); void c.offsetWidth; c.classList.add('f');
+            if (k-- <= 0) { put(c, fin); return; }
+            put(c, CH[Math.floor(Math.random() * CH.length)]);
+            timers.push(setTimeout(step, 55));
+          };
+          timers.push(setTimeout(step, i * 30 + ri * 110));
+        });
+      });
+    };
+    const build = () => {
+      const t = texts();
+      const s = JSON.stringify([t, txt('lab'), txt('st'), txt('hint')]);
+      if (s === sig) { fit(); host.setAttribute('data-state', state); return; } // niente di cambiato: la pagina si è aggiornata e ha tolto misure e stato, li rimettiamo
+      sig = s;
+      N = Math.max(1, ...t.idle.map((x) => x.length), ...t.on.map((x) => x.length));
+      rows.forEach((r) => { r.innerHTML = ''; for (let i = 0; i < N; i++) { const c = document.createElement('span'); c.className = 'c'; c.appendChild(document.createElement('b')); put(c, ' '); r.appendChild(c); } });
+      sr.querySelector('.l').textContent = '✈ ' + txt('lab');
+      sr.querySelector('.st').textContent = txt('st');
+      sr.querySelector('.t').textContent = txt('hint');
+      fit(); show(state, true);
+    };
+    host._kkRefresh = build;
+    build();
+    if (hover) {
+      host.addEventListener('mouseenter', () => show('on'));
+      host.addEventListener('mouseleave', () => show('idle'));
+    }
+    host.addEventListener('click', () => show(state === 'on' ? 'idle' : 'on'));
+    if (!hover && 'IntersectionObserver' in window) {
+      const io = new IntersectionObserver((es) => {
+        if (es.some((e) => e.isIntersecting)) { io.disconnect(); timers.push(setTimeout(() => show('on'), 450)); }
+      }, { threshold: 0.6 });
+      io.observe(host);
+    }
+    window.addEventListener('resize', fit);
+  }
   renderVals() { return {}; }
   componentDidMount() {
+    this.flap();
     // La barra delle categorie resta sotto la barra del sito (che cambia altezza tra telefono e computer)
     const fit = () => { const b = document.querySelector('nav[aria-label="Pagine del sito"]'); if (b) document.documentElement.style.setProperty('--mn-top', b.offsetHeight + 'px'); };
     fit(); this._fit = fit; window.addEventListener('resize', fit);
@@ -317,6 +408,7 @@ class Component extends DCLogic {
       document.querySelectorAll('.mn-sec').forEach((s) => this._io.observe(s));
     }
   }
+  componentDidUpdate() { this.flap(); } // cambio lingua: il tabellone rilegge i testi
   componentWillUnmount() { window.removeEventListener('resize', this._fit); if (this._io) this._io.disconnect(); }
 }
 </script>
