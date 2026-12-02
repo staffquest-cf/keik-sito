@@ -11189,16 +11189,6 @@
   "Nueve piezas de pollo crujiente❄ con salsa gochujang, cebolleta y semillas tostadas. Para comer con las manos y compartir en el centro de la mesa.",
   "Neuf morceaux de poulet croustillant❄ sauce gochujang, oignon nouveau et graines grillées. À manger avec les mains et à partager au milieu de la table."
  ],
- "Pollo croccante con glassatura YangNyeom, lattuga iceberg, cetriolini, sesamo tostato, cipollotto e un velo di maionese": [
-  "Crispy chicken with YangNyeom glaze, iceberg lettuce, pickles, toasted sesame, spring onion and a touch of mayonnaise",
-  "Pollo crujiente con glaseado YangNyeom, lechuga iceberg, pepinillos, sésamo tostado, cebolleta y un toque de mayonesa",
-  "Poulet croustillant glacé YangNyeom, laitue iceberg, cornichons, sésame grillé, oignon nouveau et un voile de mayonnaise"
- ],
- "Potato bun con 150 g di manzo, raclette fusa, cipolla caramellata, speck croccante e un velo di senape": [
-  "Potato bun with a 150 g beef patty, melted raclette, caramelised onion, crispy speck and a touch of mustard",
-  "Potato bun con 150 g de ternera, raclette fundida, cebolla caramelizada, speck crujiente y un toque de mostaza",
-  "Potato bun avec 150 g de bœuf, raclette fondue, oignon caramélisé, speck croustillant et un voile de moutarde"
- ],
  "Potato bun con 150 g di manzo❄, cheddar, bacon❄ croccante, salsa Keik e patatine crunchy": [
   "Potato bun with a 150 g beef patty❄, cheddar, crispy bacon❄, Keik sauce and crunchy fries",
   "Potato bun con 150 g de ternera❄, cheddar, bacon❄ crujiente, salsa Keik y patatas crunchy",
@@ -11588,5 +11578,15 @@
   "Hover over the board",
   "Pasa el ratón por el panel",
   "Survole le tableau"
+ ],
+ "Pollo croccante con glassatura YangNyeom, lattuga iceberg, cetriolini, sesamo tostato, cipollotto, un velo di maionese e patatine crunchy": [
+  "Crispy chicken with YangNyeom glaze, iceberg lettuce, pickles, toasted sesame, spring onion, a touch of mayonnaise and crunchy fries",
+  "Pollo crujiente con glaseado YangNyeom, lechuga iceberg, pepinillos, sésamo tostado, cebolleta, un toque de mayonesa y patatas crunchy",
+  "Poulet croustillant glacé YangNyeom, laitue iceberg, cornichons, sésame grillé, oignon nouveau, un voile de mayonnaise et frites crunchy"
+ ],
+ "Potato bun con 150 g di manzo, raclette fusa, cipolla caramellata, speck croccante, un velo di senape e patatine crunchy": [
+  "Potato bun with a 150 g beef patty, melted raclette, caramelised onion, crispy speck, a touch of mustard and crunchy fries",
+  "Potato bun con 150 g de ternera, raclette fundida, cebolla caramelizada, speck crujiente, un toque de mostaza y patatas crunchy",
+  "Potato bun avec 150 g de bœuf, raclette fondue, oignon caramélisé, speck croustillant, un voile de moutarde et frites crunchy"
  ]
 }
