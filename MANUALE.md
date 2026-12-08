@@ -64,6 +64,8 @@ Repository: `staffquest-cf/keik-sito` (pubblico).
 - Buoni regalo: Gift Up. Clienti: Pienissimo. WhatsApp: 353 4732354. Telefono: 059 8396468.
 - Search Console: proprietà Dominio `keik.it` (verificata con TXT), sitemap inviata.
 
+- Attenzione (8/12/2026): se il prerender fallisce (errore Playwright «Executable doesn't exist»), `pubprod.sh` pubblica pagine senza prerender (molto più piccole, ~11.000 righe in meno nel commit). Causa: il Playwright installato da `npm install` in `site-build`. Ora `prepara.sh` lo toglie e `pubprod.sh` usa quello del computer (`NODE_PATH`). Dopo ogni pubblicazione controllare che il commit di keik-it non abbia migliaia di righe tolte.
+
 ## Da fare / in sospeso
 
 - Orari speciali: dall'8/12/2026 popup in home e banner in Prenota (funzione `osRows` in `Main.dc.html` e `Prenota.dc.html`) avvisano che mercoledì 9 dicembre si è aperti 10–16 (cucina fino alle 15:30) e che da giovedì 10 c'è l'orario regolare; spariscono da soli da giovedì 10. Dopo il 9/12 togliere la riga "ORARI SPECIALI" in `brady-keik.txt`. (Prima c'erano gli orari speciali 16–22 novembre.) Per un avviso futuro basta cambiare le righe di `osRows` (date, testi) e aggiungere le traduzioni. Il prerender imposta `window.__KK_PRERENDER__`: gli avvisi temporanei non finiscono nell'HTML per Google.

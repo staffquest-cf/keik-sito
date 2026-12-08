@@ -2,6 +2,7 @@
 # Ricostruisce la versione keik.it (produzione) e la pubblica sul ramo keik-it. Uso: bash pubprod.sh "messaggio"
 set -e
 S="$(cd "$(dirname "$0")" && pwd)"
+export NODE_PATH=$(npm root -g)   # Playwright già presente nel computer (vedi prepara.sh)
 cd $S/site-build
 mv dist/.git ../gitbak
 trap 'cd $S/site-build; [ -d ../gitbak ] && { rm -rf dist/.git; mv ../gitbak dist/.git; }' EXIT
