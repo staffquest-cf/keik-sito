@@ -66,6 +66,9 @@ Repository: `staffquest-cf/keik-sito` (pubblico).
 
 - Attenzione (8/12/2026): se il prerender fallisce (errore Playwright «Executable doesn't exist»), `pubprod.sh` pubblica pagine senza prerender (molto più piccole, ~11.000 righe in meno nel commit). Causa: il Playwright installato da `npm install` in `site-build`. Ora `prepara.sh` lo toglie e `pubprod.sh` usa quello del computer (`NODE_PATH`). Dopo ogni pubblicazione controllare che il commit di keik-it non abbia migliaia di righe tolte.
 
+- Caratteri di riserva dei titoli (15/12/2026, `build.py`, `_BSD_FB`): «KK BSD A» (Arial/Helvetica/Liberation, size-adjust 64%) e «KK BSD R» (Roboto, 70%) vengono aggiunti dopo «Big Shoulders Display» in tutte le pagine. Mentre arriva Big Shoulders i titoli occupano le stesse righe e la pagina non «salta» (CLS con carattere in ritardo: Brunch da 0,134 a 0,004, Contatti da 0,208 a 0,010). Valori scelti provando 12 pagine; se cambia il carattere dei titoli, rifare la prova.
+- Sitemap: quando una pagina cambia, aggiornare la sua data `<lastmod>` in `prod_extra/sitemap.xml` (il 15/12/2026 tutte le date sono state portate al 15/12).
+
 ## Da fare / in sospeso
 
 - Orari speciali: dall'8/12/2026 popup in home e banner in Prenota (funzione `osRows` in `Main.dc.html` e `Prenota.dc.html`) avvisano che mercoledì 9 dicembre si è aperti 10–16 (cucina fino alle 15:30) e che da giovedì 10 c'è l'orario regolare; spariscono da soli da giovedì 10. La riga "ORARI SPECIALI" in `brady-keik.txt` è stata tolta il 15/12. (Prima c'erano gli orari speciali 16–22 novembre.) Per un avviso futuro basta cambiare le righe di `osRows` (date, testi) e aggiungere le traduzioni. Il prerender imposta `window.__KK_PRERENDER__`: gli avvisi temporanei non finiscono nell'HTML per Google.
@@ -76,7 +79,7 @@ Repository: `staffquest-cf/keik-sito` (pubblico).
 - Fra 2–3 settimane dalla migrazione (27/10/2026): togliere il dominio da Shopify, chiudere il piano, cancellare `public_html-backup-2026-10-27` su FastComet.
 - Brady: aggiungere su iubenda il fornitore Anthropic (assistente informativo sul sito).
 - Domande aperte per Elena: prezzo delle sole patatine Crispy.
-- Orari del weekend (15/12/2026): da aggiornare fuori dal sito la scheda Google Business (sabato e domenica dalle 9) e, se servono, le fasce dei moduli Pienissimo «All day long» per sabato e domenica dalle 9.
+- Orari del weekend (15/12/2026): Elena ha aggiornato la scheda Google Business e i moduli Pienissimo (sabato e domenica dalle 9). Fatto.
 - Idee: sezione "Torte e box" nella pagina Pomeriggio; pagine statiche in inglese; FAQ/schema nelle pagine dei momenti.
 
 ## Pagina Brunch e SEO (15/12/2026)

@@ -220,9 +220,17 @@ for _fam, _pkg, _css_files in [('Big Shoulders Display', '@fontsource-variable/b
             _css.append(_blk)
 open(OUT + '/assets/fonts/fonts.css', 'w').write('\n'.join(_css) + '\n')
 # Velocità: i caratteri dentro la pagina (niente richiesta che blocca) + precarico di Space Mono (tabellone)
-_inl = '<style>' + re.sub(r'url\(([^)/]+\.woff2)\)', r'url(assets/fonts/\1)', '\n'.join(_css)) + '</style>'
+# Caratteri di riserva per i titoli (15/12/2026): mentre arriva Big Shoulders il browser usa Arial/Helvetica o Roboto,
+# molto più larghi, e i titoli vanno a capo una volta in più (la pagina Brunch «saltava», CLS 0,13). Questi due caratteri
+# locali sono ristretti alle proporzioni di Big Shoulders (maiuscole in grassetto), così le righe restano le stesse.
+_BSD_FB = ("@font-face{font-family:'KK BSD A';src:local('Arial'),local('ArialMT'),local('Helvetica'),local('Liberation Sans'),local('LiberationSans');font-weight:100 500;size-adjust:64%}\n"
+           "@font-face{font-family:'KK BSD A';src:local('Arial Bold'),local('Arial-BoldMT'),local('Helvetica Bold'),local('Helvetica-Bold'),local('Liberation Sans Bold'),local('LiberationSans-Bold');font-weight:600 900;size-adjust:64%}\n"
+           "@font-face{font-family:'KK BSD R';src:local('Roboto'),local('Roboto-Regular');font-weight:100 500;size-adjust:70%}\n"
+           "@font-face{font-family:'KK BSD R';src:local('Roboto Bold'),local('Roboto-Bold');font-weight:600 900;size-adjust:70%}\n")
+_inl = '<style>' + re.sub(r'url\(([^)/]+\.woff2)\)', r'url(assets/fonts/\1)', '\n'.join(_css)) + '\n' + _BSD_FB + '</style>'
 for _h in glob.glob(OUT + '/*.html'):
     _t = open(_h, encoding='utf-8').read()
+    _t = re.sub(r"'Big Shoulders Display'(\s*),", r"'Big Shoulders Display',\1'KK BSD A','KK BSD R',", _t)
     _t = _t.replace('<link rel="stylesheet" href="assets/fonts/fonts.css">',
                     '<link rel="preload" href="assets/fonts/space-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>\n' + _inl)
     # Versione dei file JavaScript nell'indirizzo: dopo ogni aggiornamento il browser scarica quelli nuovi (niente copie vecchie in memoria)
