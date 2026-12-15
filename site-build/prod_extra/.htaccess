@@ -73,6 +73,8 @@ RewriteRule ^pages/messico(-[a-z0-9-]+)?/?$ https://keik.it/eventi.html [R=301,L
 RewriteRule ^pages/brunch/?$ https://keik.it/brunch.html [R=301,L,NC]
 # KEIK by Night (lancio): la vecchia pagina Aperitivo porta alla proposta serale del locale
 RewriteRule ^aperitivo(\.html)?/?$ https://keik.it/bynight.html [R=301,L,NC]
+# 15/12/2026: la fidelity si chiama Passaporto Fidelity (il Passaporto del Gusto è quello di carta dei timbri)
+RewriteRule ^passaporto-del-gusto(\.html)?/?$ https://keik.it/passaporto-fidelity.html [R=301,L,NC]
 
 # Privacy e policy Shopify
 RewriteRule ^pages/gdpr-compliance/?$ https://www.iubenda.com/privacy-policy/680124 [R=301,L,NC]
