@@ -11,7 +11,7 @@
  *   telefono_click        clic sul numero di telefono
  *   indicazioni_click     clic su Google Maps / indicazioni
  *   buono_regalo_click    clic su "acquista" del buono regalo (Gift Up)
- *   passaporto_click      clic sul Passaporto del Gusto
+ *   passaporto_click      clic sul Passaporto Fidelity (iscrizione)
  *   brady_apri            clic sul pulsante "Chiedi a Brady" della home
  *   brady_messaggio       messaggio inviato al Capitano Brady
  *   brady_carta_imbarco   Brady mostra la carta d'imbarco con i pulsanti di prenotazione
