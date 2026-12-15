@@ -151,7 +151,17 @@
     var self = this;
     if (typeof patch === 'function') patch = patch(self.state, self.props);
     self.state = Object.assign({}, self.state, patch || {});
-    if (!self.__queued) { self.__queued = true; Promise.resolve().then(function () { self.__queued = false; self.__render(); }); }
+    if (self.__queued) return;
+    self.__queued = true;
+    var run = function () { self.__queued = false; self.__render(); };
+    // Pagine con renderDopoTocco (il Menu, dal 15/12/2026): dopo un tocco il browser mostra subito il pulsante premuto
+    // (classe kk-tocco) e ridisegna la pagina subito dopo, invece di restare bloccato prima di mostrare il tocco (INP).
+    var ev = window.event;
+    if (self.renderDopoTocco && ev && /^(click|pointerup|pointerdown|touchend|keydown|keyup|input|change)$/.test(ev.type) && window.requestAnimationFrame) {
+      var el = ev.target && ev.target.closest ? ev.target.closest('button,a,label,[role="button"]') : null;
+      if (el) el.classList.add('kk-tocco');
+      requestAnimationFrame(function () { setTimeout(run, 0); });
+    } else Promise.resolve().then(run);
   };
   DCLogic.prototype.forceUpdate = function () { this.__render(); };
   DCLogic.prototype.renderVals = function () { return {}; };

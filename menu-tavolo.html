@@ -165,6 +165,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 .m-flash{animation:mflash 1.6s ease}
 @keyframes mflash{0%,40%{background:#F7E6F3}100%{background:transparent}}
 .m-res a{transition:transform .25s ease}.m-res a:hover{transform:translateY(-3px)}
+/* TOCCO */ .kk-tocco{transform:scale(0.96);opacity:0.8}
 /* KK */ .kk-bar{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}.kk-bar::-webkit-scrollbar{display:none}.kk-bar a{flex-shrink:0;white-space:nowrap}[id]{scroll-margin-top:56px}.kk-bar a[aria-current="page"]::before{content:"";position:absolute;left:50%;top:calc(50% - 16px);width:5px;height:5px;border-radius:50%;background:#F2B8E6;transform:translateX(-50%)}.kk-bar[data-more]{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 56px),transparent)}.kk-bar[data-less]{-webkit-mask-image:linear-gradient(to right,transparent,#000 40px);mask-image:linear-gradient(to right,transparent,#000 40px)}.kk-bar[data-more][data-less]{-webkit-mask-image:linear-gradient(to right,transparent,#000 40px,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(to right,transparent,#000 40px,#000 calc(100% - 56px),transparent)}.kk-bar a:hover{background:rgba(255,255,255,0.12) !important}.kk-sitemap{display:grid;grid-template-columns:1.2fr repeat(3,minmax(0,1fr));gap:32px}.kk-sitemap a:hover{color:#FFFFFF !important}.kk-lang{display:inline-flex;gap:3px;flex-shrink:0;margin-left:6px}.kk-lang button{font:500 12px "Space Mono",monospace;min-width:36px;min-height:30px;border-radius:6px;border:1px solid rgba(255,255,255,0.28);background:transparent;color:#F1E3F0;cursor:pointer;padding:0 6px}.kk-lang button[aria-pressed="true"],.kk-langm[aria-pressed="true"]{background:#FFFFFF !important;color:#2A0830 !important;border-color:#FFFFFF !important}@media (max-width:960px){.kk-sitemap{grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:24px !important}.kk-inner{padding-left:16px !important;padding-right:16px !important}}
 
 /* FONT-VIAGGIO */ [style*="Big Shoulders"]{font-weight:800 !important}h1,h2{text-transform:uppercase;letter-spacing:0 !important;line-height:0.95 !important;font-weight:900 !important}
@@ -211,60 +212,60 @@ a{color:#91007D}a:hover{color:#3B0B40}
 
 <button type="button" aria-pressed="false" style="flex-shrink: 0; min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1.5px solid #E6DAE4; background: #FFFFFF; color: #3B0B40; font: 600 14px 'Montserrat', sans-serif; cursor: pointer; white-space: nowrap">★ I più amati</button>
 
-<button type="button" aria-pressed="true" style="flex-shrink: 0; min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1.5px solid #3B0B40; background: #3B0B40; color: #FFFFFF; font: 600 14px 'Montserrat', sans-serif; cursor: pointer; white-space: nowrap">🥞 Brunch · adesso</button>
+<button type="button" aria-pressed="false" style="flex-shrink: 0; min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1.5px solid #E6DAE4; background: #FFFFFF; color: #3B0B40; font: 600 14px 'Montserrat', sans-serif; cursor: pointer; white-space: nowrap">🥞 Brunch</button>
 
-<button type="button" aria-pressed="false" style="flex-shrink: 0; min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1.5px solid #E6DAE4; background: #FFFFFF; color: #3B0B40; font: 600 14px 'Montserrat', sans-serif; cursor: pointer; white-space: nowrap">🍔 Pausa pranzo</button>
+<button type="button" aria-pressed="true" style="flex-shrink: 0; min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1.5px solid #3B0B40; background: #3B0B40; color: #FFFFFF; font: 600 14px 'Montserrat', sans-serif; cursor: pointer; white-space: nowrap">🍔 Pausa pranzo · adesso</button>
 
 <button type="button" aria-pressed="false" style="flex-shrink: 0; min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1.5px solid #E6DAE4; background: #FFFFFF; color: #3B0B40; font: 600 14px 'Montserrat', sans-serif; cursor: pointer; white-space: nowrap">🧁 Pomeriggio</button>
 
 <button type="button" aria-pressed="false" style="flex-shrink: 0; min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1.5px solid #E6DAE4; background: #FFFFFF; color: #3B0B40; font: 600 14px 'Montserrat', sans-serif; cursor: pointer; white-space: nowrap">🍹 Aperitivo</button>
 
 </div>
-<p aria-live="polite" style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: 24px; line-height: 1.2; color: #3B0B40">Sono le 11:39 a Modena: è l’ora del brunch</p>
+<p aria-live="polite" style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: 24px; line-height: 1.2; color: #3B0B40">Sono le 12:06 a Modena: è l’ora di staccare davvero</p>
 
 
 <div class="m-res" style="display: flex; gap: 10px; overflow-x: auto; padding-bottom: 4px">
 
-<a href="#d-nyc" style="flex: 0 0 168px; display: flex; flex-direction: column; gap: 4px; padding: 10px; border-radius: 16px; background: #F7F2F6; color: #3B0B40; text-decoration: none">
-<img src="assets/img/dd5ee3adad759efcc23f5abfbae45380-420.webp" alt="" loading="lazy" style="display: block; width: 100%; height: 84px; object-fit: contain" srcset="assets/img/dd5ee3adad759efcc23f5abfbae45380-240.webp 240w, assets/img/dd5ee3adad759efcc23f5abfbae45380-420.webp 420w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="420" height="210" decoding="async" data-kki="">
-<small style="font-size: 12px; color: #6B4A70">🇺🇸 USA</small>
-<b style="font-family: 'Big Shoulders Display', sans-serif; font-size: 17px; line-height: 1.15">NYC bacon &amp; eggs</b>
-<i style="font-style: normal; font-family: 'Space Mono', monospace; font-size: 12px; color: #91007D">Medium 10,90 €</i>
-</a>
-
-<a href="#d-pausa" style="flex: 0 0 168px; display: flex; flex-direction: column; gap: 4px; padding: 10px; border-radius: 16px; background: #F7F2F6; color: #3B0B40; text-decoration: none">
-<img src="assets/img/f566b7dbc462fd97b2cd1fdb9d85dc44-420.webp" alt="" loading="lazy" style="display: block; width: 100%; height: 84px; object-fit: contain" srcset="assets/img/f566b7dbc462fd97b2cd1fdb9d85dc44-240.webp 240w, assets/img/f566b7dbc462fd97b2cd1fdb9d85dc44-420.webp 420w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="420" height="210" decoding="async" data-kki="">
-<small style="font-size: 12px; color: #6B4A70">🌍 KEIK</small>
-<b style="font-family: 'Big Shoulders Display', sans-serif; font-size: 17px; line-height: 1.15">La pausa pancakes</b>
-<i style="font-style: normal; font-family: 'Space Mono', monospace; font-size: 12px; color: #91007D">Medium 9,90 €</i>
-</a>
-
-<a href="#d-baja" style="flex: 0 0 168px; display: flex; flex-direction: column; gap: 4px; padding: 10px; border-radius: 16px; background: #F7F2F6; color: #3B0B40; text-decoration: none">
-<img src="assets/img/e498457a1b2610c0c88558ac7574d807-420.webp" alt="" loading="lazy" style="display: block; width: 100%; height: 84px; object-fit: contain" srcset="assets/img/e498457a1b2610c0c88558ac7574d807-240.webp 240w, assets/img/e498457a1b2610c0c88558ac7574d807-420.webp 420w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="420" height="210" decoding="async" data-kki="">
-<small style="font-size: 12px; color: #6B4A70">🇲🇽 Messico</small>
-<b style="font-family: 'Big Shoulders Display', sans-serif; font-size: 17px; line-height: 1.15">Baja avo toast</b>
-<i style="font-style: normal; font-family: 'Space Mono', monospace; font-size: 12px; color: #91007D">9,90 €</i>
-</a>
-
-<a href="#d-canberra" style="flex: 0 0 168px; display: flex; flex-direction: column; gap: 4px; padding: 10px; border-radius: 16px; background: #F7F2F6; color: #3B0B40; text-decoration: none">
-<img src="assets/img/ce68f77c771ce1df418586ca719c120f-420.webp" alt="" loading="lazy" style="display: block; width: 100%; height: 84px; object-fit: contain" srcset="assets/img/ce68f77c771ce1df418586ca719c120f-240.webp 240w, assets/img/ce68f77c771ce1df418586ca719c120f-420.webp 420w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="420" height="210" decoding="async" data-kki="">
-<small style="font-size: 12px; color: #6B4A70">🇦🇺 Australia</small>
-<b style="font-family: 'Big Shoulders Display', sans-serif; font-size: 17px; line-height: 1.15">Canberra breaky</b>
+<a href="#d-carlitos" style="flex: 0 0 168px; display: flex; flex-direction: column; gap: 4px; padding: 10px; border-radius: 16px; background: #F7F2F6; color: #3B0B40; text-decoration: none">
+<img src="assets/img/2b59242278e764972cb5814419a21009-420.webp" alt="" loading="lazy" style="display: block; width: 100%; height: 84px; object-fit: contain" srcset="assets/img/2b59242278e764972cb5814419a21009-240.webp 240w, assets/img/2b59242278e764972cb5814419a21009-420.webp 420w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="420" height="210" decoding="async" data-kki="">
+<small style="font-size: 12px; color: #6B4A70">🇻🇪 Venezuela</small>
+<b style="font-family: 'Big Shoulders Display', sans-serif; font-size: 17px; line-height: 1.15">Carlitos burger</b>
 <i style="font-style: normal; font-family: 'Space Mono', monospace; font-size: 12px; color: #91007D">13,90 €</i>
 </a>
 
-<a href="#d-traveler" style="flex: 0 0 168px; display: flex; flex-direction: column; gap: 4px; padding: 10px; border-radius: 16px; background: #F7F2F6; color: #3B0B40; text-decoration: none">
-<img src="assets/img/26cef8e9c0978e57162996a6258f71fc-420.webp" alt="" loading="lazy" style="display: block; width: 100%; height: 84px; object-fit: contain" srcset="assets/img/26cef8e9c0978e57162996a6258f71fc-240.webp 240w, assets/img/26cef8e9c0978e57162996a6258f71fc-420.webp 420w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="420" height="210" decoding="async" data-kki="">
-<small style="font-size: 12px; color: #6B4A70">🌍 KEIK</small>
-<b style="font-family: 'Big Shoulders Display', sans-serif; font-size: 17px; line-height: 1.15">Brunch Traveler</b>
-<i style="font-style: normal; font-family: 'Space Mono', monospace; font-size: 12px; color: #91007D">32,90 €</i>
+<a href="#d-tijuana" style="flex: 0 0 168px; display: flex; flex-direction: column; gap: 4px; padding: 10px; border-radius: 16px; background: #F7F2F6; color: #3B0B40; text-decoration: none">
+<img src="assets/img/0862a7b60fa4d971d73b202557c035d3-420.webp" alt="" loading="lazy" style="display: block; width: 100%; height: 84px; object-fit: contain" srcset="assets/img/0862a7b60fa4d971d73b202557c035d3-240.webp 240w, assets/img/0862a7b60fa4d971d73b202557c035d3-420.webp 420w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="420" height="210" decoding="async" data-kki="">
+<small style="font-size: 12px; color: #6B4A70">🇲🇽 Messico</small>
+<b style="font-family: 'Big Shoulders Display', sans-serif; font-size: 17px; line-height: 1.15">Tijuana caesar salad</b>
+<i style="font-style: normal; font-family: 'Space Mono', monospace; font-size: 12px; color: #91007D">12,90 €</i>
 </a>
 
-<a href="#d-matcha" style="flex: 0 0 168px; display: flex; flex-direction: column; gap: 4px; padding: 10px; border-radius: 16px; background: #F7F2F6; color: #3B0B40; text-decoration: none">
-<img src="assets/img/1f487479e8f411b993c5f4b3f78d96ef-420.webp" alt="" loading="lazy" style="display: block; width: 100%; height: 84px; object-fit: contain" srcset="assets/img/1f487479e8f411b993c5f4b3f78d96ef-240.webp 240w, assets/img/1f487479e8f411b993c5f4b3f78d96ef-420.webp 420w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="420" height="210" decoding="async" data-kki="">
-<small style="font-size: 12px; color: #6B4A70">🇯🇵 Giappone</small>
-<b style="font-family: 'Big Shoulders Display', sans-serif; font-size: 17px; line-height: 1.15">Matcha Latte</b>
-<i style="font-style: normal; font-family: 'Space Mono', monospace; font-size: 12px; color: #91007D">Classico 4,50 €</i>
+<a href="#d-hummus" style="flex: 0 0 168px; display: flex; flex-direction: column; gap: 4px; padding: 10px; border-radius: 16px; background: #F7F2F6; color: #3B0B40; text-decoration: none">
+<img src="assets/img/a8ecb35ebb3968ca3160d685b86904e1-420.webp" alt="" loading="lazy" style="display: block; width: 100%; height: 84px; object-fit: contain" srcset="assets/img/a8ecb35ebb3968ca3160d685b86904e1-240.webp 240w, assets/img/a8ecb35ebb3968ca3160d685b86904e1-420.webp 420w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="420" height="210" decoding="async" data-kki="">
+<small style="font-size: 12px; color: #6B4A70">🫒 Mediterraneo</small>
+<b style="font-family: 'Big Shoulders Display', sans-serif; font-size: 17px; line-height: 1.15">Hummus &amp; falafel</b>
+<i style="font-style: normal; font-family: 'Space Mono', monospace; font-size: 12px; color: #91007D">13,90 €</i>
+</a>
+
+<a href="#d-gangnam" style="flex: 0 0 168px; display: flex; flex-direction: column; gap: 4px; padding: 10px; border-radius: 16px; background: #F7F2F6; color: #3B0B40; text-decoration: none">
+<img src="assets/img/de798c5d6feb91ede10f998b8ef10945-420.webp" alt="" loading="lazy" style="display: block; width: 100%; height: 84px; object-fit: contain" srcset="assets/img/de798c5d6feb91ede10f998b8ef10945-240.webp 240w, assets/img/de798c5d6feb91ede10f998b8ef10945-420.webp 420w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="420" height="210" decoding="async" data-kki="">
+<small style="font-size: 12px; color: #6B4A70">🇰🇷 Corea</small>
+<b style="font-family: 'Big Shoulders Display', sans-serif; font-size: 17px; line-height: 1.15">Gangnam burrito</b>
+<i style="font-style: normal; font-family: 'Space Mono', monospace; font-size: 12px; color: #91007D">13,90 €</i>
+</a>
+
+<a href="#d-oslo" style="flex: 0 0 168px; display: flex; flex-direction: column; gap: 4px; padding: 10px; border-radius: 16px; background: #F7F2F6; color: #3B0B40; text-decoration: none">
+<img src="assets/img/4d21d77a29a6165cbb42e3ec611e6849-420.webp" alt="" loading="lazy" style="display: block; width: 100%; height: 84px; object-fit: contain" srcset="assets/img/4d21d77a29a6165cbb42e3ec611e6849-240.webp 240w, assets/img/4d21d77a29a6165cbb42e3ec611e6849-420.webp 420w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="420" height="210" decoding="async" data-kki="">
+<small style="font-size: 12px; color: #6B4A70">🇳🇴 Norvegia</small>
+<b style="font-family: 'Big Shoulders Display', sans-serif; font-size: 17px; line-height: 1.15">Oslo salmon toast</b>
+<i style="font-style: normal; font-family: 'Space Mono', monospace; font-size: 12px; color: #91007D">14,90 €</i>
+</a>
+
+<a href="#d-frida" style="flex: 0 0 168px; display: flex; flex-direction: column; gap: 4px; padding: 10px; border-radius: 16px; background: #F7F2F6; color: #3B0B40; text-decoration: none">
+<img src="assets/img/74ef9e5ac177a5144eb40d7bfe6c055a-420.webp" alt="" loading="lazy" style="display: block; width: 100%; height: 84px; object-fit: contain" srcset="assets/img/74ef9e5ac177a5144eb40d7bfe6c055a-240.webp 240w, assets/img/74ef9e5ac177a5144eb40d7bfe6c055a-420.webp 420w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="420" height="210" decoding="async" data-kki="">
+<small style="font-size: 12px; color: #6B4A70">🇲🇽 Messico</small>
+<b style="font-family: 'Big Shoulders Display', sans-serif; font-size: 17px; line-height: 1.15">Frida burrito</b>
+<i style="font-style: normal; font-family: 'Space Mono', monospace; font-size: 12px; color: #91007D">13,90 €</i>
 </a>
 
 
@@ -2850,6 +2851,8 @@ class Component extends DCLogic {
     this.bradyTimer = setTimeout(() => {
       if ((this.props.contesto ?? 'online') === 'tavolo' && this.showExit) this.showExit('');
     }, 30000);
+    // Dopo un tocco: prima si vede il pulsante premuto, poi la pagina si aggiorna (vedi keik-dc.js, renderDopoTocco)
+    this.renderDopoTocco = true;
     this.clock = setInterval(() => this.setState({ now: Date.now() }), 60000);
     this.onKey = (e) => { if (e.key === 'Escape' && this.state && this.state.zoom) this.setState({ zoom: null }); };
     document.addEventListener('keydown', this.onKey);
@@ -3401,7 +3404,7 @@ class Component extends DCLogic {
 <script>window.__DC_PROPS__ = {};window.__DC_OVERRIDE__ = {"contesto": "tavolo"};</script>
 <script src="assets/js/morphdom.min.js?v=0b337db4"></script>
 <script src="assets/js/kimg.js?v=ff6668fa"></script>
-<script src="assets/js/keik-dc.js?v=b9e15fb6"></script>
+<script src="assets/js/keik-dc.js?v=90af8532"></script>
 <script src="assets/js/kk-track.js?v=2a890a83"></script>
 <script>/* KK-HIDE: su iPhone la barra Prenota si nasconde scorrendo giù (Safari 26 la copre) e riappare scorrendo su */(function(){var y=0,d=document.documentElement;addEventListener("scroll",function(){var n=scrollY;if(Math.abs(n-y)<8)return;d.classList.toggle("kk-down",n>y&&n>160);y=n;},{passive:true});})();</script>
 </body>
