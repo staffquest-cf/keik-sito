@@ -79,6 +79,12 @@ Repository: `staffquest-cf/keik-sito` (pubblico).
 - Orari del weekend (15/12/2026): da aggiornare fuori dal sito la scheda Google Business (sabato e domenica dalle 9) e, se servono, le fasce dei moduli Pienissimo «All day long» per sabato e domenica dalle 9.
 - Idee: sezione "Torte e box" nella pagina Pomeriggio; pagine statiche in inglese; FAQ/schema nelle pagine dei momenti.
 
+## Pagina Brunch e SEO (15/12/2026)
+- `Brunch.dc.html`: titolo «Brunch a Modena in centro, anche sabato e domenica · KEIK», descrizione nuova, blocco `#weekend` «Il brunch del weekend in centro a Modena» (prima di «Perché da KEIK»): sabato e domenica dalle 9, prenotazione consigliata, senza prenotazione lista d’attesa; piatti consigliati da Elena: NYC bacon & eggs (best seller), Osaka pancakes e Los Roques benedict (per scoprire gusti nuovi); cani benvenuti (indicarlo nella prenotazione), due seggiolini per bambini.
+- Domande: 8 (nuove: weekend, cane, seggiolini; «Serve prenotare?» con la lista d’attesa). Le domande sono anche nei dati strutturati `FAQPage` in `<helmet>`, insieme al `Menu` brunch con i prezzi: se cambia una domanda o un prezzo, aggiornare `faqData`, i dati strutturati e le traduzioni.
+- Obiettivo: ricerche «brunch modena», «brunch modena domenica», «dove fare brunch a modena» (Search Console, dicembre 2026: «brunch modena» 1.055 impressioni, posizione 5,6). Ricontrollare a metà gennaio.
+- Le stesse informazioni (weekend, cani, seggiolini, piatti consigliati) sono in Brady (`brady-keik.txt`, sezione PRENOTAZIONI).
+
 ## Menu inverno 2026 (online dal 2/12/2026)
 - Il menu del sito (`Menu.dc.html`, dati `D(...)`) segue il menu stampato «PRIMA - INVERNO MENU 2026 - V3» di Elena: Kevin e Carlitos un solo formato a 13,90 € (potato bun, 150 g di manzo), Apple pie (USA) e Cheesecake basca (Spagna, `ESP`) a 7,00 €, niente Cupcake Peanut, allergeni come sul cartaceo. Gli stessi prezzi/allergeni sono anche in `Main.dc.html` (burger), `Pranzo.dc.html`, `Vegano.dc.html` (`MENU`) e `Merenda.dc.html` (dolci). Con la Spagna i paesi del menu sono 13 («13 paesi» in Menu e home).
 - Popup «Gioca a Brady’s Quest» nel Menu (`showExit` in `Menu.dc.html`): dal 15/12/2026 (decisione di Elena, dopo l'audit con Clarity: la «×» era l'elemento più toccato e il popup fermava anche chi toccava Prenota) compare SOLO quando si lascia il sito: tasto indietro se la pagina prima non era di keik.it, mouse verso la barra in alto sul computer, e al tavolo (`menu-tavolo`) dopo 30 secondi. Non compare più sui link interni (Prenota, Eventi, Brunch...).
