@@ -107,7 +107,12 @@
   font-weight: 700;
   src: url(assets/fonts/space-mono-latin-700-normal.woff2) format('woff2'), url(space-mono-latin-700-normal.woff) format('woff');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
-}</style>
+}
+@font-face{font-family:'KK BSD A';src:local('Arial'),local('ArialMT'),local('Helvetica'),local('Liberation Sans'),local('LiberationSans');font-weight:100 500;size-adjust:64%}
+@font-face{font-family:'KK BSD A';src:local('Arial Bold'),local('Arial-BoldMT'),local('Helvetica Bold'),local('Helvetica-Bold'),local('Liberation Sans Bold'),local('LiberationSans-Bold');font-weight:600 900;size-adjust:64%}
+@font-face{font-family:'KK BSD R';src:local('Roboto'),local('Roboto-Regular');font-weight:100 500;size-adjust:70%}
+@font-face{font-family:'KK BSD R';src:local('Roboto Bold'),local('Roboto-Bold');font-weight:600 900;size-adjust:70%}
+</style>
 <style>
 .kp-bob{display:inline-flex;animation:kpbob 3.2s ease-in-out infinite}
 @keyframes kpbob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
@@ -185,7 +190,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <div style="display: flex; flex-direction: column; gap: 24px; min-width: 0">
 <nav aria-label="Percorso" style="font-size: 13px; color: #6B4A70"><a href="./" style="color: #6B4A70">Home</a> / <span aria-current="page">Merenda</span></nav>
 <p style="margin: 0; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: #91007D">Scalo KE-15 · Pomeriggio · Modena centro</p>
-<h1 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: clamp(53px, 6.44vw, 92px); line-height: 0.98; color: #3B0B40">Il pomeriggio a Modena, <span class="r-serif" style="color: #91007D; font-size: 1.06em">la tua pausa da KEIK.</span></h1>
+<h1 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: clamp(53px, 6.44vw, 92px); line-height: 0.98; color: #3B0B40">Il pomeriggio a Modena, <span class="r-serif" style="color: #91007D; font-size: 1.06em">la tua pausa da KEIK.</span></h1>
 <p style="margin: 0; font-size: 19px; line-height: 1.6; color: #4A2350; max-width: 31em">Pancakes, un piatto salato o un dolce fatto nel nostro laboratorio, con un matcha latte: la tua merenda al tavolo, senza fretta, a due passi da Piazza Grande.</p>
 <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px">
 <li style="display: inline-flex; align-items: center; gap: 8px; background: #FFFFFF; border: 1px solid #E6DAE4; border-radius: 999px; padding: 8px 14px; font-size: 14px; color: #3B0B40"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#91007D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 11h10l-1.5 9h-7zM6 11a6 4 0 0 1 12 0"></path></svg>Dolci del nostro laboratorio</li>
@@ -202,7 +207,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <img src="assets/img/f2a9db2908478dc5ef2d29e7168e8702-960.webp" alt="Un cupcake Red Velvet tenuto tra le mani" style="display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 22px" srcset="assets/img/f2a9db2908478dc5ef2d29e7168e8702-240.webp 240w, assets/img/f2a9db2908478dc5ef2d29e7168e8702-480.webp 480w, assets/img/f2a9db2908478dc5ef2d29e7168e8702-720.webp 720w, assets/img/f2a9db2908478dc5ef2d29e7168e8702-960.webp 960w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="1068" height="1600" decoding="async" loading="lazy" data-kki="">
 <div style="position: relative">
 <img src="assets/img/fa04ade1192a91afa6e7aa1533c8274d-960.webp" alt="Matcha freddi con panna e donut al pistacchio preparati al banco" style="display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 22px" srcset="assets/img/fa04ade1192a91afa6e7aa1533c8274d-240.webp 240w, assets/img/fa04ade1192a91afa6e7aa1533c8274d-480.webp 480w, assets/img/fa04ade1192a91afa6e7aa1533c8274d-720.webp 720w, assets/img/fa04ade1192a91afa6e7aa1533c8274d-960.webp 960w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="1066" height="1600" decoding="async" loading="lazy" data-kki="">
-<span class="r-float" style="position: absolute; left: -18px; bottom: 18px; background: #FFFFFF; color: #3B0B40; border-radius: 14px; padding: 10px 14px; box-shadow: 0 14px 30px rgba(42,8,48,0.18); display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Space Mono', monospace; font-size: 10px; letter-spacing: 0.14em; color: #6B4A70">CUPCAKE DA</span><span style="font-family: 'Big Shoulders Display', sans-serif; font-weight: 800; font-size: 25px; color: #91007D">3,90 €</span></span>
+<span class="r-float" style="position: absolute; left: -18px; bottom: 18px; background: #FFFFFF; color: #3B0B40; border-radius: 14px; padding: 10px 14px; box-shadow: 0 14px 30px rgba(42,8,48,0.18); display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Space Mono', monospace; font-size: 10px; letter-spacing: 0.14em; color: #6B4A70">CUPCAKE DA</span><span style="font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 800; font-size: 25px; color: #91007D">3,90 €</span></span>
 </div>
 </div>
 </div>
@@ -216,11 +221,11 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <img class="r-msc-img" src="assets/img/b14d344b22ff78447b78b4ca8cf2eddd-480.webp" alt="Special latte e cupcake sul tavolo in marmo" loading="lazy" style="flex: 1 1 300px; min-width: 0; min-height: 260px; object-fit: cover; display: block" srcset="assets/img/b14d344b22ff78447b78b4ca8cf2eddd-240.webp 240w, assets/img/b14d344b22ff78447b78b4ca8cf2eddd-480.webp 480w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="860" height="530" decoding="async" data-kki="">
 <div class="r-msc-txt" style="flex: 1.3 1 360px; min-width: 0; padding: 36px 36px 34px; box-sizing: border-box; display: flex; flex-direction: column; gap: 14px">
 <p style="margin: 0; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: #F2DB0D">Solo per la community · Passaporto Fidelity</p>
-<h2 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 800; font-size: clamp(40px, 4.4vw, 62px); line-height: 0.95; text-transform: uppercase">Merenda Social Club</h2>
+<h2 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 800; font-size: clamp(40px, 4.4vw, 62px); line-height: 0.95; text-transform: uppercase">Merenda Social Club</h2>
 <p style="margin: 0; font-size: 18px; line-height: 1.55; color: #E7DAEB">Il nostro abbinamento esclusivo per la community KEIK, per il tuo viaggio del pomeriggio con noi.</p>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; padding: 14px 18px; border-radius: 16px; border: 1.5px dashed rgba(242,219,13,0.55)">
-<span class="r-msc-item" style="font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: 30px; line-height: 1">Special Latte + Cupcake</span>
-<span class="r-msc-price" style="margin-left: auto; font-family: 'Big Shoulders Display', sans-serif; font-weight: 800; font-size: 40px; line-height: 1; color: #F2DB0D">6,50 €</span>
+<span class="r-msc-item" style="font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: 30px; line-height: 1">Special Latte + Cupcake</span>
+<span class="r-msc-price" style="margin-left: auto; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 800; font-size: 40px; line-height: 1; color: #F2DB0D">6,50 €</span>
 </div>
 <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #E7DAEB">Fino al 31 gennaio. Basta mostrare al tavolo il tuo Passaporto Fidelity.</p>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin-top: 4px">
@@ -239,7 +244,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <div class="r-wrap" style="display: flex; flex-direction: column; gap: 40px">
 <div style="display: flex; flex-direction: column; gap: 14px; max-width: 680px">
 <p style="margin: 0; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: #91007D">Il layover perfetto</p>
-<h2 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: clamp(44px, 4.83vw, 67px); line-height: 1; color: #3B0B40">Un dolce, un drink. <span class="r-serif" style="color: #91007D">Componi la tua merenda.</span></h2>
+<h2 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: clamp(44px, 4.83vw, 67px); line-height: 1; color: #3B0B40">Un dolce, un drink. <span class="r-serif" style="color: #91007D">Componi la tua merenda.</span></h2>
 <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #4A2350">Scegli cosa ti va: ti diciamo da dove arriva, quanto spendi e l’abbinamento che ti consigliamo.</p>
 </div>
 <div class="r-pair">
@@ -292,7 +297,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <div style="display: flex; flex-direction: column; gap: 8px; border-top: 1.5px dashed #E6DAE4; padding-top: 14px">
 <p style="margin: 0; display: flex; justify-content: space-between; gap: 12px; font-size: 15px; color: #3B0B40"><span>Cupcake Red Velvet</span><span style="font-family: 'Space Mono', monospace">4,90 €</span></p>
 <p style="margin: 0; display: flex; justify-content: space-between; gap: 12px; font-size: 15px; color: #3B0B40"><span>Matcha latte</span><span style="font-family: 'Space Mono', monospace">4,50 €</span></p>
-<p style="margin: 6px 0 0; display: flex; justify-content: space-between; align-items: baseline; gap: 12px"><span style="font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 0.14em; color: #6B4A70">TOTALE</span><span style="font-family: 'Big Shoulders Display', sans-serif; font-weight: 800; font-size: 46px; color: #3B0B40">9,40 €</span></p>
+<p style="margin: 6px 0 0; display: flex; justify-content: space-between; align-items: baseline; gap: 12px"><span style="font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 0.14em; color: #6B4A70">TOTALE</span><span style="font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 800; font-size: 46px; color: #3B0B40">9,40 €</span></p>
 </div>
 <p style="margin: 0; padding: 12px 14px; border-radius: 12px; background: #EAF5EE; font-size: 14px; line-height: 1.5; color: #3B0B40"><strong style="font-weight: 600">Abbinamento consigliato.</strong> Il matcha alleggerisce la dolcezza della crema al formaggio: un classico da KEIK.</p>
 <a href="#prenota" style="margin-top: auto; display: flex; justify-content: center; align-items: center; gap: 10px; background: #91007D; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 16px; min-height: 52px; border-radius: 14px">Prenota il tavolo per la merenda</a>
@@ -308,7 +313,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
 <div style="display: flex; flex-direction: column; gap: 14px; max-width: 640px">
 <p style="margin: 0; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: #91007D">La vetrina del laboratorio</p>
-<h2 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: clamp(44px, 4.83vw, 67px); line-height: 1; color: #3B0B40">Cupcake e dolci <span class="r-serif" style="color: #91007D">fatti da noi.</span></h2>
+<h2 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: clamp(44px, 4.83vw, 67px); line-height: 1; color: #3B0B40">Cupcake e dolci <span class="r-serif" style="color: #91007D">fatti da noi.</span></h2>
 <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #4A2350">Il Red Velvet è in carta dal primo giorno, nel 2013. Da asporto o al tavolo.</p>
 </div>
 <a href="menu.html" style="font-weight: 600; font-size: 16px; min-height: 44px; display: inline-flex; align-items: center; gap: 8px">Tutto il menu<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
@@ -319,7 +324,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <div style="background: #FBF6F3; padding: 16px; display: flex; justify-content: center"><img src="assets/img/79ef73a26c4dc0b9272f52aeace1a41c-420.webp" alt="Cupcake Red Velvet" loading="lazy" style="display: block; width: 100%; max-width: 220px; height: 170px; object-fit: contain" srcset="assets/img/79ef73a26c4dc0b9272f52aeace1a41c-240.webp 240w, assets/img/79ef73a26c4dc0b9272f52aeace1a41c-420.webp 420w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="420" height="210" decoding="async" data-kki=""></div>
 <div style="display: flex; flex-direction: column; gap: 6px; padding: 16px 20px 20px; min-width: 0">
 <span style="align-self: flex-start; font-family: 'Space Mono', monospace; font-size: 10px; letter-spacing: 0.1em; color: #91007D; border: 1px solid #91007D; border-radius: 999px; padding: 3px 8px">DAL 2013</span>
-<h3 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.15; color: #3B0B40">Cupcake Red Velvet</h3>
+<h3 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.15; color: #3B0B40">Cupcake Red Velvet</h3>
 <p style="margin: 0; font-size: 14px; line-height: 1.45; color: #4A2350">Il nostro classico, in carta dal primo giorno.</p>
 <p style="margin: 0; font-family: 'Space Mono', monospace; font-size: 15px; color: #91007D">4,90 €</p>
 </div>
@@ -329,7 +334,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <div style="background: #FBF6F3; padding: 16px; display: flex; justify-content: center"><img src="assets/img/cf35745659ce613a0e679df5fe1ee0cf-420.webp" alt="Cupcake Biscoff, Bueno o Nutella" loading="lazy" style="display: block; width: 100%; max-width: 220px; height: 170px; object-fit: contain" srcset="assets/img/cf35745659ce613a0e679df5fe1ee0cf-240.webp 240w, assets/img/cf35745659ce613a0e679df5fe1ee0cf-420.webp 420w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="420" height="210" decoding="async" data-kki=""></div>
 <div style="display: flex; flex-direction: column; gap: 6px; padding: 16px 20px 20px; min-width: 0">
 
-<h3 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.15; color: #3B0B40">Cupcake Biscoff, Bueno o Nutella</h3>
+<h3 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.15; color: #3B0B40">Cupcake Biscoff, Bueno o Nutella</h3>
 <p style="margin: 0; font-size: 14px; line-height: 1.45; color: #4A2350">Con il cuore di crema che scegli tu.</p>
 <p style="margin: 0; font-family: 'Space Mono', monospace; font-size: 15px; color: #91007D">4,90 €</p>
 </div>
@@ -339,7 +344,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <div style="background: #FBF6F3; padding: 16px; display: flex; justify-content: center"><img src="assets/img/6fa5bbb208a5c9d089b3ae2d6f8e25b3-420.webp" alt="Cupcake Oreo" loading="lazy" style="display: block; width: 100%; max-width: 220px; height: 170px; object-fit: contain" srcset="assets/img/6fa5bbb208a5c9d089b3ae2d6f8e25b3-240.webp 240w, assets/img/6fa5bbb208a5c9d089b3ae2d6f8e25b3-420.webp 420w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="420" height="210" decoding="async" data-kki=""></div>
 <div style="display: flex; flex-direction: column; gap: 6px; padding: 16px 20px 20px; min-width: 0">
 <span style="align-self: flex-start; font-family: 'Space Mono', monospace; font-size: 10px; letter-spacing: 0.1em; color: #3B0B40; border: 1px solid #3B0B40; border-radius: 999px; padding: 3px 8px">SENZA LATTOSIO</span>
-<h3 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.15; color: #3B0B40">Cupcake Oreo</h3>
+<h3 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.15; color: #3B0B40">Cupcake Oreo</h3>
 <p style="margin: 0; font-size: 14px; line-height: 1.45; color: #4A2350">Soffice e senza lattosio.</p>
 <p style="margin: 0; font-family: 'Space Mono', monospace; font-size: 15px; color: #91007D">3,90 €</p>
 </div>
@@ -349,7 +354,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <div style="background: #FBF6F3; padding: 16px; display: flex; justify-content: center"><img src="assets/img/1a7f8effc8ee93783ce0eb4c15c20cda-420.webp" alt="Brownie" loading="lazy" style="display: block; width: 100%; max-width: 220px; height: 170px; object-fit: contain" srcset="assets/img/1a7f8effc8ee93783ce0eb4c15c20cda-240.webp 240w, assets/img/1a7f8effc8ee93783ce0eb4c15c20cda-420.webp 420w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="420" height="210" decoding="async" data-kki=""></div>
 <div style="display: flex; flex-direction: column; gap: 6px; padding: 16px 20px 20px; min-width: 0">
 <span style="align-self: flex-start; font-family: 'Space Mono', monospace; font-size: 10px; letter-spacing: 0.1em; color: #3B0B40; border: 1px solid #3B0B40; border-radius: 999px; padding: 3px 8px">SENZA LATTOSIO</span>
-<h3 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.15; color: #3B0B40">Brownie</h3>
+<h3 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.15; color: #3B0B40">Brownie</h3>
 <p style="margin: 0; font-size: 14px; line-height: 1.45; color: #4A2350">Al cioccolato, senza lattosio.</p>
 <p style="margin: 0; font-family: 'Space Mono', monospace; font-size: 15px; color: #91007D">3,90 €</p>
 </div>
@@ -359,7 +364,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <div style="background: #FBF6F3; padding: 16px; display: flex; justify-content: center"><img src="assets/img/bafbd90858218327a80fb29dd2fcab8b-420.webp" alt="Banana bread" loading="lazy" style="display: block; width: 100%; max-width: 220px; height: 170px; object-fit: contain" srcset="assets/img/bafbd90858218327a80fb29dd2fcab8b-240.webp 240w, assets/img/bafbd90858218327a80fb29dd2fcab8b-420.webp 420w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="420" height="210" decoding="async" data-kki=""></div>
 <div style="display: flex; flex-direction: column; gap: 6px; padding: 16px 20px 20px; min-width: 0">
 <span style="align-self: flex-start; font-family: 'Space Mono', monospace; font-size: 10px; letter-spacing: 0.1em; color: #2F7D4F; border: 1px solid #2F7D4F; border-radius: 999px; padding: 3px 8px">VEGANO</span>
-<h3 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.15; color: #3B0B40">Banana bread</h3>
+<h3 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.15; color: #3B0B40">Banana bread</h3>
 <p style="margin: 0; font-size: 14px; line-height: 1.45; color: #4A2350">Vegano, fatto da noi.</p>
 <p style="margin: 0; font-family: 'Space Mono', monospace; font-size: 15px; color: #91007D">3,90 €</p>
 </div>
@@ -373,7 +378,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <article class="r-card" style="display: flex; flex-direction: column; border-radius: 22px; overflow: hidden; background: #FFFFFF">
 <div style="background: #FBF6F3; padding: 14px"><img src="assets/img/321bf3c723e0b34ebf438b0e6943728c-420.webp" alt="UBE lava pancakes" loading="lazy" style="display: block; width: 100%; height: 150px; object-fit: contain" srcset="assets/img/321bf3c723e0b34ebf438b0e6943728c-240.webp 240w, assets/img/321bf3c723e0b34ebf438b0e6943728c-420.webp 420w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="420" height="210" decoding="async" data-kki=""></div>
 <div style="padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 6px; flex-grow: 1">
-<h3 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: 22px; color: #3B0B40">UBE lava pancakes</h3>
+<h3 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: 22px; color: #3B0B40">UBE lava pancakes</h3>
 <p style="margin: 0; font-size: 14px; line-height: 1.45; color: #4A2350; flex-grow: 1">Cuore di crema all’ube, frutta fresca, mini marshmallow, granella di nocciola e Oreo crumble.</p>
 <p style="margin: 4px 0 0; font-family: 'Space Mono', monospace; font-size: 14px; color: #91007D">11,90 €</p>
 </div>
@@ -382,7 +387,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <article class="r-card" style="display: flex; flex-direction: column; border-radius: 22px; overflow: hidden; background: #FFFFFF">
 <div style="background: #FBF6F3; padding: 14px"><img src="assets/img/f566b7dbc462fd97b2cd1fdb9d85dc44-420.webp" alt="La pausa pancakes" loading="lazy" style="display: block; width: 100%; height: 150px; object-fit: contain" srcset="assets/img/f566b7dbc462fd97b2cd1fdb9d85dc44-240.webp 240w, assets/img/f566b7dbc462fd97b2cd1fdb9d85dc44-420.webp 420w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="420" height="210" decoding="async" data-kki=""></div>
 <div style="padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 6px; flex-grow: 1">
-<h3 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: 22px; color: #3B0B40">La pausa pancakes</h3>
+<h3 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: 22px; color: #3B0B40">La pausa pancakes</h3>
 <p style="margin: 0; font-size: 14px; line-height: 1.45; color: #4A2350; flex-grow: 1">Nutella o crema Bueno, Oreo crumble, granella di nocciola e fragole.</p>
 <p style="margin: 4px 0 0; font-family: 'Space Mono', monospace; font-size: 14px; color: #91007D">9,90 – 11,90 €</p>
 </div>
@@ -391,7 +396,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <article class="r-card" style="display: flex; flex-direction: column; border-radius: 22px; overflow: hidden; background: #FFFFFF">
 <div style="background: #FBF6F3; padding: 14px"><img src="assets/img/6e09c26506e7d4b39e303d385c4bc4de-420.webp" alt="Brady pancakes" loading="lazy" style="display: block; width: 100%; height: 150px; object-fit: contain" srcset="assets/img/6e09c26506e7d4b39e303d385c4bc4de-240.webp 240w, assets/img/6e09c26506e7d4b39e303d385c4bc4de-420.webp 420w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="420" height="210" decoding="async" data-kki=""></div>
 <div style="padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 6px; flex-grow: 1">
-<h3 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: 22px; color: #3B0B40">Brady pancakes</h3>
+<h3 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: 22px; color: #3B0B40">Brady pancakes</h3>
 <p style="margin: 0; font-size: 14px; line-height: 1.45; color: #4A2350; flex-grow: 1">Frutta fresca, granella di nocciola e sciroppo d’acero canadese o Nutella.</p>
 <p style="margin: 4px 0 0; font-family: 'Space Mono', monospace; font-size: 14px; color: #91007D">8,90 – 10,90 €</p>
 </div>
@@ -400,7 +405,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <article class="r-card" style="display: flex; flex-direction: column; border-radius: 22px; overflow: hidden; background: #FFFFFF">
 <div style="background: #FBF6F3; padding: 14px"><img src="assets/img/b48c3877e327120893bcf694065301a1-420.webp" alt="Biscoff belgian" loading="lazy" style="display: block; width: 100%; height: 150px; object-fit: contain" srcset="assets/img/b48c3877e327120893bcf694065301a1-240.webp 240w, assets/img/b48c3877e327120893bcf694065301a1-420.webp 420w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="420" height="210" decoding="async" data-kki=""></div>
 <div style="padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 6px; flex-grow: 1">
-<h3 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: 22px; color: #3B0B40">Biscoff belgian</h3>
+<h3 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: 22px; color: #3B0B40">Biscoff belgian</h3>
 <p style="margin: 0; font-size: 14px; line-height: 1.45; color: #4A2350; flex-grow: 1">Crema Biscoff Lotus, frutta fresca, Lotus crumble e panna.</p>
 <p style="margin: 4px 0 0; font-family: 'Space Mono', monospace; font-size: 14px; color: #91007D">11,90 €</p>
 </div>
@@ -415,7 +420,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <article class="r-card" style="display: flex; flex-direction: column; border-radius: 22px; overflow: hidden; background: #FFFFFF">
 <div style="background: #FBF6F3; padding: 14px"><img src="assets/img/e498457a1b2610c0c88558ac7574d807-420.webp" alt="Baja avo toast" loading="lazy" style="display: block; width: 100%; height: 150px; object-fit: contain" srcset="assets/img/e498457a1b2610c0c88558ac7574d807-240.webp 240w, assets/img/e498457a1b2610c0c88558ac7574d807-420.webp 420w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="420" height="210" decoding="async" data-kki=""></div>
 <div style="padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 6px; flex-grow: 1">
-<h3 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: 22px; color: #3B0B40">Baja avo toast</h3>
+<h3 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: 22px; color: #3B0B40">Baja avo toast</h3>
 <p style="margin: 0; font-size: 14px; line-height: 1.45; color: #4A2350; flex-grow: 1">Avocado pestato, pico de gallo, due uova in camicia e semi tostati.</p>
 <p style="margin: 4px 0 0; font-family: 'Space Mono', monospace; font-size: 14px; color: #91007D">9,90 – 12,90 €</p>
 </div>
@@ -424,7 +429,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <article class="r-card" style="display: flex; flex-direction: column; border-radius: 22px; overflow: hidden; background: #FFFFFF">
 <div style="background: #FBF6F3; padding: 14px"><img src="assets/img/ac3f0a7ba12bb1b67e556969edefce66-420.webp" alt="Los Roques benedict" loading="lazy" style="display: block; width: 100%; height: 150px; object-fit: contain" srcset="assets/img/ac3f0a7ba12bb1b67e556969edefce66-240.webp 240w, assets/img/ac3f0a7ba12bb1b67e556969edefce66-420.webp 420w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="420" height="210" decoding="async" data-kki=""></div>
 <div style="padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 6px; flex-grow: 1">
-<h3 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: 22px; color: #3B0B40">Los Roques benedict</h3>
+<h3 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: 22px; color: #3B0B40">Los Roques benedict</h3>
 <p style="margin: 0; font-size: 14px; line-height: 1.45; color: #4A2350; flex-grow: 1">Tostones croccanti, avocado, formaggio alla piastra, uova in camicia e salsa olandese.</p>
 <p style="margin: 4px 0 0; font-family: 'Space Mono', monospace; font-size: 14px; color: #91007D">11,90 €</p>
 </div>
@@ -433,7 +438,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <article class="r-card" style="display: flex; flex-direction: column; border-radius: 22px; overflow: hidden; background: #FFFFFF">
 <div style="background: #FBF6F3; padding: 14px"><img src="assets/img/ce68f77c771ce1df418586ca719c120f-420.webp" alt="Canberra breaky" loading="lazy" style="display: block; width: 100%; height: 150px; object-fit: contain" srcset="assets/img/ce68f77c771ce1df418586ca719c120f-240.webp 240w, assets/img/ce68f77c771ce1df418586ca719c120f-420.webp 420w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="420" height="210" decoding="async" data-kki=""></div>
 <div style="padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 6px; flex-grow: 1">
-<h3 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: 22px; color: #3B0B40">Canberra breaky</h3>
+<h3 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: 22px; color: #3B0B40">Canberra breaky</h3>
 <p style="margin: 0; font-size: 14px; line-height: 1.45; color: #4A2350; flex-grow: 1">Uova strapazzate, bacon croccante, avocado, semi tostati, insalata e fragole.</p>
 <p style="margin: 4px 0 0; font-family: 'Space Mono', monospace; font-size: 14px; color: #91007D">13,90 €</p>
 </div>
@@ -442,7 +447,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <article class="r-card" style="display: flex; flex-direction: column; border-radius: 22px; overflow: hidden; background: #FFFFFF">
 <div style="background: #FBF6F3; padding: 14px"><img src="assets/img/a8ecb35ebb3968ca3160d685b86904e1-420.webp" alt="Hummus &amp; falafel" loading="lazy" style="display: block; width: 100%; height: 150px; object-fit: contain" srcset="assets/img/a8ecb35ebb3968ca3160d685b86904e1-240.webp 240w, assets/img/a8ecb35ebb3968ca3160d685b86904e1-420.webp 420w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="420" height="210" decoding="async" data-kki=""></div>
 <div style="padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 6px; flex-grow: 1">
-<h3 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: 22px; color: #3B0B40">Hummus &amp; falafel</h3>
+<h3 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: 22px; color: #3B0B40">Hummus &amp; falafel</h3>
 <p style="margin: 0; font-size: 14px; line-height: 1.45; color: #4A2350; flex-grow: 1">Hummus fatto in casa, falafel croccanti, avocado, datterini e misticanza.</p>
 <p style="margin: 4px 0 0; font-family: 'Space Mono', monospace; font-size: 14px; color: #91007D">13,90 – 16,90 €</p>
 </div>
@@ -460,7 +465,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <img src="assets/img/664dd3c879354378328827845ca679d6-960.webp" alt="Una barista di KEIK al banco con la maglietta Viaggia col gusto" loading="lazy" style="display: block; width: 100%; height: 100%; min-height: 360px; object-fit: cover" srcset="assets/img/664dd3c879354378328827845ca679d6-240.webp 240w, assets/img/664dd3c879354378328827845ca679d6-480.webp 480w, assets/img/664dd3c879354378328827845ca679d6-720.webp 720w, assets/img/664dd3c879354378328827845ca679d6-960.webp 960w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="1066" height="1600" decoding="async" data-kki="">
 <div style="display: flex; flex-direction: column; justify-content: center; gap: 18px; padding: 44px">
 <p style="margin: 0; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 0.18em; color: #E9C6E6">DAL NOSTRO LABORATORIO A CASA TUA</p>
-<h2 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: clamp(37px, 3.91vw, 55px); line-height: 1.02; ">Torte e box di cupcake <span class="r-serif" style="color: #F2B8E6">su ordinazione.</span></h2>
+<h2 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: clamp(37px, 3.91vw, 55px); line-height: 1.02; ">Torte e box di cupcake <span class="r-serif" style="color: #F2B8E6">su ordinazione.</span></h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #E4D3E5">Compleanni, feste in ufficio, un pensiero da portare a cena. Scrivici cosa ti serve e per quante persone: ti rispondiamo noi del laboratorio.</p>
 <ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px">
 <li style="display: flex; gap: 12px; align-items: baseline"><span style="font-family: 'Space Mono', monospace; font-size: 12px; color: #F2B8E6">01</span><span style="font-size: 16px">Scrivi su WhatsApp gusto, data e persone</span></li>
@@ -477,13 +482,13 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <section id="prenota" style="padding: 96px 0; background: #F7F2F6">
 <div class="r-wrap" style="display: flex; flex-direction: column; gap: 28px">
 <div style="display: flex; flex-direction: column; gap: 10px">
-<h2 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: clamp(39px, 4.14vw, 57px); line-height: 1; color: #3B0B40">Prenota il tavolo <span class="r-serif" style="color: #91007D">per la merenda.</span></h2>
+<h2 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: clamp(39px, 4.14vw, 57px); line-height: 1; color: #3B0B40">Prenota il tavolo <span class="r-serif" style="color: #91007D">per la merenda.</span></h2>
 </div>
 <div id="pns-card" style="background: #FFFFFF; border-radius: 24px; box-shadow: 0 24px 60px rgba(42,8,48,0.14); overflow: hidden; width: 100%; max-width: 760px; align-self: center">
 <div style="background: #2A0830; color: #FFFFFF; padding: 20px 24px; display: flex; justify-content: space-between; align-items: center; gap: 12px">
 <div style="display: flex; flex-direction: column; gap: 4px">
 <span style="font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 0.16em; color: #D99BCF">CARTA D'IMBARCO</span>
-<span style="font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: 28px">Prenota la tua merenda</span>
+<span style="font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: 28px">Prenota la tua merenda</span>
 </div>
 <span class="kp-bob" style="color: #FFFFFF"><svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="transform: rotate(60deg)"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"></path></svg></span>
 </div>
@@ -509,7 +514,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <div class="r-wrap r-faq">
 <div style="display: flex; flex-direction: column; gap: 16px">
 <p style="margin: 0; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 0.18em; color: #91007D">PRIMA DI PARTIRE</p>
-<h2 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: clamp(39px, 4.14vw, 57px); line-height: 1; color: #3B0B40">Le domande <span class="r-serif" style="color: #91007D">sulla merenda.</span></h2>
+<h2 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: clamp(39px, 4.14vw, 57px); line-height: 1; color: #3B0B40">Le domande <span class="r-serif" style="color: #91007D">sulla merenda.</span></h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #4A2350">Altro da chiedere? Scrivici: rispondiamo noi dello staff.</p>
 <a href="https://wa.me/393534732354" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; color: #3B0B40; text-decoration: none; font-weight: 600; font-size: 16px; padding: 0 22px; min-height: 50px; border-radius: 999px; border: 1.5px solid #3B0B40">WhatsApp 353 4732354</a>
 </div>
@@ -549,7 +554,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <div class="r-wrap" style="display: flex; flex-direction: column; gap: 48px">
 <div class="r-final">
 <div style="display: flex; flex-direction: column; gap: 14px">
-<h2 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: clamp(44px, 5.06vw, 71px); line-height: 1; ">Oggi pomeriggio, <span class="r-serif" style="color: #E9A9DF">scalo da KEIK.</span></h2>
+<h2 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: clamp(44px, 5.06vw, 71px); line-height: 1; ">Oggi pomeriggio, <span class="r-serif" style="color: #E9A9DF">scalo da KEIK.</span></h2>
 <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #DCC8DD">Nel weekend la sala si riempie presto: prenota in un minuto.</p>
 </div>
 <a href="#prenota" style="display: inline-flex; align-items: center; gap: 10px; background: #FFFFFF; color: #2A0830; text-decoration: none; font-weight: 600; font-size: 18px; padding: 0 30px; min-height: 60px; border-radius: 999px; white-space: nowrap">Prenota la merenda</a>
@@ -570,7 +575,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <div class="kk-inner" style="max-width: 1200px; margin: 0 auto; padding: 56px 40px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 24px 48px">
 <div style="display: flex; flex-direction: column; gap: 8px; flex: 10 1 520px; min-width: 0">
 <p style="margin: 0; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: #F2DB0D">La fidelity di KEIK · 1 € = 1 miglio</p>
-<h2 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: clamp(34px, 3.6vw, 50px); line-height: 1; color: #FFFFFF">Fai il Passaporto Fidelity</h2>
+<h2 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: clamp(34px, 3.6vw, 50px); line-height: 1; color: #FFFFFF">Fai il Passaporto Fidelity</h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.5; color: #E7DAEB">Accumula miglia con il tuo viaggio: ogni euro speso diventa un miglio, le miglia diventano premi. Ti regaliamo subito 5 miglia.</p>
 </div>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; flex: 1 1 280px; min-width: 0">
@@ -625,7 +630,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <div style="display: flex; flex-direction: column; gap: 24px; min-width: 0">
 <nav aria-label="Percorso" style="font-size: 13px; color: #6B4A70"><a href="./" style="color: #6B4A70">Home</a> / <span aria-current="page">Merenda</span></nav>
 <p style="margin: 0; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: #91007D">Scalo KE-15 · Pomeriggio · Modena centro</p>
-<h1 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: clamp(53px, 6.44vw, 92px); line-height: 0.98; color: #3B0B40">Il pomeriggio a Modena, <span class="r-serif" style="color: #91007D; font-size: 1.06em">la tua pausa da KEIK.</span></h1>
+<h1 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: clamp(53px, 6.44vw, 92px); line-height: 0.98; color: #3B0B40">Il pomeriggio a Modena, <span class="r-serif" style="color: #91007D; font-size: 1.06em">la tua pausa da KEIK.</span></h1>
 <p style="margin: 0; font-size: 19px; line-height: 1.6; color: #4A2350; max-width: 31em">Pancakes, un piatto salato o un dolce fatto nel nostro laboratorio, con un matcha latte: la tua merenda al tavolo, senza fretta, a due passi da Piazza Grande.</p>
 <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px">
 <li style="display: inline-flex; align-items: center; gap: 8px; background: #FFFFFF; border: 1px solid #E6DAE4; border-radius: 999px; padding: 8px 14px; font-size: 14px; color: #3B0B40"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#91007D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 11h10l-1.5 9h-7zM6 11a6 4 0 0 1 12 0"></path></svg>Dolci del nostro laboratorio</li>
@@ -642,7 +647,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <img src="assets/img/f2a9db2908478dc5ef2d29e7168e8702.jpg" alt="Un cupcake Red Velvet tenuto tra le mani" style="display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 22px">
 <div style="position: relative">
 <img src="assets/img/fa04ade1192a91afa6e7aa1533c8274d.jpg" alt="Matcha freddi con panna e donut al pistacchio preparati al banco" style="display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 22px">
-<span class="r-float" style="position: absolute; left: -18px; bottom: 18px; background: #FFFFFF; color: #3B0B40; border-radius: 14px; padding: 10px 14px; box-shadow: 0 14px 30px rgba(42,8,48,0.18); display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Space Mono', monospace; font-size: 10px; letter-spacing: 0.14em; color: #6B4A70">CUPCAKE DA</span><span style="font-family: 'Big Shoulders Display', sans-serif; font-weight: 800; font-size: 25px; color: #91007D">3,90 €</span></span>
+<span class="r-float" style="position: absolute; left: -18px; bottom: 18px; background: #FFFFFF; color: #3B0B40; border-radius: 14px; padding: 10px 14px; box-shadow: 0 14px 30px rgba(42,8,48,0.18); display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Space Mono', monospace; font-size: 10px; letter-spacing: 0.14em; color: #6B4A70">CUPCAKE DA</span><span style="font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 800; font-size: 25px; color: #91007D">3,90 €</span></span>
 </div>
 </div>
 </div>
@@ -656,11 +661,11 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <img class="r-msc-img" src="assets/img/b14d344b22ff78447b78b4ca8cf2eddd.jpg" alt="Special latte e cupcake sul tavolo in marmo" loading="lazy" style="flex: 1 1 300px; min-width: 0; min-height: 260px; object-fit: cover; display: block">
 <div class="r-msc-txt" style="flex: 1.3 1 360px; min-width: 0; padding: 36px 36px 34px; box-sizing: border-box; display: flex; flex-direction: column; gap: 14px">
 <p style="margin: 0; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: #F2DB0D">Solo per la community · Passaporto Fidelity</p>
-<h2 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 800; font-size: clamp(40px, 4.4vw, 62px); line-height: 0.95; text-transform: uppercase">Merenda Social Club</h2>
+<h2 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 800; font-size: clamp(40px, 4.4vw, 62px); line-height: 0.95; text-transform: uppercase">Merenda Social Club</h2>
 <p style="margin: 0; font-size: 18px; line-height: 1.55; color: #E7DAEB">Il nostro abbinamento esclusivo per la community KEIK, per il tuo viaggio del pomeriggio con noi.</p>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; padding: 14px 18px; border-radius: 16px; border: 1.5px dashed rgba(242,219,13,0.55)">
-<span class="r-msc-item" style="font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: 30px; line-height: 1">Special Latte + Cupcake</span>
-<span class="r-msc-price" style="margin-left: auto; font-family: 'Big Shoulders Display', sans-serif; font-weight: 800; font-size: 40px; line-height: 1; color: #F2DB0D">6,50 €</span>
+<span class="r-msc-item" style="font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: 30px; line-height: 1">Special Latte + Cupcake</span>
+<span class="r-msc-price" style="margin-left: auto; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 800; font-size: 40px; line-height: 1; color: #F2DB0D">6,50 €</span>
 </div>
 <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #E7DAEB">Fino al 31 gennaio. Basta mostrare al tavolo il tuo Passaporto Fidelity.</p>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin-top: 4px">
@@ -679,7 +684,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <div class="r-wrap" style="display: flex; flex-direction: column; gap: 40px">
 <div style="display: flex; flex-direction: column; gap: 14px; max-width: 680px">
 <p style="margin: 0; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: #91007D">Il layover perfetto</p>
-<h2 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: clamp(44px, 4.83vw, 67px); line-height: 1; color: #3B0B40">Un dolce, un drink. <span class="r-serif" style="color: #91007D">Componi la tua merenda.</span></h2>
+<h2 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: clamp(44px, 4.83vw, 67px); line-height: 1; color: #3B0B40">Un dolce, un drink. <span class="r-serif" style="color: #91007D">Componi la tua merenda.</span></h2>
 <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #4A2350">Scegli cosa ti va: ti diciamo da dove arriva, quanto spendi e l’abbinamento che ti consigliamo.</p>
 </div>
 <div class="r-pair">
@@ -716,7 +721,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <div style="display: flex; flex-direction: column; gap: 8px; border-top: 1.5px dashed #E6DAE4; padding-top: 14px">
 <p style="margin: 0; display: flex; justify-content: space-between; gap: 12px; font-size: 15px; color: #3B0B40"><span>{{sw.name}}</span><span style="font-family: 'Space Mono', monospace">{{sw.price}}</span></p>
 <p style="margin: 0; display: flex; justify-content: space-between; gap: 12px; font-size: 15px; color: #3B0B40"><span>{{dr.name}}</span><span style="font-family: 'Space Mono', monospace">{{dr.price}}</span></p>
-<p style="margin: 6px 0 0; display: flex; justify-content: space-between; align-items: baseline; gap: 12px"><span style="font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 0.14em; color: #6B4A70">TOTALE</span><span style="font-family: 'Big Shoulders Display', sans-serif; font-weight: 800; font-size: 46px; color: #3B0B40">{{pairTotal}}</span></p>
+<p style="margin: 6px 0 0; display: flex; justify-content: space-between; align-items: baseline; gap: 12px"><span style="font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 0.14em; color: #6B4A70">TOTALE</span><span style="font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 800; font-size: 46px; color: #3B0B40">{{pairTotal}}</span></p>
 </div>
 <p style="margin: 0; padding: 12px 14px; border-radius: 12px; background: {{verdictBg}}; font-size: 14px; line-height: 1.5; color: #3B0B40"><strong style="font-weight: 600">{{verdictTitle}}</strong> {{verdictText}}</p>
 <a href="#prenota" style="margin-top: auto; display: flex; justify-content: center; align-items: center; gap: 10px; background: #91007D; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 16px; min-height: 52px; border-radius: 14px">Prenota il tavolo per la merenda</a>
@@ -732,7 +737,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
 <div style="display: flex; flex-direction: column; gap: 14px; max-width: 640px">
 <p style="margin: 0; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: #91007D">La vetrina del laboratorio</p>
-<h2 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: clamp(44px, 4.83vw, 67px); line-height: 1; color: #3B0B40">Cupcake e dolci <span class="r-serif" style="color: #91007D">fatti da noi.</span></h2>
+<h2 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: clamp(44px, 4.83vw, 67px); line-height: 1; color: #3B0B40">Cupcake e dolci <span class="r-serif" style="color: #91007D">fatti da noi.</span></h2>
 <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #4A2350">Il Red Velvet è in carta dal primo giorno, nel 2013. Da asporto o al tavolo.</p>
 </div>
 <a href="menu.html" style="font-weight: 600; font-size: 16px; min-height: 44px; display: inline-flex; align-items: center; gap: 8px">Tutto il menu<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
@@ -743,7 +748,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <div style="background: #FBF6F3; padding: 16px; display: flex; justify-content: center"><img src="{{x.img}}" alt="{{x.name}}" loading="lazy" style="display: block; width: 100%; max-width: 220px; height: 170px; object-fit: contain"></div>
 <div style="display: flex; flex-direction: column; gap: 6px; padding: 16px 20px 20px; min-width: 0">
 <sc-if value="{{x.hasTag}}" hint-placeholder-val="{{ false }}"><span style="align-self: flex-start; font-family: 'Space Mono', monospace; font-size: 10px; letter-spacing: 0.1em; color: {{x.tagColor}}; border: 1px solid {{x.tagColor}}; border-radius: 999px; padding: 3px 8px">{{x.tag}}</span></sc-if>
-<h3 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.15; color: #3B0B40">{{x.name}}</h3>
+<h3 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.15; color: #3B0B40">{{x.name}}</h3>
 <p style="margin: 0; font-size: 14px; line-height: 1.45; color: #4A2350">{{x.desc}}</p>
 <p style="margin: 0; font-family: 'Space Mono', monospace; font-size: 15px; color: #91007D">{{x.price}}</p>
 </div>
@@ -757,7 +762,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <article class="r-card" style="display: flex; flex-direction: column; border-radius: 22px; overflow: hidden; background: #FFFFFF">
 <div style="background: #FBF6F3; padding: 14px"><img src="{{x.img}}" alt="{{x.name}}" loading="lazy" style="display: block; width: 100%; height: 150px; object-fit: contain"></div>
 <div style="padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 6px; flex-grow: 1">
-<h3 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: 22px; color: #3B0B40">{{x.name}}</h3>
+<h3 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: 22px; color: #3B0B40">{{x.name}}</h3>
 <p style="margin: 0; font-size: 14px; line-height: 1.45; color: #4A2350; flex-grow: 1">{{x.desc}}</p>
 <p style="margin: 4px 0 0; font-family: 'Space Mono', monospace; font-size: 14px; color: #91007D">{{x.price}}</p>
 </div>
@@ -772,7 +777,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <article class="r-card" style="display: flex; flex-direction: column; border-radius: 22px; overflow: hidden; background: #FFFFFF">
 <div style="background: #FBF6F3; padding: 14px"><img src="{{x.img}}" alt="{{x.name}}" loading="lazy" style="display: block; width: 100%; height: 150px; object-fit: contain"></div>
 <div style="padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 6px; flex-grow: 1">
-<h3 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: 22px; color: #3B0B40">{{x.name}}</h3>
+<h3 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: 22px; color: #3B0B40">{{x.name}}</h3>
 <p style="margin: 0; font-size: 14px; line-height: 1.45; color: #4A2350; flex-grow: 1">{{x.desc}}</p>
 <p style="margin: 4px 0 0; font-family: 'Space Mono', monospace; font-size: 14px; color: #91007D">{{x.price}}</p>
 </div>
@@ -790,7 +795,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <img src="assets/img/664dd3c879354378328827845ca679d6.jpg" alt="Una barista di KEIK al banco con la maglietta Viaggia col gusto" loading="lazy" style="display: block; width: 100%; height: 100%; min-height: 360px; object-fit: cover">
 <div style="display: flex; flex-direction: column; justify-content: center; gap: 18px; padding: 44px">
 <p style="margin: 0; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 0.18em; color: #E9C6E6">DAL NOSTRO LABORATORIO A CASA TUA</p>
-<h2 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: clamp(37px, 3.91vw, 55px); line-height: 1.02; ">Torte e box di cupcake <span class="r-serif" style="color: #F2B8E6">su ordinazione.</span></h2>
+<h2 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: clamp(37px, 3.91vw, 55px); line-height: 1.02; ">Torte e box di cupcake <span class="r-serif" style="color: #F2B8E6">su ordinazione.</span></h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #E4D3E5">Compleanni, feste in ufficio, un pensiero da portare a cena. Scrivici cosa ti serve e per quante persone: ti rispondiamo noi del laboratorio.</p>
 <ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px">
 <li style="display: flex; gap: 12px; align-items: baseline"><span style="font-family: 'Space Mono', monospace; font-size: 12px; color: #F2B8E6">01</span><span style="font-size: 16px">Scrivi su WhatsApp gusto, data e persone</span></li>
@@ -807,13 +812,13 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <section id="prenota" style="padding: 96px 0; background: #F7F2F6">
 <div class="r-wrap" style="display: flex; flex-direction: column; gap: 28px">
 <div style="display: flex; flex-direction: column; gap: 10px">
-<h2 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: clamp(39px, 4.14vw, 57px); line-height: 1; color: #3B0B40">Prenota il tavolo <span class="r-serif" style="color: #91007D">per la merenda.</span></h2>
+<h2 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: clamp(39px, 4.14vw, 57px); line-height: 1; color: #3B0B40">Prenota il tavolo <span class="r-serif" style="color: #91007D">per la merenda.</span></h2>
 </div>
 <div id="pns-card" style="background: #FFFFFF; border-radius: 24px; box-shadow: 0 24px 60px rgba(42,8,48,0.14); overflow: hidden; width: 100%; max-width: 760px; align-self: center">
 <div style="background: #2A0830; color: #FFFFFF; padding: 20px 24px; display: flex; justify-content: space-between; align-items: center; gap: 12px">
 <div style="display: flex; flex-direction: column; gap: 4px">
 <span style="font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 0.16em; color: #D99BCF">CARTA D'IMBARCO</span>
-<span style="font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: 28px">Prenota la tua merenda</span>
+<span style="font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: 28px">Prenota la tua merenda</span>
 </div>
 <span class="kp-bob" style="color: #FFFFFF"><svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="transform: rotate(60deg)"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"></path></svg></span>
 </div>
@@ -839,7 +844,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <div class="r-wrap r-faq">
 <div style="display: flex; flex-direction: column; gap: 16px">
 <p style="margin: 0; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 0.18em; color: #91007D">PRIMA DI PARTIRE</p>
-<h2 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: clamp(39px, 4.14vw, 57px); line-height: 1; color: #3B0B40">Le domande <span class="r-serif" style="color: #91007D">sulla merenda.</span></h2>
+<h2 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: clamp(39px, 4.14vw, 57px); line-height: 1; color: #3B0B40">Le domande <span class="r-serif" style="color: #91007D">sulla merenda.</span></h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #4A2350">Altro da chiedere? Scrivici: rispondiamo noi dello staff.</p>
 <a href="https://wa.me/393534732354" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; color: #3B0B40; text-decoration: none; font-weight: 600; font-size: 16px; padding: 0 22px; min-height: 50px; border-radius: 999px; border: 1.5px solid #3B0B40">WhatsApp 353 4732354</a>
 </div>
@@ -859,7 +864,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <div class="r-wrap" style="display: flex; flex-direction: column; gap: 48px">
 <div class="r-final">
 <div style="display: flex; flex-direction: column; gap: 14px">
-<h2 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: clamp(44px, 5.06vw, 71px); line-height: 1; ">Oggi pomeriggio, <span class="r-serif" style="color: #E9A9DF">scalo da KEIK.</span></h2>
+<h2 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: clamp(44px, 5.06vw, 71px); line-height: 1; ">Oggi pomeriggio, <span class="r-serif" style="color: #E9A9DF">scalo da KEIK.</span></h2>
 <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #DCC8DD">Nel weekend la sala si riempie presto: prenota in un minuto.</p>
 </div>
 <a href="#prenota" style="display: inline-flex; align-items: center; gap: 10px; background: #FFFFFF; color: #2A0830; text-decoration: none; font-weight: 600; font-size: 18px; padding: 0 30px; min-height: 60px; border-radius: 999px; white-space: nowrap">Prenota la merenda</a>
@@ -880,7 +885,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <div class="kk-inner" style="max-width: 1200px; margin: 0 auto; padding: 56px 40px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 24px 48px">
 <div style="display: flex; flex-direction: column; gap: 8px; flex: 10 1 520px; min-width: 0">
 <p style="margin: 0; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: #F2DB0D">La fidelity di KEIK · 1 € = 1 miglio</p>
-<h2 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: clamp(34px, 3.6vw, 50px); line-height: 1; color: #FFFFFF">Fai il Passaporto Fidelity</h2>
+<h2 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: clamp(34px, 3.6vw, 50px); line-height: 1; color: #FFFFFF">Fai il Passaporto Fidelity</h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.5; color: #E7DAEB">Accumula miglia con il tuo viaggio: ogni euro speso diventa un miglio, le miglia diventano premi. Ti regaliamo subito 5 miglia.</p>
 </div>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; flex: 1 1 280px; min-width: 0">
