@@ -81,6 +81,7 @@ Repository: `staffquest-cf/keik-sito` (pubblico).
 
 ## Menu inverno 2026 (online dal 2/12/2026)
 - Il menu del sito (`Menu.dc.html`, dati `D(...)`) segue il menu stampato «PRIMA - INVERNO MENU 2026 - V3» di Elena: Kevin e Carlitos un solo formato a 13,90 € (potato bun, 150 g di manzo), Apple pie (USA) e Cheesecake basca (Spagna, `ESP`) a 7,00 €, niente Cupcake Peanut, allergeni come sul cartaceo. Gli stessi prezzi/allergeni sono anche in `Main.dc.html` (burger), `Pranzo.dc.html`, `Vegano.dc.html` (`MENU`) e `Merenda.dc.html` (dolci). Con la Spagna i paesi del menu sono 13 («13 paesi» in Menu e home).
+- Popup «Gioca a Brady’s Quest» nel Menu (`showExit` in `Menu.dc.html`): dal 15/12/2026 (decisione di Elena, dopo l'audit con Clarity: la «×» era l'elemento più toccato e il popup fermava anche chi toccava Prenota) compare SOLO quando si lascia il sito: tasto indietro se la pagina prima non era di keik.it, mouse verso la barra in alto sul computer, e al tavolo (`menu-tavolo`) dopo 30 secondi. Non compare più sui link interni (Prenota, Eventi, Brunch...).
 - Foto di Apple pie e Cheesecake basca: originali di Elena scontornate, tela 840×420 (varianti 240/420/840).
 - Se cambia il menu stampato: confrontare piatto per piatto prezzi, descrizioni e allergeni e aggiornare tutte le pagine sopra (e le traduzioni).
 
