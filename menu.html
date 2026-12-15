@@ -2869,23 +2869,18 @@ class Component extends DCLogic {
     // Computer: il mouse esce dalla pagina verso le schede o la barra dell'indirizzo
     this.onExitOut = (e) => { if (this.exitArmed && !e.relatedTarget && e.clientY <= 0) showExit(''); };
     document.addEventListener('mouseout', this.onExitOut);
-    // Qualsiasi link verso un'altra pagina o sezione del sito
-    this.onExitClick = (e) => {
-      if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey) return;
-      const a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
-      if (!a || a.target === '_blank') return;
-      const h = a.getAttribute('href') || '';
-      if (!h || h.charAt(0) === '#' || /^(tel:|mailto:|javascript:)/.test(h)) return;
-      if (a.hostname && a.hostname !== window.location.hostname) return;
-      if (a.pathname === window.location.pathname) return;
-      if (showExit(a.href)) e.preventDefault();
-    };
-    document.addEventListener('click', this.onExitClick, true);
+    // Dal 15/12/2026 (decisione di Elena) il popup compare SOLO quando si lascia il sito:
+    // mai sui link interni (Prenota, Eventi, Brunch...), che portano subito alla pagina.
+    // Tasto indietro: solo se la pagina prima NON era di keik.it (Google, Instagram, QR...),
+    // perché tornare a un'altra pagina del sito non è un'uscita.
+    let fromSite = false;
+    try { fromSite = !!document.referrer && new URL(document.referrer).hostname === window.location.hostname; } catch (e) {}
+    this.exitBackOn = !fromSite;
     // Tasto indietro. Safari e Chrome saltano le tappe aggiunte senza un tocco dell'utente:
     // ne aggiungiamo una subito (browser che non le saltano) e un'altra al primo tocco (Safari, Chrome).
     this.exitTop = 0;
     this.pushExit = () => {
-      if (this.exitDone || !window.history || !window.history.pushState || this.exitTop >= 2) return;
+      if (!this.exitBackOn || this.exitDone || !window.history || !window.history.pushState || this.exitTop >= 2) return;
       this.exitTop += 1;
       try { window.history.pushState({ kkbq: this.exitTop }, ''); } catch (e) {}
     };
@@ -2910,7 +2905,6 @@ class Component extends DCLogic {
   componentWillUnmount() {
     clearTimeout(this.exitArm);
     document.removeEventListener('mouseout', this.onExitOut);
-    document.removeEventListener('click', this.onExitClick, true);
     document.removeEventListener('pointerup', this.onExitTouch, true);
     document.removeEventListener('touchend', this.onExitTouch, true);
     document.removeEventListener('keydown', this.onExitTouch, true);
