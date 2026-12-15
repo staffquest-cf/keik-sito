@@ -103,7 +103,12 @@
   font-weight: 700;
   src: url(assets/fonts/space-mono-latin-700-normal.woff2) format('woff2'), url(space-mono-latin-700-normal.woff) format('woff');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
-}</style>
+}
+@font-face{font-family:'KK BSD A';src:local('Arial'),local('ArialMT'),local('Helvetica'),local('Liberation Sans'),local('LiberationSans');font-weight:100 500;size-adjust:64%}
+@font-face{font-family:'KK BSD A';src:local('Arial Bold'),local('Arial-BoldMT'),local('Helvetica Bold'),local('Helvetica-Bold'),local('Liberation Sans Bold'),local('LiberationSans-Bold');font-weight:600 900;size-adjust:64%}
+@font-face{font-family:'KK BSD R';src:local('Roboto'),local('Roboto-Regular');font-weight:100 500;size-adjust:70%}
+@font-face{font-family:'KK BSD R';src:local('Roboto Bold'),local('Roboto-Bold');font-weight:600 900;size-adjust:70%}
+</style>
 <style>
 .kp-bob{display:inline-flex;animation:kpbob 3.2s ease-in-out infinite}
 @keyframes kpbob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
@@ -177,7 +182,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <div style="display: flex; flex-direction: column; gap: 24px; min-width: 0">
 <nav aria-label="Percorso" style="font-size: 13px; color: #6B4A70"><a href="./" style="color: #6B4A70">Home</a> / <span aria-current="page">Pranzo</span></nav>
 <p style="margin: 0; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: #91007D">Volo KE-12 · Pranzo · Modena centro</p>
-<h1 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: clamp(53px, 6.44vw, 92px); line-height: 0.98; color: #3B0B40">Il pranzo a Modena, <span class="p-serif" style="color: #91007D; font-size: 1.06em">street food da tutto il mondo.</span></h1>
+<h1 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: clamp(53px, 6.44vw, 92px); line-height: 0.98; color: #3B0B40">Il pranzo a Modena, <span class="p-serif" style="color: #91007D; font-size: 1.06em">street food da tutto il mondo.</span></h1>
 <p style="margin: 0; font-size: 19px; line-height: 1.6; color: #4A2350; max-width: 31em">Burger, burritos, caesar messicana, hummus e falafel, avocado toast. Una pausa veloce tra un ufficio e l’altro o un pranzo lungo quanto vuoi, a due passi da Piazza Grande.</p>
 <div style="position: relative; border-radius: 24px; overflow: hidden">
 <img src="assets/img/f806381e58f7988648526b77f4a5c67e-960.webp" alt="Pranzo al tavolo vicino alla vetrina: tacos e un cocktail ai frutti di bosco" style="display: block; width: 100%; height: 260px; object-fit: cover; object-position: center 45%" srcset="assets/img/f806381e58f7988648526b77f4a5c67e-240.webp 240w, assets/img/f806381e58f7988648526b77f4a5c67e-480.webp 480w, assets/img/f806381e58f7988648526b77f4a5c67e-720.webp 720w, assets/img/f806381e58f7988648526b77f4a5c67e-960.webp 960w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="1040" height="620" decoding="async" loading="lazy" data-kki="">
@@ -247,7 +252,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <div class="p-wrap" style="display: flex; flex-direction: column; gap: 32px">
 <div style="display: flex; flex-direction: column; gap: 14px; max-width: 680px">
 <p style="margin: 0; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: #91007D">Scegli la destinazione</p>
-<h2 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: clamp(44px, 4.83vw, 67px); line-height: 1; color: #3B0B40">Dove vola <span class="p-serif" style="color: #91007D">il tuo pranzo oggi?</span></h2>
+<h2 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: clamp(44px, 4.83vw, 67px); line-height: 1; color: #3B0B40">Dove vola <span class="p-serif" style="color: #91007D">il tuo pranzo oggi?</span></h2>
 </div>
 <div role="group" aria-label="Filtra i piatti" style="display: flex; flex-wrap: wrap; gap: 10px">
 
@@ -270,7 +275,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <div style="position: relative; background: #F7F2F6; padding: 14px"><img src="assets/img/2b59242278e764972cb5814419a21009-420.webp" alt="Carlitos burger" loading="lazy" style="display: block; width: 100%; height: 170px; object-fit: contain" srcset="assets/img/2b59242278e764972cb5814419a21009-240.webp 240w, assets/img/2b59242278e764972cb5814419a21009-420.webp 420w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="420" height="210" decoding="async" data-kki=""><span style="position: absolute; left: 12px; top: 12px; font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 0.1em; color: #FFFFFF; background: #3B0B40; padding: 4px 8px; border-radius: 6px">MOD → VEN</span></div>
 <div style="padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 6px; flex-grow: 1">
 <span style="align-self: flex-start; font-family: 'Space Mono', monospace; font-size: 10px; letter-spacing: 0.1em; color: #B3261E; border: 1px solid #B3261E; border-radius: 999px; padding: 3px 8px">PICCANTE</span>
-<h3 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.15; color: #3B0B40">Carlitos burger</h3>
+<h3 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.15; color: #3B0B40">Carlitos burger</h3>
 <p style="margin: 0; font-size: 14px; line-height: 1.45; color: #4A2350; flex-grow: 1">Manzo, uovo all’occhio di bue, cheddar, guacamole, lattuga e salsa chipotle.</p>
 <p style="margin: 4px 0 0; font-family: 'Space Mono', monospace; font-size: 14px; color: #91007D; white-space: pre-line">13,90 €</p>
 </div>
@@ -280,7 +285,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <div style="position: relative; background: #F7F2F6; padding: 14px"><img src="assets/img/a018e4da20410f427f6029f5301dee48-420.webp" alt="Kevin cheeseburger" loading="lazy" style="display: block; width: 100%; height: 170px; object-fit: contain" srcset="assets/img/a018e4da20410f427f6029f5301dee48-240.webp 240w, assets/img/a018e4da20410f427f6029f5301dee48-420.webp 420w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="420" height="210" decoding="async" data-kki=""><span style="position: absolute; left: 12px; top: 12px; font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 0.1em; color: #FFFFFF; background: #3B0B40; padding: 4px 8px; border-radius: 6px">MOD → USA</span></div>
 <div style="padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 6px; flex-grow: 1">
 
-<h3 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.15; color: #3B0B40">Kevin cheeseburger</h3>
+<h3 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.15; color: #3B0B40">Kevin cheeseburger</h3>
 <p style="margin: 0; font-size: 14px; line-height: 1.45; color: #4A2350; flex-grow: 1">Manzo, cheddar e bacon croccante.</p>
 <p style="margin: 4px 0 0; font-family: 'Space Mono', monospace; font-size: 14px; color: #91007D; white-space: pre-line">13,90 €</p>
 </div>
@@ -290,7 +295,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <div style="position: relative; background: #F7F2F6; padding: 14px"><img src="assets/img/74ef9e5ac177a5144eb40d7bfe6c055a-420.webp" alt="Frida burrito" loading="lazy" style="display: block; width: 100%; height: 170px; object-fit: contain" srcset="assets/img/74ef9e5ac177a5144eb40d7bfe6c055a-240.webp 240w, assets/img/74ef9e5ac177a5144eb40d7bfe6c055a-420.webp 420w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="420" height="210" decoding="async" data-kki=""><span style="position: absolute; left: 12px; top: 12px; font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 0.1em; color: #FFFFFF; background: #3B0B40; padding: 4px 8px; border-radius: 6px">MOD → MEX</span></div>
 <div style="padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 6px; flex-grow: 1">
 <span style="align-self: flex-start; font-family: 'Space Mono', monospace; font-size: 10px; letter-spacing: 0.1em; color: #B3261E; border: 1px solid #B3261E; border-radius: 999px; padding: 3px 8px">PICCANTE</span>
-<h3 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.15; color: #3B0B40">Frida burrito</h3>
+<h3 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.15; color: #3B0B40">Frida burrito</h3>
 <p style="margin: 0; font-size: 14px; line-height: 1.45; color: #4A2350; flex-grow: 1">Manzo, lattuga, guacamole, pico de gallo, cheddar e salsa chipotle.</p>
 <p style="margin: 4px 0 0; font-family: 'Space Mono', monospace; font-size: 14px; color: #91007D; white-space: pre-line">13,90 €
 Con bacon 16,90 €</p>
@@ -301,7 +306,7 @@ Con bacon 16,90 €</p>
 <div style="position: relative; background: #F7F2F6; padding: 14px"><img src="assets/img/de798c5d6feb91ede10f998b8ef10945-420.webp" alt="Gangnam burrito" loading="lazy" style="display: block; width: 100%; height: 170px; object-fit: contain" srcset="assets/img/de798c5d6feb91ede10f998b8ef10945-240.webp 240w, assets/img/de798c5d6feb91ede10f998b8ef10945-420.webp 420w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="420" height="210" decoding="async" data-kki=""><span style="position: absolute; left: 12px; top: 12px; font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 0.1em; color: #FFFFFF; background: #3B0B40; padding: 4px 8px; border-radius: 6px">MOD → KOR</span></div>
 <div style="padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 6px; flex-grow: 1">
 
-<h3 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.15; color: #3B0B40">Gangnam burrito</h3>
+<h3 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.15; color: #3B0B40">Gangnam burrito</h3>
 <p style="margin: 0; font-size: 14px; line-height: 1.45; color: #4A2350; flex-grow: 1">Pollo grigliato, kimchi, salsa tonkatsu, lattuga e pomodorini.</p>
 <p style="margin: 4px 0 0; font-family: 'Space Mono', monospace; font-size: 14px; color: #91007D; white-space: pre-line">13,90 €
 Con avocado 17,40 €</p>
@@ -312,7 +317,7 @@ Con avocado 17,40 €</p>
 <div style="position: relative; background: #F7F2F6; padding: 14px"><img src="assets/img/0862a7b60fa4d971d73b202557c035d3-420.webp" alt="Tijuana caesar salad" loading="lazy" style="display: block; width: 100%; height: 170px; object-fit: contain" srcset="assets/img/0862a7b60fa4d971d73b202557c035d3-240.webp 240w, assets/img/0862a7b60fa4d971d73b202557c035d3-420.webp 420w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="420" height="210" decoding="async" data-kki=""><span style="position: absolute; left: 12px; top: 12px; font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 0.1em; color: #FFFFFF; background: #3B0B40; padding: 4px 8px; border-radius: 6px">MOD → MEX</span></div>
 <div style="padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 6px; flex-grow: 1">
 
-<h3 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.15; color: #3B0B40">Tijuana caesar salad</h3>
+<h3 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.15; color: #3B0B40">Tijuana caesar salad</h3>
 <p style="margin: 0; font-size: 14px; line-height: 1.45; color: #4A2350; flex-grow: 1">Pollo grigliato, pico de gallo, halloumi, crostini e salsa caesar.</p>
 <p style="margin: 4px 0 0; font-family: 'Space Mono', monospace; font-size: 14px; color: #91007D; white-space: pre-line">12,90 €</p>
 </div>
@@ -322,7 +327,7 @@ Con avocado 17,40 €</p>
 <div style="position: relative; background: #F7F2F6; padding: 14px"><img src="assets/img/a8ecb35ebb3968ca3160d685b86904e1-420.webp" alt="Hummus &amp; falafel" loading="lazy" style="display: block; width: 100%; height: 170px; object-fit: contain" srcset="assets/img/a8ecb35ebb3968ca3160d685b86904e1-240.webp 240w, assets/img/a8ecb35ebb3968ca3160d685b86904e1-420.webp 420w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="420" height="210" decoding="async" data-kki=""><span style="position: absolute; left: 12px; top: 12px; font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 0.1em; color: #FFFFFF; background: #3B0B40; padding: 4px 8px; border-radius: 6px">MOD → MED</span></div>
 <div style="padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 6px; flex-grow: 1">
 <span style="align-self: flex-start; font-family: 'Space Mono', monospace; font-size: 10px; letter-spacing: 0.1em; color: #2F7D4F; border: 1px solid #2F7D4F; border-radius: 999px; padding: 3px 8px">VEGANO</span>
-<h3 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.15; color: #3B0B40">Hummus &amp; falafel</h3>
+<h3 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.15; color: #3B0B40">Hummus &amp; falafel</h3>
 <p style="margin: 0; font-size: 14px; line-height: 1.45; color: #4A2350; flex-grow: 1">Hummus fatto in casa, falafel, avocado, pomodorini e olio alla paprika.</p>
 <p style="margin: 4px 0 0; font-family: 'Space Mono', monospace; font-size: 14px; color: #91007D; white-space: pre-line">13,90 €
 Extra falafel 16,90 €</p>
@@ -333,7 +338,7 @@ Extra falafel 16,90 €</p>
 <div style="position: relative; background: #F7F2F6; padding: 14px"><img src="assets/img/ce68f77c771ce1df418586ca719c120f-420.webp" alt="Canberra breaky" loading="lazy" style="display: block; width: 100%; height: 170px; object-fit: contain" srcset="assets/img/ce68f77c771ce1df418586ca719c120f-240.webp 240w, assets/img/ce68f77c771ce1df418586ca719c120f-420.webp 420w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="420" height="210" decoding="async" data-kki=""><span style="position: absolute; left: 12px; top: 12px; font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 0.1em; color: #FFFFFF; background: #3B0B40; padding: 4px 8px; border-radius: 6px">MOD → AUS</span></div>
 <div style="padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 6px; flex-grow: 1">
 
-<h3 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.15; color: #3B0B40">Canberra breaky</h3>
+<h3 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.15; color: #3B0B40">Canberra breaky</h3>
 <p style="margin: 0; font-size: 14px; line-height: 1.45; color: #4A2350; flex-grow: 1">Uova strapazzate, bacon, avocado, semi misti, insalata e fragole.</p>
 <p style="margin: 4px 0 0; font-family: 'Space Mono', monospace; font-size: 14px; color: #91007D; white-space: pre-line">13,90 €</p>
 </div>
@@ -343,7 +348,7 @@ Extra falafel 16,90 €</p>
 <div style="position: relative; background: #F7F2F6; padding: 14px"><img src="assets/img/56567c93ebdfba82c89152277df8eb75-420.webp" alt="Osaka pancakes" loading="lazy" style="display: block; width: 100%; height: 170px; object-fit: contain" srcset="assets/img/56567c93ebdfba82c89152277df8eb75-240.webp 240w, assets/img/56567c93ebdfba82c89152277df8eb75-420.webp 420w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="420" height="210" decoding="async" data-kki=""><span style="position: absolute; left: 12px; top: 12px; font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 0.1em; color: #FFFFFF; background: #3B0B40; padding: 4px 8px; border-radius: 6px">MOD → JPN</span></div>
 <div style="padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 6px; flex-grow: 1">
 <span style="align-self: flex-start; font-family: 'Space Mono', monospace; font-size: 10px; letter-spacing: 0.1em; color: #B3261E; border: 1px solid #B3261E; border-radius: 999px; padding: 3px 8px">PICCANTE</span>
-<h3 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.15; color: #3B0B40">Osaka pancakes</h3>
+<h3 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.15; color: #3B0B40">Osaka pancakes</h3>
 <p style="margin: 0; font-size: 14px; line-height: 1.45; color: #4A2350; flex-grow: 1">Pollo croccante glassato HoneyKara, cheddar e sesamo nero.</p>
 <p style="margin: 4px 0 0; font-family: 'Space Mono', monospace; font-size: 14px; color: #91007D; white-space: pre-line">12,90 €</p>
 </div>
@@ -353,7 +358,7 @@ Extra falafel 16,90 €</p>
 <div style="position: relative; background: #F7F2F6; padding: 14px"><img src="assets/img/4d21d77a29a6165cbb42e3ec611e6849-420.webp" alt="Oslo salmon toast" loading="lazy" style="display: block; width: 100%; height: 170px; object-fit: contain" srcset="assets/img/4d21d77a29a6165cbb42e3ec611e6849-240.webp 240w, assets/img/4d21d77a29a6165cbb42e3ec611e6849-420.webp 420w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="420" height="210" decoding="async" data-kki=""><span style="position: absolute; left: 12px; top: 12px; font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 0.1em; color: #FFFFFF; background: #3B0B40; padding: 4px 8px; border-radius: 6px">MOD → NOR</span></div>
 <div style="padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 6px; flex-grow: 1">
 
-<h3 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.15; color: #3B0B40">Oslo salmon toast</h3>
+<h3 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.15; color: #3B0B40">Oslo salmon toast</h3>
 <p style="margin: 0; font-size: 14px; line-height: 1.45; color: #4A2350; flex-grow: 1">Salmone affumicato, avocado pestato, omelette e semi tostati.</p>
 <p style="margin: 4px 0 0; font-family: 'Space Mono', monospace; font-size: 14px; color: #91007D; white-space: pre-line">14,90 €
 Doppio salmone 18,90 €</p>
@@ -364,7 +369,7 @@ Doppio salmone 18,90 €</p>
 <div style="position: relative; background: #F7F2F6; padding: 14px"><img src="assets/img/e498457a1b2610c0c88558ac7574d807-420.webp" alt="Baja avo toast" loading="lazy" style="display: block; width: 100%; height: 170px; object-fit: contain" srcset="assets/img/e498457a1b2610c0c88558ac7574d807-240.webp 240w, assets/img/e498457a1b2610c0c88558ac7574d807-420.webp 420w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="420" height="210" decoding="async" data-kki=""><span style="position: absolute; left: 12px; top: 12px; font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 0.1em; color: #FFFFFF; background: #3B0B40; padding: 4px 8px; border-radius: 6px">MOD → MEX</span></div>
 <div style="padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 6px; flex-grow: 1">
 
-<h3 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.15; color: #3B0B40">Baja avo toast</h3>
+<h3 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.15; color: #3B0B40">Baja avo toast</h3>
 <p style="margin: 0; font-size: 14px; line-height: 1.45; color: #4A2350; flex-grow: 1">Avocado pestato, pico de gallo, due uova in camicia e semi.</p>
 <p style="margin: 4px 0 0; font-family: 'Space Mono', monospace; font-size: 14px; color: #91007D; white-space: pre-line">9,90 €
 Con bacon 12,90 €</p>
@@ -375,7 +380,7 @@ Con bacon 12,90 €</p>
 <div style="position: relative; background: #F7F2F6; padding: 14px"><img src="assets/img/9d09328b1d500c5e647474aba9b01ba3-420.webp" alt="L.A. crispy avo toast" loading="lazy" style="display: block; width: 100%; height: 170px; object-fit: contain" srcset="assets/img/9d09328b1d500c5e647474aba9b01ba3-240.webp 240w, assets/img/9d09328b1d500c5e647474aba9b01ba3-420.webp 420w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="420" height="210" decoding="async" data-kki=""><span style="position: absolute; left: 12px; top: 12px; font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 0.1em; color: #FFFFFF; background: #3B0B40; padding: 4px 8px; border-radius: 6px">MOD → USA</span></div>
 <div style="padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 6px; flex-grow: 1">
 
-<h3 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.15; color: #3B0B40">L.A. crispy avo toast</h3>
+<h3 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.15; color: #3B0B40">L.A. crispy avo toast</h3>
 <p style="margin: 0; font-size: 14px; line-height: 1.45; color: #4A2350; flex-grow: 1">Avocado pestato, bacon croccante, uova all’occhio di bue e spezie affumicate.</p>
 <p style="margin: 4px 0 0; font-family: 'Space Mono', monospace; font-size: 14px; color: #91007D; white-space: pre-line">10,90 €</p>
 </div>
@@ -385,7 +390,7 @@ Con bacon 12,90 €</p>
 <div style="position: relative; background: #F7F2F6; padding: 14px"><img src="assets/img/ac3f0a7ba12bb1b67e556969edefce66-420.webp" alt="Los Roques benedict" loading="lazy" style="display: block; width: 100%; height: 170px; object-fit: contain" srcset="assets/img/ac3f0a7ba12bb1b67e556969edefce66-240.webp 240w, assets/img/ac3f0a7ba12bb1b67e556969edefce66-420.webp 420w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="420" height="210" decoding="async" data-kki=""><span style="position: absolute; left: 12px; top: 12px; font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 0.1em; color: #FFFFFF; background: #3B0B40; padding: 4px 8px; border-radius: 6px">MOD → VEN</span></div>
 <div style="padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 6px; flex-grow: 1">
 <span style="align-self: flex-start; font-family: 'Space Mono', monospace; font-size: 10px; letter-spacing: 0.1em; color: #91007D; border: 1px solid #91007D; border-radius: 999px; padding: 3px 8px">NOVITÀ</span>
-<h3 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.15; color: #3B0B40">Los Roques benedict</h3>
+<h3 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.15; color: #3B0B40">Los Roques benedict</h3>
 <p style="margin: 0; font-size: 14px; line-height: 1.45; color: #4A2350; flex-grow: 1">Tostones con avocado, formaggio grigliato, uova in camicia e olandese.</p>
 <p style="margin: 4px 0 0; font-family: 'Space Mono', monospace; font-size: 14px; color: #91007D; white-space: pre-line">11,90 €</p>
 </div>
@@ -404,9 +409,9 @@ Con bacon 12,90 €</p>
 </div>
 <div style="display: flex; flex-direction: column; gap: 18px; min-width: 0">
 <p style="margin: 0; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 0.18em; color: #91007D">IL BURGER CON IL NOSTRO PASSAPORTO</p>
-<h2 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: clamp(41px, 4.37vw, 62px); line-height: 1; color: #3B0B40">Carlitos burger, <span class="p-serif" style="color: #91007D">sapore di Venezuela.</span></h2>
+<h2 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: clamp(41px, 4.37vw, 62px); line-height: 1; color: #3B0B40">Carlitos burger, <span class="p-serif" style="color: #91007D">sapore di Venezuela.</span></h2>
 <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #4A2350">Manzo, uovo all’occhio di bue, cheddar, guacamole, lattuga e salsa chipotle. Il burger con l’accento venezuelano, come le radici di KEIK.</p>
-<p style="margin: 0; display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px 14px"><span style="font-family: 'Big Shoulders Display', sans-serif; font-weight: 800; font-size: 44px; color: #3B0B40">13,90 €</span><span style="font-size: 15px; color: #6B4A70">bacon +3,00 € · patatine +3,00 €</span></p>
+<p style="margin: 0; display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px 14px"><span style="font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 800; font-size: 44px; color: #3B0B40">13,90 €</span><span style="font-size: 15px; color: #6B4A70">bacon +3,00 € · patatine +3,00 €</span></p>
 <a href="#prenota" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; background: #3B0B40; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 16px; padding: 0 24px; min-height: 52px; border-radius: 999px">Prenota e assaggialo</a>
 </div>
 </div>
@@ -415,11 +420,11 @@ Con bacon 12,90 €</p>
 
 <section id="perche" style="padding: 88px 0; background: #F7F2F6">
 <div class="p-wrap" style="display: flex; flex-direction: column; gap: 36px">
-<h2 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: clamp(39px, 4.14vw, 57px); line-height: 1; color: #3B0B40">La pausa pranzo <span class="p-serif" style="color: #91007D">che ti fa partire.</span></h2>
+<h2 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: clamp(39px, 4.14vw, 57px); line-height: 1; color: #3B0B40">La pausa pranzo <span class="p-serif" style="color: #91007D">che ti fa partire.</span></h2>
 <div class="p-why" style="gap: 16px">
-<div style="display: flex; flex-direction: column; gap: 10px; padding: 26px; background: #FFFFFF; border-radius: 20px"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#91007D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16v10H4zM4 11h16"></path></svg><h3 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: 24px; color: #3B0B40">Prenoti in un minuto</h3><p style="margin: 0; font-size: 15px; line-height: 1.5; color: #4A2350">Scegli giorno e orario qui sul sito: la conferma arriva subito.</p></div>
-<div style="display: flex; flex-direction: column; gap: 10px; padding: 26px; background: #FFFFFF; border-radius: 20px"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#91007D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19c8 0 14-6 14-14-8 0-14 6-14 14z"></path><path d="M5 19l7-7"></path></svg><h3 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: 24px; color: #3B0B40">Anche vegano</h3><p style="margin: 0; font-size: 15px; line-height: 1.5; color: #4A2350">Hummus fatto in casa con falafel croccanti, e per chi evita il glutine un menu dedicato (possono esserci tracce di glutine: non adatto ai celiaci).</p></div>
-<div style="display: flex; flex-direction: column; gap: 10px; padding: 26px; background: #FFFFFF; border-radius: 20px"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#91007D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg><h3 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: 24px; color: #3B0B40">In pieno centro</h3><p style="margin: 0; font-size: 15px; line-height: 1.5; color: #4A2350">Via Canalino 51, a pochi minuti a piedi da Piazza Grande e dagli uffici del centro storico.</p></div>
+<div style="display: flex; flex-direction: column; gap: 10px; padding: 26px; background: #FFFFFF; border-radius: 20px"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#91007D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16v10H4zM4 11h16"></path></svg><h3 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: 24px; color: #3B0B40">Prenoti in un minuto</h3><p style="margin: 0; font-size: 15px; line-height: 1.5; color: #4A2350">Scegli giorno e orario qui sul sito: la conferma arriva subito.</p></div>
+<div style="display: flex; flex-direction: column; gap: 10px; padding: 26px; background: #FFFFFF; border-radius: 20px"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#91007D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19c8 0 14-6 14-14-8 0-14 6-14 14z"></path><path d="M5 19l7-7"></path></svg><h3 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: 24px; color: #3B0B40">Anche vegano</h3><p style="margin: 0; font-size: 15px; line-height: 1.5; color: #4A2350">Hummus fatto in casa con falafel croccanti, e per chi evita il glutine un menu dedicato (possono esserci tracce di glutine: non adatto ai celiaci).</p></div>
+<div style="display: flex; flex-direction: column; gap: 10px; padding: 26px; background: #FFFFFF; border-radius: 20px"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#91007D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg><h3 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: 24px; color: #3B0B40">In pieno centro</h3><p style="margin: 0; font-size: 15px; line-height: 1.5; color: #4A2350">Via Canalino 51, a pochi minuti a piedi da Piazza Grande e dagli uffici del centro storico.</p></div>
 </div>
 </div>
 </section>
@@ -428,13 +433,13 @@ Con bacon 12,90 €</p>
 <section id="prenota" style="padding: 96px 0; background: #FFFFFF">
 <div class="p-wrap" style="display: flex; flex-direction: column; gap: 28px">
 <div style="display: flex; flex-direction: column; gap: 10px">
-<h2 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: clamp(39px, 4.14vw, 57px); line-height: 1; color: #3B0B40">Prenota il tavolo <span class="p-serif" style="color: #91007D">per pranzo.</span></h2>
+<h2 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: clamp(39px, 4.14vw, 57px); line-height: 1; color: #3B0B40">Prenota il tavolo <span class="p-serif" style="color: #91007D">per pranzo.</span></h2>
 </div>
 <div id="pns-card" style="background: #FFFFFF; border-radius: 24px; box-shadow: 0 24px 60px rgba(42,8,48,0.14); overflow: hidden; width: 100%; max-width: 760px; align-self: center">
 <div style="background: #2A0830; color: #FFFFFF; padding: 20px 24px; display: flex; justify-content: space-between; align-items: center; gap: 12px">
 <div style="display: flex; flex-direction: column; gap: 4px">
 <span style="font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 0.16em; color: #D99BCF">CARTA D'IMBARCO</span>
-<span style="font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: 28px">Prenota il tuo pranzo</span>
+<span style="font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: 28px">Prenota il tuo pranzo</span>
 </div>
 <span class="kp-bob" style="color: #FFFFFF"><svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="transform: rotate(60deg)"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"></path></svg></span>
 </div>
@@ -460,7 +465,7 @@ Con bacon 12,90 €</p>
 <div class="p-wrap p-faq">
 <div style="display: flex; flex-direction: column; gap: 16px">
 <p style="margin: 0; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 0.18em; color: #91007D">PRIMA DI PARTIRE</p>
-<h2 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: clamp(39px, 4.14vw, 57px); line-height: 1; color: #3B0B40">Le domande <span class="p-serif" style="color: #91007D">sul pranzo.</span></h2>
+<h2 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: clamp(39px, 4.14vw, 57px); line-height: 1; color: #3B0B40">Le domande <span class="p-serif" style="color: #91007D">sul pranzo.</span></h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #4A2350">Altro da chiedere? Scrivici: rispondiamo noi dello staff.</p>
 <a href="https://wa.me/393534732354" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; color: #3B0B40; text-decoration: none; font-weight: 600; font-size: 16px; padding: 0 22px; min-height: 50px; border-radius: 999px; border: 1.5px solid #3B0B40">WhatsApp 353 4732354</a>
 </div>
@@ -500,7 +505,7 @@ Con bacon 12,90 €</p>
 <div class="p-wrap" style="display: flex; flex-direction: column; gap: 48px">
 <div class="p-final">
 <div style="display: flex; flex-direction: column; gap: 14px">
-<h2 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: clamp(44px, 5.06vw, 71px); line-height: 1; ">A mezzogiorno <span class="p-serif" style="color: #E9A9DF">si decolla da qui.</span></h2>
+<h2 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: clamp(44px, 5.06vw, 71px); line-height: 1; ">A mezzogiorno <span class="p-serif" style="color: #E9A9DF">si decolla da qui.</span></h2>
 <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #DCC8DD">Prenota in un minuto e trovi il tavolo pronto.</p>
 </div>
 <a href="#prenota" style="display: inline-flex; align-items: center; gap: 10px; background: #FFFFFF; color: #2A0830; text-decoration: none; font-weight: 600; font-size: 18px; padding: 0 30px; min-height: 60px; border-radius: 999px; white-space: nowrap">Prenota il pranzo</a>
@@ -521,7 +526,7 @@ Con bacon 12,90 €</p>
 <div class="kk-inner" style="max-width: 1200px; margin: 0 auto; padding: 56px 40px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 24px 48px">
 <div style="display: flex; flex-direction: column; gap: 8px; flex: 10 1 520px; min-width: 0">
 <p style="margin: 0; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: #F2DB0D">La fidelity di KEIK · 1 € = 1 miglio</p>
-<h2 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: clamp(34px, 3.6vw, 50px); line-height: 1; color: #FFFFFF">Fai il Passaporto Fidelity</h2>
+<h2 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: clamp(34px, 3.6vw, 50px); line-height: 1; color: #FFFFFF">Fai il Passaporto Fidelity</h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.5; color: #E7DAEB">Accumula miglia con il tuo viaggio: ogni euro speso diventa un miglio, le miglia diventano premi. Ti regaliamo subito 5 miglia.</p>
 </div>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; flex: 1 1 280px; min-width: 0">
@@ -576,7 +581,7 @@ Con bacon 12,90 €</p>
 <div style="display: flex; flex-direction: column; gap: 24px; min-width: 0">
 <nav aria-label="Percorso" style="font-size: 13px; color: #6B4A70"><a href="./" style="color: #6B4A70">Home</a> / <span aria-current="page">Pranzo</span></nav>
 <p style="margin: 0; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: #91007D">Volo KE-12 · Pranzo · Modena centro</p>
-<h1 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: clamp(53px, 6.44vw, 92px); line-height: 0.98; color: #3B0B40">Il pranzo a Modena, <span class="p-serif" style="color: #91007D; font-size: 1.06em">street food da tutto il mondo.</span></h1>
+<h1 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: clamp(53px, 6.44vw, 92px); line-height: 0.98; color: #3B0B40">Il pranzo a Modena, <span class="p-serif" style="color: #91007D; font-size: 1.06em">street food da tutto il mondo.</span></h1>
 <p style="margin: 0; font-size: 19px; line-height: 1.6; color: #4A2350; max-width: 31em">Burger, burritos, caesar messicana, hummus e falafel, avocado toast. Una pausa veloce tra un ufficio e l’altro o un pranzo lungo quanto vuoi, a due passi da Piazza Grande.</p>
 <div style="position: relative; border-radius: 24px; overflow: hidden">
 <img src="assets/img/f806381e58f7988648526b77f4a5c67e.jpg" alt="Pranzo al tavolo vicino alla vetrina: tacos e un cocktail ai frutti di bosco" style="display: block; width: 100%; height: 260px; object-fit: cover; object-position: center 45%">
@@ -611,7 +616,7 @@ Con bacon 12,90 €</p>
 <div class="p-wrap" style="display: flex; flex-direction: column; gap: 32px">
 <div style="display: flex; flex-direction: column; gap: 14px; max-width: 680px">
 <p style="margin: 0; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: #91007D">Scegli la destinazione</p>
-<h2 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: clamp(44px, 4.83vw, 67px); line-height: 1; color: #3B0B40">Dove vola <span class="p-serif" style="color: #91007D">il tuo pranzo oggi?</span></h2>
+<h2 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: clamp(44px, 4.83vw, 67px); line-height: 1; color: #3B0B40">Dove vola <span class="p-serif" style="color: #91007D">il tuo pranzo oggi?</span></h2>
 </div>
 <div role="group" aria-label="Filtra i piatti" style="display: flex; flex-wrap: wrap; gap: 10px">
 <sc-for list="{{filters}}" as="f" hint-placeholder-count="6">
@@ -624,7 +629,7 @@ Con bacon 12,90 €</p>
 <div style="position: relative; background: #F7F2F6; padding: 14px"><img src="{{x.img}}" alt="{{x.name}}" loading="lazy" style="display: block; width: 100%; height: 170px; object-fit: contain"><span style="position: absolute; left: 12px; top: 12px; font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 0.1em; color: #FFFFFF; background: #3B0B40; padding: 4px 8px; border-radius: 6px">MOD → {{x.code}}</span></div>
 <div style="padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 6px; flex-grow: 1">
 <sc-if value="{{x.hasTag}}" hint-placeholder-val="{{ false }}"><span style="align-self: flex-start; font-family: 'Space Mono', monospace; font-size: 10px; letter-spacing: 0.1em; color: {{x.tagColor}}; border: 1px solid {{x.tagColor}}; border-radius: 999px; padding: 3px 8px">{{x.tag}}</span></sc-if>
-<h3 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.15; color: #3B0B40">{{x.name}}</h3>
+<h3 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.15; color: #3B0B40">{{x.name}}</h3>
 <p style="margin: 0; font-size: 14px; line-height: 1.45; color: #4A2350; flex-grow: 1">{{x.desc}}</p>
 <p style="margin: 4px 0 0; font-family: 'Space Mono', monospace; font-size: 14px; color: #91007D; white-space: pre-line">{{x.price}}</p>
 </div>
@@ -643,9 +648,9 @@ Con bacon 12,90 €</p>
 </div>
 <div style="display: flex; flex-direction: column; gap: 18px; min-width: 0">
 <p style="margin: 0; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 0.18em; color: #91007D">IL BURGER CON IL NOSTRO PASSAPORTO</p>
-<h2 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: clamp(41px, 4.37vw, 62px); line-height: 1; color: #3B0B40">Carlitos burger, <span class="p-serif" style="color: #91007D">sapore di Venezuela.</span></h2>
+<h2 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: clamp(41px, 4.37vw, 62px); line-height: 1; color: #3B0B40">Carlitos burger, <span class="p-serif" style="color: #91007D">sapore di Venezuela.</span></h2>
 <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #4A2350">Manzo, uovo all’occhio di bue, cheddar, guacamole, lattuga e salsa chipotle. Il burger con l’accento venezuelano, come le radici di KEIK.</p>
-<p style="margin: 0; display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px 14px"><span style="font-family: 'Big Shoulders Display', sans-serif; font-weight: 800; font-size: 44px; color: #3B0B40">13,90 €</span><span style="font-size: 15px; color: #6B4A70">bacon +3,00 € · patatine +3,00 €</span></p>
+<p style="margin: 0; display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px 14px"><span style="font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 800; font-size: 44px; color: #3B0B40">13,90 €</span><span style="font-size: 15px; color: #6B4A70">bacon +3,00 € · patatine +3,00 €</span></p>
 <a href="#prenota" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; background: #3B0B40; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 16px; padding: 0 24px; min-height: 52px; border-radius: 999px">Prenota e assaggialo</a>
 </div>
 </div>
@@ -654,11 +659,11 @@ Con bacon 12,90 €</p>
 <!-- PERCHÉ IN PAUSA PRANZO -->
 <section id="perche" style="padding: 88px 0; background: #F7F2F6">
 <div class="p-wrap" style="display: flex; flex-direction: column; gap: 36px">
-<h2 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: clamp(39px, 4.14vw, 57px); line-height: 1; color: #3B0B40">La pausa pranzo <span class="p-serif" style="color: #91007D">che ti fa partire.</span></h2>
+<h2 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: clamp(39px, 4.14vw, 57px); line-height: 1; color: #3B0B40">La pausa pranzo <span class="p-serif" style="color: #91007D">che ti fa partire.</span></h2>
 <div class="p-why" style="gap: 16px">
-<div style="display: flex; flex-direction: column; gap: 10px; padding: 26px; background: #FFFFFF; border-radius: 20px"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#91007D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16v10H4zM4 11h16"></path></svg><h3 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: 24px; color: #3B0B40">Prenoti in un minuto</h3><p style="margin: 0; font-size: 15px; line-height: 1.5; color: #4A2350">Scegli giorno e orario qui sul sito: la conferma arriva subito.</p></div>
-<div style="display: flex; flex-direction: column; gap: 10px; padding: 26px; background: #FFFFFF; border-radius: 20px"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#91007D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19c8 0 14-6 14-14-8 0-14 6-14 14z"></path><path d="M5 19l7-7"></path></svg><h3 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: 24px; color: #3B0B40">Anche vegano</h3><p style="margin: 0; font-size: 15px; line-height: 1.5; color: #4A2350">Hummus fatto in casa con falafel croccanti, e per chi evita il glutine un menu dedicato (possono esserci tracce di glutine: non adatto ai celiaci).</p></div>
-<div style="display: flex; flex-direction: column; gap: 10px; padding: 26px; background: #FFFFFF; border-radius: 20px"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#91007D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg><h3 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: 24px; color: #3B0B40">In pieno centro</h3><p style="margin: 0; font-size: 15px; line-height: 1.5; color: #4A2350">Via Canalino 51, a pochi minuti a piedi da Piazza Grande e dagli uffici del centro storico.</p></div>
+<div style="display: flex; flex-direction: column; gap: 10px; padding: 26px; background: #FFFFFF; border-radius: 20px"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#91007D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16v10H4zM4 11h16"></path></svg><h3 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: 24px; color: #3B0B40">Prenoti in un minuto</h3><p style="margin: 0; font-size: 15px; line-height: 1.5; color: #4A2350">Scegli giorno e orario qui sul sito: la conferma arriva subito.</p></div>
+<div style="display: flex; flex-direction: column; gap: 10px; padding: 26px; background: #FFFFFF; border-radius: 20px"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#91007D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19c8 0 14-6 14-14-8 0-14 6-14 14z"></path><path d="M5 19l7-7"></path></svg><h3 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: 24px; color: #3B0B40">Anche vegano</h3><p style="margin: 0; font-size: 15px; line-height: 1.5; color: #4A2350">Hummus fatto in casa con falafel croccanti, e per chi evita il glutine un menu dedicato (possono esserci tracce di glutine: non adatto ai celiaci).</p></div>
+<div style="display: flex; flex-direction: column; gap: 10px; padding: 26px; background: #FFFFFF; border-radius: 20px"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#91007D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg><h3 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: 24px; color: #3B0B40">In pieno centro</h3><p style="margin: 0; font-size: 15px; line-height: 1.5; color: #4A2350">Via Canalino 51, a pochi minuti a piedi da Piazza Grande e dagli uffici del centro storico.</p></div>
 </div>
 </div>
 </section>
@@ -667,13 +672,13 @@ Con bacon 12,90 €</p>
 <section id="prenota" style="padding: 96px 0; background: #FFFFFF">
 <div class="p-wrap" style="display: flex; flex-direction: column; gap: 28px">
 <div style="display: flex; flex-direction: column; gap: 10px">
-<h2 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: clamp(39px, 4.14vw, 57px); line-height: 1; color: #3B0B40">Prenota il tavolo <span class="p-serif" style="color: #91007D">per pranzo.</span></h2>
+<h2 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: clamp(39px, 4.14vw, 57px); line-height: 1; color: #3B0B40">Prenota il tavolo <span class="p-serif" style="color: #91007D">per pranzo.</span></h2>
 </div>
 <div id="pns-card" style="background: #FFFFFF; border-radius: 24px; box-shadow: 0 24px 60px rgba(42,8,48,0.14); overflow: hidden; width: 100%; max-width: 760px; align-self: center">
 <div style="background: #2A0830; color: #FFFFFF; padding: 20px 24px; display: flex; justify-content: space-between; align-items: center; gap: 12px">
 <div style="display: flex; flex-direction: column; gap: 4px">
 <span style="font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 0.16em; color: #D99BCF">CARTA D'IMBARCO</span>
-<span style="font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: 28px">Prenota il tuo pranzo</span>
+<span style="font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: 28px">Prenota il tuo pranzo</span>
 </div>
 <span class="kp-bob" style="color: #FFFFFF"><svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="transform: rotate(60deg)"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"></path></svg></span>
 </div>
@@ -699,7 +704,7 @@ Con bacon 12,90 €</p>
 <div class="p-wrap p-faq">
 <div style="display: flex; flex-direction: column; gap: 16px">
 <p style="margin: 0; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 0.18em; color: #91007D">PRIMA DI PARTIRE</p>
-<h2 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: clamp(39px, 4.14vw, 57px); line-height: 1; color: #3B0B40">Le domande <span class="p-serif" style="color: #91007D">sul pranzo.</span></h2>
+<h2 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: clamp(39px, 4.14vw, 57px); line-height: 1; color: #3B0B40">Le domande <span class="p-serif" style="color: #91007D">sul pranzo.</span></h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #4A2350">Altro da chiedere? Scrivici: rispondiamo noi dello staff.</p>
 <a href="https://wa.me/393534732354" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; color: #3B0B40; text-decoration: none; font-weight: 600; font-size: 16px; padding: 0 22px; min-height: 50px; border-radius: 999px; border: 1.5px solid #3B0B40">WhatsApp 353 4732354</a>
 </div>
@@ -719,7 +724,7 @@ Con bacon 12,90 €</p>
 <div class="p-wrap" style="display: flex; flex-direction: column; gap: 48px">
 <div class="p-final">
 <div style="display: flex; flex-direction: column; gap: 14px">
-<h2 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: clamp(44px, 5.06vw, 71px); line-height: 1; ">A mezzogiorno <span class="p-serif" style="color: #E9A9DF">si decolla da qui.</span></h2>
+<h2 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: clamp(44px, 5.06vw, 71px); line-height: 1; ">A mezzogiorno <span class="p-serif" style="color: #E9A9DF">si decolla da qui.</span></h2>
 <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #DCC8DD">Prenota in un minuto e trovi il tavolo pronto.</p>
 </div>
 <a href="#prenota" style="display: inline-flex; align-items: center; gap: 10px; background: #FFFFFF; color: #2A0830; text-decoration: none; font-weight: 600; font-size: 18px; padding: 0 30px; min-height: 60px; border-radius: 999px; white-space: nowrap">Prenota il pranzo</a>
@@ -740,7 +745,7 @@ Con bacon 12,90 €</p>
 <div class="kk-inner" style="max-width: 1200px; margin: 0 auto; padding: 56px 40px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 24px 48px">
 <div style="display: flex; flex-direction: column; gap: 8px; flex: 10 1 520px; min-width: 0">
 <p style="margin: 0; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: #F2DB0D">La fidelity di KEIK · 1 € = 1 miglio</p>
-<h2 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 700; font-size: clamp(34px, 3.6vw, 50px); line-height: 1; color: #FFFFFF">Fai il Passaporto Fidelity</h2>
+<h2 style="margin: 0; font-family: 'Big Shoulders Display','KK BSD A','KK BSD R', sans-serif; font-weight: 700; font-size: clamp(34px, 3.6vw, 50px); line-height: 1; color: #FFFFFF">Fai il Passaporto Fidelity</h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.5; color: #E7DAEB">Accumula miglia con il tuo viaggio: ogni euro speso diventa un miglio, le miglia diventano premi. Ti regaliamo subito 5 miglia.</p>
 </div>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; flex: 1 1 280px; min-width: 0">
