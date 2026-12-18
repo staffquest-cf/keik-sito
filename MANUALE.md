@@ -69,7 +69,7 @@ Repository: `staffquest-cf/keik-sito` (pubblico).
 - Caratteri di riserva dei titoli (15/12/2026, `build.py`, `_BSD_FB`): «KK BSD A» (Arial/Helvetica/Liberation, size-adjust 64%) e «KK BSD R» (Roboto, 70%) vengono aggiunti dopo «Big Shoulders Display» in tutte le pagine. Mentre arriva Big Shoulders i titoli occupano le stesse righe e la pagina non «salta» (CLS con carattere in ritardo: Brunch da 0,134 a 0,004, Contatti da 0,208 a 0,010). Valori scelti provando 12 pagine; se cambia il carattere dei titoli, rifare la prova.
 - Sitemap: quando una pagina cambia, aggiornare la sua data `<lastmod>` in `prod_extra/sitemap.xml` (il 15/12/2026 tutte le date sono state portate al 15/12).
 
-- Brady's Quest: Spesa Apocalittica (dal 18/12/2026) è in `gioco/index.html` (file unico, ~9 MB, già pronto): `build.py` copia la cartella `gioco/` così com'è → keik.it/gioco/. Tutti i link del sito puntano a `gioco/` (non più a gioco.keik.it). Il reindirizzamento gioco.keik.it → https://keik.it/gioco/ va fatto in cPanel (Domini → Redirects), fuori dal repository.
+- Brady's Quest: Spesa Apocalittica (dal 18/12/2026) è in `gioco/index.html` (file unico, ~9 MB, già pronto): `build.py` copia la cartella `gioco/` così com'è → keik.it/gioco/. Tutti i link del sito puntano a `gioco/` (non più a gioco.keik.it). gioco.keik.it NON è su FastComet: nel DNS è un CNAME verso GitHub Pages del repository `staffquest-cf/brady-quest`. Dal 18/12/2026 lì `index.html` e `404.html` portano a https://keik.it/gioco/ (il gioco vecchio resta nella storia di quel repository). Un reindirizzamento in cPanel non servirebbe.
 
 ## Da fare / in sospeso
 
