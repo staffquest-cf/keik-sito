@@ -30,6 +30,8 @@ os.makedirs(OUT + '/assets/img')
 os.makedirs(OUT + '/assets/js')
 os.makedirs(OUT + '/assets/i18n')
 shutil.copytree(SCR + '/og', OUT + '/assets/img/og')
+# Brady's Quest (gioco a sé, già pronto): keik.it/gioco/
+if os.path.isdir(SCR + '/gioco'): shutil.copytree(SCR + '/gioco', OUT + '/gioco', dirs_exist_ok=True)
 
 # dizionari EN/ES/FR (chiave = testo italiano normalizzato)
 def _norm(x):
