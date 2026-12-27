@@ -1,5 +1,5 @@
-# Dalla cartella api si può raggiungere solo il ponte di Brady.
+# Dalla cartella api si possono raggiungere solo il ponte di Brady e il contatore del gioco.
 Options -Indexes
-<FilesMatch "^(?!brady\.php$).+$">
+<FilesMatch "^(?!(brady|gioco)\.php$).+$">
   Require all denied
 </FilesMatch>
