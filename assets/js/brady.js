@@ -122,7 +122,7 @@
     }
     if (/orari|hours|horario|horaire|apert|open|abiert|ouvert|chiud|closed/.test(t)) return { reply: 'Aperti 7 giorni su 7: 10–20, sabato e domenica dalle 9, giovedì, venerdì e sabato fino alle 22. Cucina fino alle 19:30, giovedì, venerdì e sabato fino alle 21:30.' };
     if (/parchegg|parking|aparca|garer|dove|where|d[oó]nde|où|indirizzo|address|direcci|adresse/.test(t)) return { reply: 'Via Canalino 51, Modena, in ZTL. Si parcheggia sui viali entrando da via Saragozza o da via Gallucci, poi pochi minuti a piedi.\nhttps://maps.google.com/?q=Via+Canalino+51+Modena' };
-    if (/celiac|cel[ií]ac|coeliac|glutin|gluten/.test(t)) return { reply: 'Abbiamo un menu senza glutine, ma non è adatto ai celiaci: in cucina lavoriamo farine ogni giorno e non possiamo garantire l\'assenza di tracce.' };
+    if (/celiac|cel[ií]ac|coeliac|glutin|gluten/.test(t)) return { reply: 'Mi dispiace: da KEIK non ci sono prodotti né piatti adatti ai celiaci. In cucina e in laboratorio lavoriamo farine ogni giorno e non possiamo garantire l\'assenza di tracce di glutine.' };
     // Saluto di chiusura: il cliente ringrazia o ha finito
     if (document.querySelectorAll('.b-me').length > 1 && /^(grazie|ok|okay|perfetto|va bene|a posto|niente|basta|a presto|ciao ciao|arrivederci|thanks|thank you|perfect|bye|gracias|perfecto|vale|adiós|merci|parfait|au revoir)\b/.test(t) && t.length < 60) {
       const B = BYE[lang] || BYE.it;
