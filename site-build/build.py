@@ -11,7 +11,7 @@ OUT = SCR + '/site-build/dist'
 
 PAGES = {
     'Main': 'index', 'Brunch': 'brunch', 'Pranzo': 'pranzo', 'Aperitivo': 'aperitivo', 'Merenda': 'merenda',
-    'Vegano': 'vegano-senza-glutine', 'ChiSiamo': 'chi-siamo', 'Eventi': 'eventi', 'Menu': 'menu',
+    'Vegano': 'vegano', 'ChiSiamo': 'chi-siamo', 'Eventi': 'eventi', 'Menu': 'menu',
     'Aziende': 'aziende', 'BuoniRegalo': 'buoni-regalo', 'LavoraConNoi': 'lavora-con-noi',
     'Contatti': 'contatti', 'Prenota': 'prenota', 'FAQ': 'faq', '404': '404',
     'EventiOttobre': 'eventi-ottobre', 'EventiNovembre': 'eventi-novembre',

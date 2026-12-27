@@ -214,11 +214,6 @@
   "Opciones veganas y sin lactosa",
   "Options véganes et sans lactose"
  ],
- "Per chi evita il glutine c’è un menu dedicato. Non abbiamo prodotti adatti alla celiachia: possono esserci tracce.": [
-  "For those avoiding gluten there is a dedicated menu. We have no products suitable for coeliacs: traces may be present.",
-  "Para quien evita el gluten hay una carta específica. No tenemos productos aptos para celíacos: puede haber trazas.",
-  "Pour ceux qui évitent le gluten, il y a une carte dédiée. Nous n’avons pas de produits adaptés aux cœliaques : des traces peuvent être présentes."
- ],
  "Ogni mese la vetrina parte": [
   "Every month the window sets off",
   "Cada mes el escaparate parte",
@@ -1239,11 +1234,6 @@
   "Otros momentos del día:",
   "Autres moments de la journée :"
  ],
- "Vegano e senza glutine": [
-  "Vegan and gluten-free",
-  "Vegano y sin gluten",
-  "Végan et sans gluten"
- ],
  "Mappa del sito": [
   "Site map",
   "Mapa del sitio",
@@ -1444,16 +1434,6 @@
   "No. No hay cubierto, ni en el brunch ni en las noches temáticas: pagas solo lo que pides.",
   "Non. Il n’y a pas de couvert, ni pour le brunch ni pour les soirées à thème : tu ne paies que ce que tu commandes."
  ],
- "Avete opzioni vegane e senza glutine?": [
-  "Do you have vegan and gluten-free options?",
-  "¿Tenéis opciones veganas y sin gluten?",
-  "Avez-vous des options véganes et sans gluten ?"
- ],
- "Sì: hummus e falafel e il banana bread sono vegani, e per chi evita il glutine c’è un menu dedicato da chiedere allo staff. Non è adatto ai celiaci: i piatti possono contenere tracce, perché la cucina è condivisa.": [
-  "Yes: hummus and falafel and the banana bread are vegan, and for those avoiding gluten there is a dedicated menu to ask the staff for. It is not suitable for coeliacs: dishes may contain traces, because the kitchen is shared.",
-  "Sí: el hummus con falafel y el banana bread son veganos, y para quien evita el gluten hay una carta específica que puedes pedir al personal. No es apta para celíacos: los platos pueden contener trazas, porque la cocina es compartida.",
-  "Oui : le houmous aux falafels et le banana bread sont végans, et pour ceux qui évitent le gluten il y a une carte dédiée à demander à l’équipe. Elle n’est pas adaptée aux cœliaques : les plats peuvent contenir des traces, car la cuisine est partagée."
- ],
  "Dove si parcheggia?": [
   "Where can I park?",
   "¿Dónde se aparca?",
@@ -1603,11 +1583,6 @@
   "Vegan too",
   "También vegano",
   "Végan aussi"
- ],
- "Hummus fatto in casa con falafel croccanti, e per chi evita il glutine un menu dedicato (non adatto ai celiaci).": [
-  "Homemade hummus with crispy falafel, and for those avoiding gluten a dedicated menu (not suitable for coeliacs).",
-  "Hummus casero con falafel crujientes y, para quien evita el gluten, una carta específica (no apta para celíacos).",
-  "Houmous maison avec falafels croustillants et, pour ceux qui évitent le gluten, une carte dédiée (non adaptée aux cœliaques)."
  ],
  "In pieno centro": [
   "Right in the centre",
@@ -1828,16 +1803,6 @@
   "No. You only pay for what you order.",
   "No. Pagas solo lo que pides.",
   "Non. Tu ne paies que ce que tu commandes."
- ],
- "Avete piatti vegani e senza glutine?": [
-  "Do you have vegan and gluten-free dishes?",
-  "¿Tenéis platos veganos y sin gluten?",
-  "Avez-vous des plats végans et sans gluten ?"
- ],
- "Hummus e falafel è vegano, e per chi evita il glutine c’è un menu dedicato da chiedere allo staff. Non è adatto ai celiaci: la cucina è condivisa e possono esserci tracce.": [
-  "Hummus and falafel is vegan, and for those avoiding gluten there is a dedicated menu to ask the staff for. It is not suitable for coeliacs: the kitchen is shared and traces may be present.",
-  "El hummus con falafel es vegano y, para quien evita el gluten, hay una carta específica que puedes pedir al personal. No es apta para celíacos: la cocina es compartida y puede haber trazas.",
-  "Le houmous aux falafels est végan et, pour ceux qui évitent le gluten, il y a une carte dédiée à demander à l’équipe. Elle n’est pas adaptée aux cœliaques : la cuisine est partagée et des traces peuvent être présentes."
  ],
  "Si può fare un pranzo di lavoro o di gruppo?": [
   "Can we have a business or group lunch?",
@@ -2674,40 +2639,20 @@
   "Si quieres nuestra combinación favorita con este dulce, prueba el",
   "Si tu veux notre association préférée avec cette douceur, essaie le"
  ],
- "Vegano e senza glutine a Modena · KEIK": [
-  "Vegan and gluten-free in Modena · KEIK",
-  "Vegano y sin gluten en Módena · KEIK",
-  "Végan et sans gluten à Modène · KEIK"
- ],
  "Filtro allergeni": [
   "Allergen filter",
   "Filtro de alérgenos",
   "Filtre allergènes"
- ],
- "Senza glutine": [
-  "Gluten-free",
-  "Sin gluten",
-  "Sans gluten"
  ],
  "Passeggeri con esigenze speciali · benvenuti a bordo": [
   "Passengers with special requirements · welcome aboard",
   "Pasajeros con necesidades especiales · bienvenidos a bordo",
   "Passagers avec besoins particuliers · bienvenue à bord"
  ],
- "Vegano, senza lattosio, senza glutine:": [
-  "Vegan, lactose-free, gluten-free:",
-  "Vegano, sin lactosa, sin gluten:",
-  "Végan, sans lactose, sans gluten :"
- ],
  "si parte tutti insieme.": [
   "we all depart together.",
   "salimos todos juntos.",
   "on part tous ensemble."
- ],
- "Hummus fatto in casa con falafel croccanti, banana bread vegano, cupcake e brownie senza lattosio e piatti senza glutine tra gli ingredienti (non adatti ai celiaci: ti spieghiamo perché qui sotto). Qui sotto trovi il filtro allergeni del nostro menu: togli quello che non puoi mangiare e vedi cosa resta.": [
-  "Homemade hummus with crispy falafel, vegan banana bread, lactose-free cupcakes and brownies and dishes with no gluten among the ingredients (not suitable for coeliacs: we explain why below). Below you’ll find the allergen filter for our menu: remove what you can’t eat and see what’s left.",
-  "Hummus casero con falafel crujientes, banana bread vegano, cupcakes y brownies sin lactosa y platos sin gluten entre los ingredientes (no aptos para celíacos: te explicamos por qué más abajo). Aquí abajo tienes el filtro de alérgenos de nuestra carta: quita lo que no puedes comer y mira lo que queda.",
-  "Houmous maison avec falafels croustillants, banana bread végan, cupcakes et brownies sans lactose et des plats sans gluten dans les ingrédients (non adaptés aux cœliaques : on t’explique pourquoi plus bas). Ci-dessous, tu trouves le filtre allergènes de notre carte : enlève ce que tu ne peux pas manger et regarde ce qui reste."
  ],
  "Apri il filtro allergeni": [
   "Open the allergen filter",
@@ -2764,11 +2709,6 @@
   "Casi toda la carta contiene gluten. Para quien lo evita tenemos una",
   "Presque toute la carte contient du gluten. Pour ceux qui l’évitent, nous avons une"
  ],
- "menu senza glutine dedicato": [
-  "dedicated gluten-free menu",
-  "carta sin gluten específica",
-  "carte sans gluten dédiée"
- ],
  ", ma non è adatto ai celiaci: possono esserci tracce.": [
   ", but it is not suitable for coeliacs: traces may be present.",
   ", pero no es apta para celíacos: puede haber trazas.",
@@ -2804,20 +2744,10 @@
   "Muchos platos salados no contienen leche, y en la vitrina están el cupcake Oreo y el brownie. El filtro de arriba te los muestra todos.",
   "Beaucoup de plats salés ne contiennent pas de lait, et en vitrine il y a le cupcake Oreo et le brownie. Le filtre ci-dessus te les montre tous."
  ],
- "SENZA GLUTINE": [
-  "GLUTEN-FREE",
-  "SIN GLUTEN",
-  "SANS GLUTEN"
- ],
  "Sì, ma non per celiaci": [
   "Yes, but not for coeliacs",
   "Sí, pero no para celíacos",
   "Oui, mais pas pour les cœliaques"
- ],
- "Un menu dedicato da chiedere allo staff. Non è adatto alla celiachia: possono esserci tracce.": [
-  "A dedicated menu to ask the staff for. It is not suitable for coeliac disease: traces may be present.",
-  "Una carta específica que puedes pedir al personal. No es apta para la celiaquía: puede haber trazas.",
-  "Une carte dédiée à demander à l’équipe. Elle n’est pas adaptée à la maladie cœliaque : des traces peuvent être présentes."
  ],
  "CELIACHIA · DETTO CON IL CUORE": [
   "COELIAC DISEASE · TOLD FROM THE HEART",
@@ -2833,11 +2763,6 @@
   "because we care about you.",
   "porque nos importas.",
   "parce que tu comptes pour nous."
- ],
- "Per chi evita il glutine abbiamo un menu dedicato, con piatti senza glutine tra gli ingredienti: chiedilo allo staff.": [
-  "For those avoiding gluten we have a dedicated menu, with dishes that contain no gluten among the ingredients: ask the staff for it.",
-  "Para quien evita el gluten tenemos una carta específica, con platos sin gluten entre los ingredientes: pídesela al personal.",
-  "Pour ceux qui évitent le gluten, nous avons une carte dédiée, avec des plats sans gluten dans les ingrédients : demande-la à l’équipe."
  ],
  "Non abbiamo prodotti adatti alla celiachia: in cucina e in laboratorio lavoriamo farine, pane e dolci ogni giorno, e non possiamo garantire che non ci siano tracce.": [
   "We have no products suitable for coeliac disease: in our kitchen and pastry lab we work with flour, bread and cakes every day, and we cannot guarantee there are no traces.",
@@ -2964,25 +2889,10 @@
   "Ningún alérgeno indicado",
   "Aucun allergène indiqué"
  ],
- "Avete un menu senza glutine?": [
-  "Do you have a gluten-free menu?",
-  "¿Tenéis una carta sin gluten?",
-  "Avez-vous une carte sans gluten ?"
- ],
- "Sì, per chi evita il glutine abbiamo un menu dedicato, da chiedere allo staff. Non è adatto ai celiaci: in cucina lavoriamo glutine ogni giorno e non possiamo garantire l’assenza di tracce.": [
-  "Yes, for those avoiding gluten we have a dedicated menu to ask the staff for. It is not suitable for coeliacs: we work with gluten in the kitchen every day and cannot guarantee the absence of traces.",
-  "Sí, para quien evita el gluten tenemos una carta específica que puedes pedir al personal. No es apta para celíacos: en la cocina trabajamos gluten cada día y no podemos garantizar la ausencia de trazas.",
-  "Oui, pour ceux qui évitent le gluten, nous avons une carte dédiée à demander à l’équipe. Elle n’est pas adaptée aux cœliaques : nous travaillons le gluten en cuisine chaque jour et ne pouvons pas garantir l’absence de traces."
- ],
  "Posso venire se sono celiaco?": [
   "Can I come if I’m coeliac?",
   "¿Puedo ir si soy celíaco?",
   "Puis-je venir si je suis cœliaque ?"
- ],
- "Ci dispiace davvero, ma non abbiamo prodotti adatti alla celiachia. In cucina e in laboratorio lavoriamo farine ogni giorno e non possiamo garantire l’assenza di tracce, nemmeno nei piatti senza glutine tra gli ingredienti. Preferiamo dirtelo con sincerità.": [
-  "We’re truly sorry, but we have no products suitable for coeliac disease. In our kitchen and pastry lab we work with flour every day and cannot guarantee the absence of traces, not even in dishes with no gluten among the ingredients. We’d rather tell you honestly.",
-  "Lo sentimos de verdad, pero no tenemos productos aptos para la celiaquía. En la cocina y en el obrador trabajamos harinas cada día y no podemos garantizar la ausencia de trazas, ni siquiera en los platos sin gluten entre los ingredientes. Preferimos decírtelo con sinceridad.",
-  "Nous en sommes vraiment désolés, mais nous n’avons pas de produits adaptés à la maladie cœliaque. En cuisine et à l’atelier, nous travaillons des farines chaque jour et ne pouvons pas garantir l’absence de traces, même dans les plats sans gluten dans les ingrédients. Nous préférons te le dire sincèrement."
  ],
  "Quali piatti sono vegani?": [
   "Which dishes are vegan?",
@@ -3779,16 +3689,6 @@
   "las indicaciones se basan en los alérgenos declarados en los ingredientes de cada plato. En la cocina también trabajamos gluten, leche, huevo, frutos de cáscara y otros alérgenos: puede haber trazas. Comunica siempre alergias e intolerancias a nuestro personal antes de pedir. Las bebidas y los productos sin alérgenos indicados no aparecen aquí: pregúntanos.",
   "ces indications se basent sur les allergènes déclarés dans les ingrédients de chaque plat. En cuisine, nous utilisons aussi du gluten, du lait, des œufs, des fruits à coque et d’autres allergènes : des traces peuvent être présentes. Signale toujours tes allergies et intolérances à notre équipe avant de commander. Les boissons et les produits sans allergènes indiqués n’apparaissent pas ici : demande-nous."
  ],
- "🌾 Senza glutine e celiachia": [
-  "🌾 Gluten-free and coeliac disease",
-  "🌾 Sin gluten y celiaquía",
-  "🌾 Sans gluten et maladie cœliaque"
- ],
- "Per chi evita il glutine abbiamo un menu dedicato, da chiedere allo staff. Non abbiamo però prodotti adatti alla celiachia: in cucina lavoriamo farine ogni giorno e non possiamo garantire l’assenza di tracce. Se sei celiaco, preferiamo dirtelo con sincerità.": [
-  "For those avoiding gluten we have a dedicated menu to ask the staff for. However, we have no products suitable for coeliac disease: we work with flour in the kitchen every day and cannot guarantee the absence of traces. If you’re coeliac, we’d rather tell you honestly.",
-  "Para quien evita el gluten tenemos una carta específica que puedes pedir al personal. Sin embargo, no tenemos productos aptos para la celiaquía: en la cocina trabajamos harinas cada día y no podemos garantizar la ausencia de trazas. Si eres celíaco, preferimos decírtelo con sinceridad.",
-  "Pour ceux qui évitent le gluten, nous avons une carte dédiée à demander à l’équipe. En revanche, nous n’avons pas de produits adaptés à la maladie cœliaque : nous travaillons des farines en cuisine chaque jour et ne pouvons pas garantir l’absence de traces. Si tu es cœliaque, nous préférons te le dire sincèrement."
- ],
  "Leggi come funziona →": [
   "Read how it works →",
   "Lee cómo funciona →",
@@ -3913,11 +3813,6 @@
   "Coeliac disease:",
   "Celiaquía:",
   "Maladie cœliaque :"
- ],
- "per chi evita il glutine abbiamo un menu dedicato, ma non abbiamo prodotti adatti ai celiaci perché non possiamo garantire l’assenza di tracce.": [
-  "for those avoiding gluten we have a dedicated menu, but we have no products suitable for coeliacs because we cannot guarantee the absence of traces.",
-  "para quien evita el gluten tenemos una carta específica, pero no tenemos productos aptos para celíacos porque no podemos garantizar la ausencia de trazas.",
-  "pour ceux qui évitent le gluten, nous avons une carte dédiée, mais nous n’avons pas de produits adaptés aux cœliaques car nous ne pouvons pas garantir l’absence de traces."
  ],
  "Leggi di più": [
   "Read more",
@@ -5033,11 +4928,6 @@
   "Tap one or more allergens: we’ll show you the dishes that don’t contain them among the ingredients.",
   "Toca uno o más alérgenos: te mostramos los platos que no los contienen entre los ingredientes.",
   "Touche un ou plusieurs allergènes : on te montre les plats qui n’en contiennent pas dans leurs ingrédients."
- ],
- "Senza glutine? Leggi prima qui": [
-  "Gluten-free? Read this first",
-  "¿Sin gluten? Lee esto primero",
-  "Sans gluten ? Lis d’abord ici"
  ],
  "{n} piatto senza {x}": [
   "{n} dish without {x}",
@@ -6564,11 +6454,6 @@
   "Escríbelas en las notas de la reserva y recuérdaselas al personal.",
   "Écris-les dans les notes de réservation et rappelle-les à l’équipe."
  ],
- "Vedi vegano e senza glutine": [
-  "See vegan and gluten-free",
-  "Ver vegano y sin gluten",
-  "Voir végan et sans gluten"
- ],
  "Ogni euro speso diventa un miglio: chiedi la tua tessera alla cassa.": [
   "Every euro you spend becomes a mile: ask for your card at the till.",
   "Cada euro gastado se convierte en una milla: pide tu tarjeta en caja.",
@@ -6719,11 +6604,6 @@
   "Preguntas frecuentes · KEIK Módena",
   "Questions fréquentes · KEIK Modène"
  ],
- "Orari, prenotazioni, allergie, vegano e senza glutine, aperitivo, torte su ordinazione, buoni regalo e parcheggio: tutte le risposte su KEIK, all day kitchen nel centro di Modena.": [
-  "Opening hours, bookings, allergies, vegan and gluten-free, aperitivo, cakes to order, gift cards and parking: all the answers about KEIK, all-day kitchen in the centre of Modena.",
-  "Horarios, reservas, alergias, vegano y sin gluten, aperitivo, tartas por encargo, tarjetas regalo y aparcamiento: todas las respuestas sobre KEIK, all day kitchen en el centro de Módena.",
-  "Horaires, réservations, allergies, végan et sans gluten, apéritif, gâteaux sur commande, cartes cadeaux et stationnement : toutes les réponses sur KEIK, all day kitchen dans le centre de Modène."
- ],
  "Banco informazioni · Help desk": [
   "Information desk · Help desk",
   "Mostrador de información · Help desk",
@@ -6863,21 +6743,6 @@
   "Yes: cupcakes, brownies and banana bread can be taken away, and some selected dishes from the menu are also available for takeaway: ask the staff which ones. For boxes and cakes, write to us first on WhatsApp.",
   "Sí: cupcakes, brownies y banana bread se pueden llevar, y también algunos platos seleccionados de la carta están disponibles para llevar: pregunta al personal cuáles. Para cajas y tartas escríbenos antes por WhatsApp.",
   "Oui : cupcakes, brownies et banana bread peuvent être emportés, et certains plats sélectionnés de la carte sont aussi disponibles à emporter : demande à l’équipe lesquels. Pour les boîtes et les gâteaux, écris-nous d’abord sur WhatsApp."
- ],
- "Allergie, vegano e senza glutine": [
-  "Allergies, vegan and gluten-free",
-  "Alergias, vegano y sin gluten",
-  "Allergies, végan et sans gluten"
- ],
- "Hummus e falafel e il banana bread. Nella pagina Vegano e senza glutine trovi il filtro per vedere tutti i piatti adatti.": [
-  "Hummus & falafel and the banana bread. On the Vegan and gluten-free page you’ll find the filter to see all suitable dishes.",
-  "Hummus & falafel y el banana bread. En la página Vegano y sin gluten encuentras el filtro para ver todos los platos aptos.",
-  "Houmous & falafels et le banana bread. Sur la page Végan et sans gluten, tu trouves le filtre pour voir tous les plats adaptés."
- ],
- "Tutti quelli che non contengono latte tra gli allergeni: nella pagina Vegano e senza glutine li filtri in un clic. Tra i dolci, il cupcake Oreo e il brownie.": [
-  "All those that don’t list milk among their allergens: on the Vegan and gluten-free page you filter them in one click. Among the treats, the Oreo cupcake and the brownie.",
-  "Todos los que no contienen leche entre los alérgenos: en la página Vegano y sin gluten los filtras con un clic. Entre los dulces, el cupcake Oreo y el brownie.",
-  "Tous ceux qui n’ont pas le lait parmi leurs allergènes : sur la page Végan et sans gluten, tu les filtres en un clic. Parmi les douceurs, le cupcake Oreo et le brownie."
  ],
  "Come segnalo un’allergia?": [
   "How do I flag an allergy?",
@@ -7604,21 +7469,6 @@
   "Mostrar los {n}",
   "Afficher les {n}"
  ],
- "Chiedi allo staff il menu dedicato. Qui sotto ti spieghiamo perché.": [
-  "Ask the staff for the dedicated menu. We explain why below.",
-  "Pide al personal la carta específica. Aquí abajo te explicamos por qué.",
-  "Demande la carte dédiée à l’équipe. On t’explique pourquoi juste en dessous."
- ],
- "Vegano, senza lattosio e senza glutine →": [
-  "Vegan, lactose-free and gluten-free →",
-  "Vegano, sin lactosa y sin gluten →",
-  "Végan, sans lactose et sans gluten →"
- ],
- "Vegano o senza glutine? Vedi la guida →": [
-  "Vegan or gluten-free? See the guide →",
-  "¿Vegano o sin gluten? Mira la guía →",
-  "Végan ou sans gluten ? Voir le guide →"
- ],
  "17:30–20:00 · VEN-SAB 22:00": [
   "17:30–20:00 · FRI-SAT 22:00",
   "17:30–20:00 · VIE-SÁB 22:00",
@@ -8019,21 +7869,6 @@
   "Travellers’ Choice 2023, 2024, 2025 y 2026",
   "Travellers’ Choice 2023, 2024, 2025 et 2026"
  ],
- "Hummus fatto in casa con falafel croccanti, banana bread vegano, cupcake e brownie senza lattosio e piatti senza glutine tra gli ingredienti (possono esserci tracce di glutine, quindi non sono adatti ai celiaci: ti spieghiamo perché qui sotto). Qui sotto trovi il filtro allergeni del nostro menu: togli quello che non puoi mangiare e vedi cosa resta.": [
-  "Homemade hummus with crispy falafel, vegan banana bread, lactose-free cupcakes and brownies and dishes with no gluten among the ingredients (there may be traces of gluten, so they are not suitable for coeliacs: we explain why below). Below you’ll find the allergen filter for our menu: remove what you can’t eat and see what’s left.",
-  "Hummus casero con falafel crujientes, banana bread vegano, cupcakes y brownies sin lactosa y platos sin gluten entre los ingredientes (puede haber trazas de gluten, así que no son aptos para celíacos: te explicamos por qué más abajo). Aquí abajo tienes el filtro de alérgenos de nuestra carta: quita lo que no puedes comer y mira lo que queda.",
-  "Houmous maison avec falafels croustillants, banana bread végan, cupcakes et brownies sans lactose et des plats sans gluten dans les ingrédients (il peut y avoir des traces de gluten, ils ne sont donc pas adaptés aux cœliaques : on t’explique pourquoi plus bas). Ci-dessous, tu trouves le filtre allergènes de notre carte : enlève ce que tu ne peux pas manger et regarde ce qui reste."
- ],
- "Chiedi allo staff il menu dedicato. Possono esserci tracce di glutine: qui sotto ti spieghiamo perché.": [
-  "Ask the staff for the dedicated menu. There may be traces of gluten: we explain why below.",
-  "Pide al personal la carta específica. Puede haber trazas de gluten: aquí abajo te explicamos por qué.",
-  "Demande la carte dédiée à l’équipe. Il peut y avoir des traces de gluten : on t’explique pourquoi juste en dessous."
- ],
- "Hummus fatto in casa con falafel croccanti, e per chi evita il glutine un menu dedicato (possono esserci tracce di glutine: non adatto ai celiaci).": [
-  "Homemade hummus with crispy falafel, and for those avoiding gluten a dedicated menu (there may be traces of gluten: not suitable for coeliacs).",
-  "Hummus casero con falafel crujientes y, para quien evita el gluten, una carta específica (puede haber trazas de gluten: no apta para celíacos).",
-  "Houmous maison avec falafels croustillants et, pour ceux qui évitent le gluten, une carte dédiée (il peut y avoir des traces de gluten : non adaptée aux cœliaques)."
- ],
  "Gioca ora →": [
   "Play now →",
   "Juega ahora →",
@@ -8158,11 +7993,6 @@
   "KEIK is an international all day kitchen in the historic centre of Modena, at Via Canalino 51, open since 2013. The kitchen is open every day from 10am to 7:30pm, on Fridays and Saturdays until 9:30pm.",
   "KEIK es una all day kitchen internacional en el centro histórico de Módena, en Via Canalino 51, abierta desde 2013. La cocina abre todos los días de 10 a 19:30, los viernes y sábados hasta las 21:30.",
   "KEIK est une all day kitchen internationale dans le centre historique de Modène, Via Canalino 51, ouverte depuis 2013. La cuisine est ouverte tous les jours de 10h à 19h30, le vendredi et le samedi jusqu’à 21h30."
- ],
- "Ci sono opzioni vegane e senza lattosio. Per chi evita il glutine c’è un menu dedicato, ma non è adatto ai celiaci. Si può prenotare online.": [
-  "There are vegan and lactose-free options. For those avoiding gluten there is a dedicated menu, but it is not suitable for coeliacs. You can book online.",
-  "Hay opciones veganas y sin lactosa. Para quien evita el gluten hay una carta específica, pero no es apta para celíacos. Se puede reservar online.",
-  "Il y a des options véganes et sans lactose. Pour ceux qui évitent le gluten, il existe une carte dédiée, mais elle n’est pas adaptée aux cœliaques. On peut réserver en ligne."
  ],
  "Sotto ogni piatto trovi gli allergeni presenti. Per qualsiasi dubbio chiedi allo staff.": [
   "Under each dish you’ll find the allergens it contains. If in doubt, ask our staff.",
@@ -10984,16 +10814,6 @@
   "Sí: Hummus & Falafel es vegano, y en la tabla de diciembre los tostones y el falafel son vegetales. Pregunta al personal cómo adaptarla.",
   "Oui : Hummus & Falafel est vegan, et dans la planche de décembre les tostones et les falafels sont végétaux. Demande à l’équipe comment l’adapter."
  ],
- "E per chi evita il glutine?": [
-  "And for those avoiding gluten?",
-  "¿Y para quien evita el gluten?",
-  "Et pour ceux qui évitent le gluten ?"
- ],
- "Abbiamo opzioni naturalmente senza glutine, ma possono contenere tracce e non sono adatte ai celiaci. Parlane con lo staff prima di ordinare.": [
-  "We have naturally gluten-free options, but they may contain traces and are not suitable for people with coeliac disease. Talk to the staff before ordering.",
-  "Tenemos opciones naturalmente sin gluten, pero pueden contener trazas y no son aptas para celíacos. Coméntalo con el personal antes de pedir.",
-  "Nous avons des options naturellement sans gluten, mais elles peuvent contenir des traces et ne conviennent pas aux personnes cœliaques. Parles-en à l’équipe avant de commander."
- ],
  "Di giorno c’è il menu by Night?": [
   "Is the by Night menu available during the day?",
   "¿De día está el menú by Night?",
@@ -12313,5 +12133,170 @@
   "Pancakes, homemade cupcakes and brownies, and matcha. The afternoon is the quietest time: perfect for a chat.",
   "Pancakes, cupcakes y brownies hechos por nosotros y matcha. La tarde es el momento más tranquilo: perfecto para charlar.",
   "Pancakes, cupcakes et brownies faits maison et matcha. L’après-midi est le moment le plus calme : parfait pour discuter."
+ ],
+ "Vegano, lattosio e allergeni": [
+  "Vegan, lactose & allergens",
+  "Vegano, lactosa y alérgenos",
+  "Végan, lactose et allergènes"
+ ],
+ "Ci dispiace davvero, ma non abbiamo prodotti né piatti adatti alla celiachia. In cucina e in laboratorio lavoriamo farine ogni giorno e non possiamo garantire l’assenza di tracce di glutine. Preferiamo dirtelo con sincerità.": [
+  "We’re really sorry, but we have no products or dishes suitable for coeliacs. We work with flour in the kitchen and the pastry lab every day and can’t guarantee the absence of traces of gluten. We’d rather tell you honestly.",
+  "Lo sentimos de verdad, pero no tenemos productos ni platos aptos para celíacos. En la cocina y en el obrador trabajamos con harinas cada día y no podemos garantizar la ausencia de trazas de gluten. Preferimos decírtelo con sinceridad.",
+  "Nous sommes vraiment désolés, mais nous n’avons ni produits ni plats adaptés aux cœliaques. Nous travaillons des farines en cuisine et au labo tous les jours et ne pouvons pas garantir l’absence de traces de gluten. Nous préférons te le dire honnêtement."
+ ],
+ "Vegano, lattosio e allergeni →": [
+  "Vegan, lactose & allergens →",
+  "Vegano, lactosa y alérgenos →",
+  "Végan, lactose et allergènes →"
+ ],
+ "Non facciamo prodotti né piatti per celiaci: in cucina lavoriamo farine ogni giorno e possono esserci tracce di glutine.": [
+  "We don’t make any products or dishes for coeliacs: we work with flour in the kitchen every day and there may be traces of gluten.",
+  "No hacemos productos ni platos para celíacos: en la cocina trabajamos con harinas cada día y puede haber trazas de gluten.",
+  "Nous ne faisons ni produits ni plats pour les cœliaques : nous travaillons des farines en cuisine tous les jours et il peut y avoir des traces de gluten."
+ ],
+ "Vegano o allergie? Vedi la guida →": [
+  "Vegan or allergies? See the guide →",
+  "¿Vegano o alergias? Mira la guía →",
+  "Végan ou allergies ? Voir le guide →"
+ ],
+ "🌾 Celiachia": [
+  "🌾 Coeliac disease",
+  "🌾 Celiaquía",
+  "🌾 Maladie cœliaque"
+ ],
+ "Non facciamo prodotti né piatti per celiaci: in cucina lavoriamo farine ogni giorno e non possiamo garantire l’assenza di tracce di glutine in nessun piatto. Se sei celiaco, preferiamo dirtelo con sincerità.": [
+  "We don’t make any products or dishes for coeliacs: we work with flour in the kitchen every day and can’t guarantee that any dish is free from traces of gluten. If you’re coeliac, we’d rather tell you honestly.",
+  "No hacemos productos ni platos para celíacos: en la cocina trabajamos con harinas cada día y no podemos garantizar la ausencia de trazas de gluten en ningún plato. Si eres celíaco, preferimos decírtelo con sinceridad.",
+  "Nous ne faisons ni produits ni plats pour les cœliaques : nous travaillons des farines en cuisine tous les jours et ne pouvons garantir l’absence de traces de gluten dans aucun plat. Si tu es cœliaque, nous préférons te le dire honnêtement."
+ ],
+ "Leggi perché →": [
+  "Read why →",
+  "Lee por qué →",
+  "Lis pourquoi →"
+ ],
+ "Celiaco? Leggi prima qui": [
+  "Coeliac? Read this first",
+  "¿Celíaco? Lee esto primero",
+  "Cœliaque ? Lis d’abord ceci"
+ ],
+ "Ci sono opzioni vegane e senza lattosio. Non facciamo piatti per celiaci. Si può prenotare online.": [
+  "There are vegan and lactose-free options. We don’t make dishes for coeliacs. You can book online.",
+  "Hay opciones veganas y sin lactosa. No hacemos platos para celíacos. Se puede reservar online.",
+  "Il y a des options véganes et sans lactose. Nous ne faisons pas de plats pour les cœliaques. On peut réserver en ligne."
+ ],
+ "non facciamo prodotti né piatti adatti ai celiaci, perché non possiamo garantire l’assenza di tracce di glutine.": [
+  "we don’t make any products or dishes suitable for coeliacs, because we can’t guarantee the absence of traces of gluten.",
+  "no hacemos productos ni platos aptos para celíacos, porque no podemos garantizar la ausencia de trazas de gluten.",
+  "nous ne faisons ni produits ni plats adaptés aux cœliaques, car nous ne pouvons pas garantir l’absence de traces de gluten."
+ ],
+ "Leggi di più sulla celiachia": [
+  "Read more about coeliac disease",
+  "Lee más sobre la celiaquía",
+  "En savoir plus sur la maladie cœliaque"
+ ],
+ "Hummus fatto in casa con falafel croccanti. Non facciamo piatti per celiaci: possono esserci tracce di glutine.": [
+  "Homemade hummus with crispy falafel. We don’t make dishes for coeliacs: there may be traces of gluten.",
+  "Hummus casero con falafel crujientes. No hacemos platos para celíacos: puede haber trazas de gluten.",
+  "Houmous fait maison avec des falafels croustillants. Nous ne faisons pas de plats pour les cœliaques : il peut y avoir des traces de gluten."
+ ],
+ "Avete piatti vegani? E per i celiaci?": [
+  "Do you have vegan dishes? And for coeliacs?",
+  "¿Tenéis platos veganos? ¿Y para celíacos?",
+  "Avez-vous des plats végans ? Et pour les cœliaques ?"
+ ],
+ "Hummus e falafel è vegano. Per i celiaci invece non abbiamo piatti adatti: la cucina è condivisa e possono esserci tracce di glutine.": [
+  "Hummus and falafel is vegan. For coeliacs, though, we have no suitable dishes: the kitchen is shared and there may be traces of gluten.",
+  "El hummus con falafel es vegano. Para celíacos, en cambio, no tenemos platos adecuados: la cocina es compartida y puede haber trazas de gluten.",
+  "Le houmous et falafels est végan. Pour les cœliaques, en revanche, nous n’avons pas de plats adaptés : la cuisine est partagée et il peut y avoir des traces de gluten."
+ ],
+ "Avete opzioni vegane? E per i celiaci?": [
+  "Do you have vegan options? And for coeliacs?",
+  "¿Tenéis opciones veganas? ¿Y para celíacos?",
+  "Avez-vous des options véganes ? Et pour les cœliaques ?"
+ ],
+ "Sì: hummus e falafel e il banana bread sono vegani. Per i celiaci invece non abbiamo piatti adatti: la cucina è condivisa e possono esserci tracce di glutine.": [
+  "Yes: hummus and falafel and the banana bread are vegan. For coeliacs, though, we have no suitable dishes: the kitchen is shared and there may be traces of gluten.",
+  "Sí: el hummus con falafel y el banana bread son veganos. Para celíacos, en cambio, no tenemos platos adecuados: la cocina es compartida y puede haber trazas de gluten.",
+  "Oui : le houmous et falafels et le banana bread sont végans. Pour les cœliaques, en revanche, nous n’avons pas de plats adaptés : la cuisine est partagée et il peut y avoir des traces de gluten."
+ ],
+ "E per chi è celiaco?": [
+  "And for coeliacs?",
+  "¿Y para celíacos?",
+  "Et pour les cœliaques ?"
+ ],
+ "Non abbiamo piatti adatti ai celiaci: la cucina è condivisa e possono esserci tracce di glutine. Per altre allergie parlane con lo staff prima di ordinare.": [
+  "We have no dishes suitable for coeliacs: the kitchen is shared and there may be traces of gluten. For other allergies, talk to the staff before ordering.",
+  "No tenemos platos adecuados para celíacos: la cocina es compartida y puede haber trazas de gluten. Para otras alergias, habla con el personal antes de pedir.",
+  "Nous n’avons pas de plats adaptés aux cœliaques : la cuisine est partagée et il peut y avoir des traces de gluten. Pour les autres allergies, parles-en à l’équipe avant de commander."
+ ],
+ "Vedi vegano, lattosio e allergeni": [
+  "See vegan, lactose & allergens",
+  "Mira vegano, lactosa y alérgenos",
+  "Voir végan, lactose et allergènes"
+ ],
+ "Allergie, vegano e celiachia": [
+  "Allergies, vegan and coeliac disease",
+  "Alergias, vegano y celiaquía",
+  "Allergies, végan et maladie cœliaque"
+ ],
+ "Hummus e falafel e il banana bread. Nella pagina Vegano, lattosio e allergeni trovi il filtro per vedere tutti i piatti adatti.": [
+  "Hummus & falafel and the banana bread. On the Vegan, lactose & allergens page you’ll find the filter to see all suitable dishes.",
+  "Hummus & falafel y el banana bread. En la página Vegano, lactosa y alérgenos encuentras el filtro para ver todos los platos aptos.",
+  "Houmous & falafels et le banana bread. Sur la page Végan, lactose et allergènes, tu trouves le filtre pour voir tous les plats adaptés."
+ ],
+ "Tutti quelli che non contengono latte tra gli allergeni: nella pagina Vegano, lattosio e allergeni li filtri in un clic. Tra i dolci, il cupcake Oreo e il brownie.": [
+  "All those that don’t list milk among their allergens: on the Vegan, lactose & allergens page you filter them in one click. Among the treats, the Oreo cupcake and the brownie.",
+  "Todos los que no contienen leche entre los alérgenos: en la página Vegano, lactosa y alérgenos los filtras con un clic. Entre los dulces, el cupcake Oreo y el brownie.",
+  "Tous ceux qui n’ont pas le lait parmi leurs allergènes : sur la page Végan, lactose et allergènes, tu les filtres en un clic. Parmi les douceurs, le cupcake Oreo et le brownie."
+ ],
+ "Cerca: parcheggio, celiachia, torte, domenica…": [
+  "Search: parking, coeliac, cakes, Sunday…",
+  "Busca: aparcamiento, celiaquía, tartas, domingo…",
+  "Cherche : parking, cœliaque, gâteaux, dimanche…"
+ ],
+ "Vegano, lattosio e allergeni a Modena · KEIK": [
+  "Vegan, lactose & allergens in Modena · KEIK",
+  "Vegano, lactosa y alérgenos en Módena · KEIK",
+  "Végan, lactose et allergènes à Modène · KEIK"
+ ],
+ "Celiachia": [
+  "Coeliac disease",
+  "Celiaquía",
+  "Maladie cœliaque"
+ ],
+ "Vegano e senza lattosio:": [
+  "Vegan and lactose-free:",
+  "Vegano y sin lactosa:",
+  "Végan et sans lactose :"
+ ],
+ "Hummus fatto in casa con falafel croccanti, banana bread vegano, cupcake e brownie senza lattosio. Qui sotto trovi il filtro allergeni del nostro menu: togli quello che non puoi mangiare e vedi cosa resta. Se sei celiaco, leggi prima qui sotto: non facciamo piatti per celiaci.": [
+  "Homemade hummus with crispy falafel, vegan banana bread, lactose-free cupcakes and brownies. Below you’ll find our menu’s allergen filter: remove what you can’t eat and see what’s left. If you’re coeliac, read below first: we don’t make dishes for coeliacs.",
+  "Hummus casero con falafel crujientes, banana bread vegano, cupcakes y brownies sin lactosa. Aquí abajo encuentras el filtro de alérgenos de nuestro menú: quita lo que no puedes comer y mira lo que queda. Si eres celíaco, lee primero aquí abajo: no hacemos platos para celíacos.",
+  "Houmous fait maison avec des falafels croustillants, banana bread végan, cupcakes et brownies sans lactose. Ci-dessous, tu trouves le filtre allergènes de notre menu : retire ce que tu ne peux pas manger et regarde ce qui reste. Si tu es cœliaque, lis d’abord ci-dessous : nous ne faisons pas de plats pour les cœliaques."
+ ],
+ "CELIACHIA": [
+  "COELIAC DISEASE",
+  "CELIAQUÍA",
+  "MALADIE CŒLIAQUE"
+ ],
+ "Non adatto ai celiaci": [
+  "Not suitable for coeliacs",
+  "No apto para celíacos",
+  "Pas adapté aux cœliaques"
+ ],
+ "Non facciamo piatti per celiaci: possono esserci tracce di glutine in tutto il menu. Qui sotto ti spieghiamo perché.": [
+  "We don’t make dishes for coeliacs: there may be traces of gluten throughout the menu. Below we explain why.",
+  "No hacemos platos para celíacos: puede haber trazas de gluten en todo el menú. Aquí abajo te explicamos por qué.",
+  "Nous ne faisons pas de plats pour les cœliaques : il peut y avoir des traces de gluten dans tout le menu. Ci-dessous, nous t’expliquons pourquoi."
+ ],
+ "Non facciamo prodotti né piatti per celiaci.": [
+  "We don’t make any products or dishes for coeliacs.",
+  "No hacemos productos ni platos para celíacos.",
+  "Nous ne faisons ni produits ni plats pour les cœliaques."
+ ],
+ "In cucina e in laboratorio lavoriamo farine, pane e dolci ogni giorno, e non possiamo garantire che non ci siano tracce di glutine.": [
+  "We work with flour, bread and pastries in the kitchen and the lab every day, and we can’t guarantee there are no traces of gluten.",
+  "En la cocina y en el obrador trabajamos harinas, pan y dulces cada día, y no podemos garantizar que no haya trazas de gluten.",
+  "En cuisine et au labo, nous travaillons farines, pain et pâtisseries tous les jours, et nous ne pouvons pas garantir l’absence de traces de gluten."
  ]
 }

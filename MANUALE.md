@@ -23,7 +23,7 @@ Repository: `staffquest-cf/keik-sito` (pubblico).
 - Non scrivere mai "niente coperto" (in futuro potrebbe esserci).
 - Il panino del giorno dopo il Ringraziamento: mai la parola "avanzi".
 - L'asterisco `*` sui piatti = "prodotto surgelato all'origine".
-- Senza glutine: sempre la nota "può contenere tracce, non adatto ai celiaci".
+- Glutine (regola di Elena, 27/12/2026): l'espressione "senza glutine" (e "gluten-free", "sin gluten", "sans gluten") non deve comparire da nessuna parte del sito né in Brady. Il glutine si nomina solo negli allergeni dei piatti (obbligatori per legge) e per spiegare che KEIK non fa prodotti né piatti per celiaci e non ha un menu dedicato. La pagina vegana si chiama "Vegano, lattosio e allergeni" ed è keik.it/vegano.html (il vecchio vegano-senza-glutine.html rimanda lì con un 301). Motivo: i clienti celiaci leggevano solo il titolo e pensavano che KEIK facesse piatti per loro.
 - Nella pagina "Verifiche ancora necessarie" non toccare niente.
 - Capitano Brady (chat per i QR dei poster e pulsante galleggiante "Chiedi a Brady" solo nella home, classe `k-brady` in `Main.dc.html`): vedi `BRADY.md`. I suoi file si cambiano solo in `brady/`, mai direttamente su FastComet. Ogni volta che cambia la pagina Eventi, aggiornare anche `brady/sito/dati/eventi.json` (e, se serve, `brady/solo-keikit/dati/privato/crispy-gusti.json`).
 - `brady.html` su keik.it riceve da `pubprod.sh` (con `deploy/brady-head.py`) gli stessi script iubenda + Analytics/Clarity delle altre pagine; il `noindex, nofollow` resta. Il pulsante "Chiedi al Capitano Brady" non va messo nella pagina Eventi.
