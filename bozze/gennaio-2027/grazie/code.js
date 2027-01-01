@@ -2,7 +2,7 @@
 // Ogni mese: aggiornare solo EV (stessi id della pagina Eventi). g = giorni, da/a = orari, tip = consiglio dopo la prenotazione.
 const EV = [
   { id: 'tagliere', no: true, t: 'Tagliere World Tour: Japan', w: 'Giovedì, venerdì e sabato dalle 19', g: ['2027-01-30'], da: '19:00', a: '22:00', s: '/_blob/@@partenza@@' },
-  { id: 'chef', t: 'Little Chef: lab di decorazione biscotti', w: 'Giovedì 14 gennaio, ore 18', g: ['2027-01-14'], da: '18:00', a: '19:00', s: '/_blob/@@chef@@', no: true },
+  { id: 'chef', t: 'Little Chef: lab di decorazione biscotti', w: 'Giovedì 14 gennaio, ore 18', g: ['2027-01-14'], da: '18:00', a: '19:00', s: '/_blob/@@chef@@', no: true, dove: 'Kids & Us, viale IV Novembre 6, Modena', tip: 'Ci vediamo da Kids & Us, non da KEIK: viale IV Novembre 6. Si decorano biscotti invernali, tutto in inglese.' },
   { id: 'sushi', t: 'Torneo di Sushi Go!', w: 'Venerdì 15 e 22 gennaio, dalle 19:00', g: ['2027-01-15', '2027-01-22'], da: '19:00', a: '22:00', s: '/_blob/@@sushi@@', tip: 'Da solo o in compagnia va bene uguale: i gruppi li formiamo noi. In palio c’è una gift card KEIK da 25 €.' },
   { id: 'mamma', t: 'Colazione Una mamma per amica', w: 'Sabato 16 gennaio, 9:00⁠–⁠10:30', g: ['2027-01-16'], da: '09:00', a: '10:30', s: '/_blob/@@usa@@', tip: 'Vieni con camicia a quadri e cappellino: con la consumazione, il cupcake lo offriamo noi.' },
   { id: 'kpop', t: 'Colazione KPop Demon Hunters', w: 'Sabato 23 gennaio, 9:00⁠–⁠10:30', g: ['2027-01-23'], da: '09:00', a: '10:30', s: '/_blob/@@seoul@@', tip: 'Scalda la voce: ti aspettano la playlist, i pancake a tema e il quiz.' },
@@ -19,6 +19,8 @@ function grazie() {
   const e = EV.find((x) => x.id === id && giorni(x).length);
   if (e) {
     $('z-t').textContent = e.t; $('z-w').textContent = e.w; if (e.tip) $('z-p').textContent = e.tip; $('z-st').src = e.s;
+    const luogo = e.dove || 'KEIK, Via Canalino 51, Modena';
+    if (e.dove) { $('z-dove').textContent = e.dove; $('z-dove').href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(e.dove); $('z-k').textContent = ''; $('z-tardi').hidden = true; }
     const quando = e.w.charAt(0).toLowerCase() + e.w.slice(1);
     $('z-inv').href = 'https://wa.me/?text=' + encodeURIComponent('Io ho prenotato, vieni con me da KEIK? ' + e.t + ', ' + quando + '. https://keik.it/eventi.html#' + e.id);
     $('z-wa').href = 'https://wa.me/393534732354?text=' + encodeURIComponent('Ciao KEIK! Ho prenotato per ' + e.t + ' e devo cambiare programma.');
@@ -26,8 +28,8 @@ function grazie() {
     G.forEach((d) => {
       const z = (h) => new Date(d + 'T' + h + ':00+01:00').toISOString().replace(/[-:]|\.\d{3}/g, ''), a = document.createElement('a');
       a.className = 'z-btn z-2'; a.textContent = G.length > 1 ? 'In calendario: ' + Number(d.slice(8)) + ' gennaio' : 'Aggiungi al calendario';
-      if (ios) { a.href = 'data:text/calendar;charset=utf-8,' + encodeURIComponent(['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//KEIK//Eventi//IT', 'BEGIN:VEVENT', 'UID:' + e.id + d + '@keik.it', 'DTSTAMP:' + z(e.da), 'DTSTART:' + z(e.da), 'DTEND:' + z(e.a), 'SUMMARY:' + e.t + ' da KEIK', 'LOCATION:KEIK\\, Via Canalino 51\\, Modena', 'END:VEVENT', 'END:VCALENDAR'].join('\r\n')); a.download = 'keik-' + e.id + '.ics'; }
-      else { a.href = 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent(e.t + ' da KEIK') + '&dates=' + z(e.da) + '/' + z(e.a) + '&location=' + encodeURIComponent('KEIK, Via Canalino 51, Modena'); a.target = '_blank'; a.rel = 'noopener'; }
+      if (ios) { a.href = 'data:text/calendar;charset=utf-8,' + encodeURIComponent(['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//KEIK//Eventi//IT', 'BEGIN:VEVENT', 'UID:' + e.id + d + '@keik.it', 'DTSTAMP:' + z(e.da), 'DTSTART:' + z(e.da), 'DTEND:' + z(e.a), 'SUMMARY:' + e.t + ' da KEIK', 'LOCATION:' + luogo.replace(/,/g, '\\,'), 'END:VEVENT', 'END:VCALENDAR'].join('\r\n')); a.download = 'keik-' + e.id + '.ics'; }
+      else { a.href = 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent(e.t + ' da KEIK') + '&dates=' + z(e.da) + '/' + z(e.a) + '&location=' + encodeURIComponent(luogo); a.target = '_blank'; a.rel = 'noopener'; }
       $('z-cal').appendChild(a);
     });
   }
