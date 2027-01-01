@@ -398,7 +398,12 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <ul><li>Per bambini nati dal 2019 al 2023</li><li>Da Kids &amp; Us, viale IV Novembre 6</li></ul>
 <p class="g-deal"><b>20 €</b><span>a bambino</span></p>
 
-<div class="g-act"><a class="g-btn g-btn-m" style="min-height: 48px" target="_blank" rel="noopener" href="https://www.instagram.com/kidsandusmodena/">Prenota con Kids &amp; Us</a></div>
+<div class="g-act"><button type="button" class="g-btn g-btn-m g-open" data-open="chef" aria-expanded="false" aria-controls="modulo-chef">Prenota il laboratorio</button></div>
+</div>
+
+<div class="kp-body g-tenda" id="modulo-chef">
+<div class="g-frame"></div>
+<div class="g-foot"><span>Il modulo non si apre? <a style="min-height: 0" href="https://forms.pienissimo.pro/?hashform=pw2h42fpguiftebdugzkzw6g3ce2zowg&amp;id=hqE9C7" target="_blank" rel="noopener">Aprilo in una nuova pagina</a></span><a style="min-height: 0" href="https://wa.me/393534732354?text=Ciao%20KEIK!%20Vorrei%20prenotare%3A%20Little%20Chef%3A%20lab%20di%20decorazione%20biscotti%2C%20gioved%C3%AC%2014%20gennaio%2C%20ore%2018" target="_blank" rel="noopener">Preferisci WhatsApp?</a></div>
 </div>
 
 </article>
@@ -806,7 +811,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 class Component extends DCLogic {
   // Moduli Pienissimo di gennaio: qui l'id del modulo dedicato a ogni evento (es. 'omHSVS').
   // DA COMPLETARE prima di andare online: finche' e' vuoto si apre il modulo generale del sito (vLZP8Y).
-  forms() { return { tagliere: 'MbjDTW', chef: '', sushi: 'M2kmtO', mamma: 'S88eUH', kpop: 'rAcK9o', delitto: 'rdkNBI' }; }
+  forms() { return { tagliere: 'MbjDTW', chef: 'hqE9C7', sushi: 'M2kmtO', mamma: 'S88eUH', kpop: 'rAcK9o', delitto: 'rdkNBI' }; }
   data() {
     return [
       { id: 'tagliere', always: true, first: '2027-01-07', last: '2027-01-30', stamp: 'assets/img/52cd9458ff72f9d78f85c47301d938a6.webp', sh: 457, stampAlt: 'Timbro KEIK Modena, Partenza', mapWhen: 'Dal 7/1', mapTitle: 'World Tour: Japan', title: 'Tagliere World Tour: Japan', when: 'Giovedì, venerdì e sabato dalle 19, dal 7 gennaio',
@@ -816,7 +821,7 @@ class Component extends DCLogic {
       { id: 'chef', days: ['2027-01-14'], stamp: 'assets/img/1026ce553522d1a9d8e595191a0cbfa5.webp', sh: 460, stampAlt: 'Timbro KEIK Modena, Little Chef', mapWhen: 'Gio 14/1', mapTitle: 'Little Chef', title: 'Little Chef: lab di decorazione biscotti', when: 'Giovedì 14 gennaio, ore 18',
         text: 'Un pomeriggio dolce come la neve: si decorano biscotti a tema invernale, tutto in inglese, con la scuola Kids & Us.',
         facts: ['Per bambini nati dal 2019 al 2023', 'Da Kids & Us, viale IV Novembre 6'], price: '20 €', pnote: 'a bambino',
-        img: 'assets/img/dd91ce478d4c0242b7c8e58618535c91.webp', alt: 'Locandina Kids & Us: Little Chef, Let’s cook in English, con un grande cupcake colorato', cta: 'Prenota con Kids & Us', link: 'https://www.instagram.com/kidsandusmodena/', code: 'KID', dest: 'Kids & Us', time: '18:00', gate: 'Viale IV Novembre 6' },
+        img: 'assets/img/dd91ce478d4c0242b7c8e58618535c91.webp', alt: 'Locandina Kids & Us: Little Chef, Let’s cook in English, con un grande cupcake colorato', cta: 'Prenota il laboratorio', code: 'KID', dest: 'Kids & Us', time: '18:00', gate: 'Viale IV Novembre 6' },
       { id: 'sushi', days: ['2027-01-15', '2027-01-22'], stamp: 'assets/img/940759fa475b4a58c1188d85a0fc5020.webp', sh: 458, stampAlt: 'Timbro KEIK Modena, Sushi Go', mapWhen: 'Ven 15 e 22/1', mapTitle: 'Torneo di Sushi Go!', title: 'Torneo di Sushi Go!', when: 'Venerdì 15 e 22 gennaio, dalle 19:00',
         text: 'Carte in mano, bacchette pronte: pesca i piatti migliori prima che lo faccia chi ti siede accanto.',
         facts: ['Ogni sera in palio una gift card KEIK da 25 €', 'Vieni anche da solo: i gruppi li formiamo noi'], price: '10 €', pnote: 'con spritz o analcolico', seats: 'Solo 16 posti', inv: true,
