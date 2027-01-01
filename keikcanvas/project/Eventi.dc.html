@@ -266,7 +266,7 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <ul><sc-for list="{{s.facts}}" as="f" hint-placeholder-count="3"><li>{{f.t}}</li></sc-for></ul>
 <sc-if value="{{s.deal}}" hint-placeholder-val="{{ true }}"><p class="g-deal"><sc-if value="{{s.price}}" hint-placeholder-val="{{ true }}"><b>{{s.price}}</b></sc-if><sc-if value="{{s.pnote}}" hint-placeholder-val="{{ true }}"><span>{{s.pnote}}</span></sc-if><sc-if value="{{s.seats}}" hint-placeholder-val="{{ false }}"><em>{{s.seats}}</em></sc-if></p></sc-if>
 <sc-if value="{{s.todo}}" hint-placeholder-val="{{ true }}"><p class="g-todo">{{s.todo}}</p></sc-if>
-<div class="g-act"><sc-if value="{{s.isForm}}" hint-placeholder-val="{{ true }}"><button type="button" class="g-btn g-btn-m g-open" data-open="{{s.id}}" aria-expanded="false" aria-controls="{{s.fid}}">{{s.cta}}</button></sc-if><sc-if value="{{s.isLink}}" hint-placeholder-val="{{ false }}"><a class="g-btn g-btn-m" style="min-height: 48px" href="{{s.href2}}">{{s.cta}}</a></sc-if><sc-if value="{{s.inv}}" hint-placeholder-val="{{ false }}"><a class="g-inv" style="min-height: 48px" href="{{s.invite}}" target="_blank" rel="noopener">Invita chi viaggia con te</a></sc-if></div>
+<div class="g-act"><sc-if value="{{s.isForm}}" hint-placeholder-val="{{ true }}"><button type="button" class="g-btn g-btn-m g-open" data-open="{{s.id}}" aria-expanded="false" aria-controls="{{s.fid}}">{{s.cta}}</button></sc-if><sc-if value="{{s.isLink}}" hint-placeholder-val="{{ false }}"><a class="g-btn g-btn-m" style="min-height: 48px" target="_blank" rel="noopener" href="{{s.href2}}">{{s.cta}}</a></sc-if><sc-if value="{{s.inv}}" hint-placeholder-val="{{ false }}"><a class="g-inv" style="min-height: 48px" href="{{s.invite}}" target="_blank" rel="noopener">Invita chi viaggia con te</a></sc-if></div>
 </div>
 <sc-if value="{{s.isForm}}" hint-placeholder-val="{{ true }}">
 <div class="kp-body g-tenda" id="{{s.fid}}">
@@ -388,9 +388,9 @@ class Component extends DCLogic {
         facts: ['Gyoza alla piastra, bao di carne e tamagoyaki al formaggio', '12,90 € con il Passaporto Fidelity'], price: '14,90 €', pnote: 'a persona, drink incluso',
         img: '/_blob/1a8cb8c45d92eb7747365a06f198148e', alt: 'Illustrazione in stile stampa giapponese: il monte Fuji, il sole rosso e un tagliere con ravioli, bao e bacchette', cta: 'Prenota la serata' },
       { id: 'chef', days: ['2027-01-14'], stamp: '/_blob/1026ce553522d1a9d8e595191a0cbfa5', sh: 460, stampAlt: 'Timbro KEIK Modena, Little Chef', mapWhen: 'Gio 14/1', mapTitle: 'Little Chef', title: 'Little Chef: lab di decorazione biscotti', when: 'Giovedì 14 gennaio, ore 18',
-        text: 'Glassa, zuccherini e mani in pasta: un pomeriggio da piccoli pasticceri con la scuola Kids & Us.',
-        facts: ['Da Kids & Us, viale IV Novembre 6'], price: '20 €', pnote: 'a bambino',
-        img: '/_blob/b5e1dcd6d3306626951ae51e31a5e7ab', alt: 'Illustrazione in stile stampa giapponese: biscotti a forma di fiore di ciliegio decorati con la glassa', cta: 'Prenota il laboratorio', code: 'KID', dest: 'Kids & Us', time: '18:00', gate: 'Viale IV Novembre 6' },
+        text: 'Un pomeriggio dolce come la neve: si decorano biscotti a tema invernale, tutto in inglese, con la scuola Kids & Us.',
+        facts: ['Per bambini nati dal 2019 al 2023', 'Da Kids & Us, viale IV Novembre 6'], price: '20 €', pnote: 'a bambino',
+        img: '/_blob/dd91ce478d4c0242b7c8e58618535c91', alt: 'Locandina Kids & Us: Little Chef, Let’s cook in English, con un grande cupcake colorato', cta: 'Prenota con Kids & Us', link: 'https://www.instagram.com/kidsandusmodena/', code: 'KID', dest: 'Kids & Us', time: '18:00', gate: 'Viale IV Novembre 6' },
       { id: 'sushi', days: ['2027-01-15', '2027-01-22'], stamp: '/_blob/940759fa475b4a58c1188d85a0fc5020', sh: 458, stampAlt: 'Timbro KEIK Modena, Sushi Go', mapWhen: 'Ven 15 e 22/1', mapTitle: 'Torneo di Sushi Go!', title: 'Torneo di Sushi Go!', when: 'Venerdì 15 e 22 gennaio, dalle 19:00',
         text: 'Carte in mano, bacchette pronte: pesca i piatti migliori prima che lo faccia chi ti siede accanto.',
         facts: ['Ogni sera in palio una gift card KEIK da 25 €', 'Vieni anche da solo: i gruppi li formiamo noi'], price: '10 €', pnote: 'con spritz o analcolico', seats: 'Solo 16 posti', inv: true,
@@ -427,7 +427,7 @@ class Component extends DCLogic {
     });
     const rows = [];
     D.forEach((e) => (e.always ? [e.first] : e.days).forEach((iso) => rows.push({
-      e, iso, ev: e.ev, href: e.link && !e.past ? e.link : e.href2, date: e.always ? 'Gio–Sab' : DOW[new Date(iso + 'T12:00:00+01:00').getDay()] + ' ' + iso.slice(8) + '/1', time: e.time || '19:00',
+      e, iso, ev: e.ev, href: e.past ? e.href2 : '#' + e.id, date: e.always ? 'Gio–Sab' : DOW[new Date(iso + 'T12:00:00+01:00').getDay()] + ' ' + iso.slice(8) + '/1', time: e.time || '19:00',
       dest: e.always ? 'Giappone' : e.dest, title: e.always ? e.title + ', dal 7/1' : e.title, gate: e.gate || 'Via Canalino 51', past: now > end(iso) })));
     rows.sort((a, b) => a.iso.localeCompare(b.iso));
     const next = rows.find((r) => !r.past);

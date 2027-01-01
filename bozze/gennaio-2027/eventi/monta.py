@@ -1,7 +1,7 @@
 import json,re
 B='/home/claude/bozza/';P='/home/claude/sito/keikcanvas/project/Eventi.dc.html'
 import subprocess
-o=subprocess.run(['git','-C','/home/claude/sito','show','HEAD:keikcanvas/project/Eventi.dc.html'],capture_output=True,text=True,check=True).stdout
+o=subprocess.run(['git','-C','/home/claude/sito','show','998608d:keikcanvas/project/Eventi.dc.html'],capture_output=True,text=True,check=True).stdout
 ids={k:v[0] for k,v in json.load(open('/tmp/ids.json')).items()}
 fill=lambda t:re.sub(r'@@(\w+)@@',lambda m:ids[m[1]],t)
 css=open(B+'style.css').read();body=fill(open(B+'body.html').read());code=fill(open(B+'code.js').read())
