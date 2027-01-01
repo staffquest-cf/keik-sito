@@ -90,11 +90,13 @@
   }
   function pickEvent(t) {
     return (
-      /sweater|maglion|su[eé]ter|jersey|\bpull/.test(t) ? 'uglysweater' :
-      /cookie|biscott|galleta|biscuit/.test(t) ? 'cookielab' :
-      /creativ|pittur|paint|pintur|peintur|\btela\b|canvas|toile|pensieri a colori/.test(t) ? 'creativo' :
-      /ponche|zabaione|eggnog|lait de poule|drink del mese|drink of the month|bebida del mes|boisson du mois/.test(t) ? 'ponche' :
-      /caracas|venezuel|pan de jam|gaita/.test(t) ? 'caracas' :
+      /little chef|cookie|biscott|galleta|biscuit|kids/.test(t) ? 'littlechef' :
+      /sushi|torneo|tournament|tournoi/.test(t) ? 'sushigo' :
+      /mamma per amica|gilmore/.test(t) ? 'mamma' :
+      /k-?pop|demon|huntrix/.test(t) ? 'kpop' :
+      /delitto|tokyo express|murder|crimen|meurtre|giallo/.test(t) ? 'delitto' :
+      /tokyo spritz|drink del mese|drink of the month|bebida del mes|boisson du mois/.test(t) ? 'spritz' :
+      /world tour|giappon|japan|jap[oó]n|japon|gyoza|\bbao\b|tamagoyaki/.test(t) ? 'tagliere' :
       /gift|regal|tarjeta|carte cadeau|buono|voucher/.test(t) ? 'giftcard' :
       /festa|compleann|party|birthday|cumplea|fiesta|f[eê]te|anniversaire|laurea/.test(t) ? 'festa' : null);
   }
@@ -271,8 +273,8 @@
     // Rete di sicurezza: se il cliente chiede di un evento prenotabile (o Brady nomina la carta) e la carta manca, la mostriamo
     if (!res.booking) {
       const q = text.toLowerCase();
-      const id = /ugly sweater|maglion|su[eé]ter|christmas sweater|pull de no[eë]l/.test(q) ? 'uglysweater' :
-        /natale di caracas|christmas in caracas|navidad de caracas|no[eë]l de caracas|aperitivo venezuelano|venezuelan aperitivo|aperitivo venezolano/.test(q) ? 'caracas' : null;
+      const id = /sushi go/.test(q) ? 'sushigo' : /little chef|kids ?(&|and|e) ?us/.test(q) ? 'littlechef' : /mamma per amica|gilmore/.test(q) ? 'mamma' :
+        /k-?pop|demon hunters/.test(q) ? 'kpop' : /delitto|tokyo express/.test(q) ? 'delitto' : null;
       const ev = id && byId(id);
       if (ev && ev.modulo && !gone(ev)) res.booking = { event: id };
       else if (/carta d.imbarco|boarding pass|tarjeta de embarque|carte d.embarquement/i.test(res.reply)) {
