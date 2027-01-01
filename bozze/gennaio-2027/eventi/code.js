@@ -155,7 +155,7 @@ class Component extends DCLogic {
     // Barra in basso sul telefono: propone l'evento che si sta guardando, altrimenti il prossimo
     const bar = $('.e-sticky'), ba = $('#bar-a'), bs = $('strong', bar), bt = bs.nextSibling, base = { s: bs.textContent, t: bt.textContent, h: ba.getAttribute('href'), ev: ba.dataset.ev };
     this.bar = (e) => {
-      const v = e && !e.past ? { s: T(e.mapTitle), t: e.mapWhen + (e.time ? ', ore ' + e.time : ', dalle 19'), h: e.href2, ev: e.ev } : base;
+      const v = e && !e.past ? { s: T(e.mapTitle), t: T(e.mapWhen + (e.time ? ', ore ' + e.time : ', dalle 19')), h: e.href2, ev: e.ev } : base;
       if (bs.textContent === v.s) return; bs.textContent = v.s; bt.textContent = v.t; ba.setAttribute('href', v.h); ba.dataset.ev = v.ev;
     };
     $('#to-video').addEventListener('click', () => from(null));
@@ -165,7 +165,7 @@ class Component extends DCLogic {
     // Finestrino: il volo Fuji, Tokyo, Shibuya va in loop, muto, solo quando si vede; col risparmio dati o le animazioni ridotte resta la foto
     const fj = $('#fuji'), fb = $('#fuji-b'), nt = navigator.connection || {}; let still = calm || !!nt.saveData || !!window.__KK_PRERENDER__;
     fj.muted = true; fj.loop = true; fb.hidden = !!window.__KK_PRERENDER__;
-    const fst = () => { fb.classList.toggle('is-off', still); fb.setAttribute('aria-label', still ? 'Fai partire il video del finestrino' : 'Metti in pausa il video del finestrino'); };
+    const fst = () => { fb.classList.toggle('is-off', still); fb.setAttribute('aria-label', T(still ? 'Fai partire il video del finestrino' : 'Metti in pausa il video del finestrino')); };
     const fgo = () => { const p = fj.play(); if (p && p.catch) p.catch(() => {}); }; fst();
     fb.onclick = () => { still = !still; if (still) fj.pause(); else fgo(); fst(); };
     if ('IntersectionObserver' in window) { this._fo = new IntersectionObserver((en) => en.forEach((x) => { if (x.isIntersecting && !still) fgo(); else fj.pause(); })); this._fo.observe(fj); }

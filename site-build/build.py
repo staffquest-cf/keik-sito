@@ -14,15 +14,15 @@ PAGES = {
     'Vegano': 'vegano', 'ChiSiamo': 'chi-siamo', 'Eventi': 'eventi', 'Menu': 'menu',
     'Aziende': 'aziende', 'BuoniRegalo': 'buoni-regalo', 'LavoraConNoi': 'lavora-con-noi',
     'Contatti': 'contatti', 'Prenota': 'prenota', 'FAQ': 'faq', '404': '404',
-    'EventiOttobre': 'eventi-ottobre', 'EventiNovembre': 'eventi-novembre',
+    'EventiOttobre': 'eventi-ottobre', 'EventiNovembre': 'eventi-novembre', 'EventiDicembre': 'eventi-dicembre',
     'Passaporto': 'passaporto-fidelity', 'ByNight': 'bynight', 'MenuNight': 'menu-bynight',
     'PrenotaGoogle': 'prenota-google', 'Grazie': 'grazie-evento',
 }
 # Cambio mese automatico della pagina Eventi: fino a EV_SWITCH eventi.html rimanda all'archivio del mese prima (EV_PREV)
-EV_SWITCH = '2026-12-01T00:00:00+01:00'
-EV_PREV = 'eventi-novembre'
+EV_SWITCH = '2027-01-01T00:00:00+01:00'
+EV_PREV = 'eventi-dicembre'
 # Archivi dei mesi passati (noindex, canonical verso eventi.html): da questa data rimandano a eventi.html
-EV_ARCHIVI = {'eventi-ottobre': '2026-11-01T00:00:00+01:00', 'eventi-novembre': EV_SWITCH}
+EV_ARCHIVI = {'eventi-ottobre': '2026-11-01T00:00:00+01:00', 'eventi-novembre': '2026-12-01T00:00:00+01:00', 'eventi-dicembre': EV_SWITCH}
 
 if os.path.exists(OUT):
     shutil.rmtree(OUT)
