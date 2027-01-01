@@ -1,6 +1,6 @@
 {
   "_nota": "Fonte unica degli eventi per il Capitano Brady. Ogni mese aggiorna solo questo file: date, testi, prezzi e link dei moduli di prenotazione.",
-  "aggiornato": "2027-01-01",
+  "aggiornato": "2027-01-02",
   "mese": "gennaio 2027",
   "destinazione": "Il Giappone",
   "whatsapp": "393534732354",
@@ -27,7 +27,8 @@
       "dettagli": [
         "14,90 € a persona, drink incluso",
         "12,90 € con il Passaporto Fidelity",
-        "Con Mango MIMO o Gin tonic +2 €"
+        "Con Mango MIMO o Gin tonic +2 €",
+        "In alternativa, allo stesso prezzo, resta il tagliere World Tour con pollo croccante gochujang (Corea), tostones con pico de gallo (Venezuela) e falafel con hummus (Medio Oriente)"
       ],
       "modulo": "https://forms.pienissimo.pro/?hashform=pw2h42fpguiftebdugzkzw6g3ce2zowg&id=MbjDTW",
       "whatsapp_testo": "Ciao KEIK! Vorrei prenotare per il tagliere World Tour: Japan"
@@ -118,17 +119,6 @@
       ],
       "modulo": "https://forms.pienissimo.pro/?hashform=pw2h42fpguiftebdugzkzw6g3ce2zowg&id=rdkNBI",
       "whatsapp_testo": "Ciao KEIK! Vorrei prenotare un tavolo per Delitto sul Tokyo Express di giovedì 28 gennaio"
-    },
-    {
-      "id": "spritz",
-      "titolo": "Tokyo Spritz, il drink del mese",
-      "quando": "Per tutto gennaio",
-      "descrizione": "Il drink di gennaio è il Tokyo Spritz, con yuzu e prosecco. Non si prenota: si ordina al tavolo.",
-      "dettagli": [
-        "Per tutto gennaio"
-      ],
-      "whatsapp_testo": "Ciao KEIK! Vorrei informazioni sul Tokyo Spritz",
-      "prenotazione": "non si prenota: si ordina al tavolo"
     }
   ],
   "feste_private": {

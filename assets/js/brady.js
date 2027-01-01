@@ -95,7 +95,6 @@
       /mamma per amica|gilmore/.test(t) ? 'mamma' :
       /k-?pop|demon|huntrix/.test(t) ? 'kpop' :
       /delitto|tokyo express|murder|crimen|meurtre|giallo/.test(t) ? 'delitto' :
-      /tokyo spritz|drink del mese|drink of the month|bebida del mes|boisson du mois/.test(t) ? 'spritz' :
       /world tour|giappon|japan|jap[oó]n|japon|gyoza|\bbao\b|tamagoyaki/.test(t) ? 'tagliere' :
       /gift|regal|tarjeta|carte cadeau|buono|voucher/.test(t) ? 'giftcard' :
       /festa|compleann|party|birthday|cumplea|fiesta|f[eê]te|anniversaire|laurea/.test(t) ? 'festa' : null);
