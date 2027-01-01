@@ -13259,11 +13259,6 @@
   "Tres bocados, un destino nuevo",
   "Trois bouchées, une nouvelle destination"
  ],
- "Ogni mese c’è il drink della tappa. A gennaio è il Tokyo Spritz, con yuzu e prosecco. Per i tavoli da quattro, lo spritz arriva anche in caraffa.": [
-  "Every month there’s a drink from that month’s stop. In January it’s the Tokyo Spritz, with yuzu and prosecco. For tables of four, the spritz also comes by the jug.",
-  "Cada mes hay una bebida de la parada. En enero es el Tokyo Spritz, con yuzu y prosecco. Para las mesas de cuatro, el spritz también llega en jarra.",
-  "Chaque mois, il y a la boisson de l’escale. En janvier, c’est le Tokyo Spritz, au yuzu et prosecco. Pour les tables de quatre, le spritz arrive aussi en carafe."
- ],
  "Sì: Hummus & Falafel è vegano. Per il tagliere del mese chiedi allo staff come adattarlo.": [
   "Yes: Hummus & Falafel is vegan. For the board of the month, ask the staff how to adapt it.",
   "Sí: Hummus & Falafel es vegano. Para la tabla del mes, pregunta al personal cómo adaptarla.",
@@ -13273,5 +13268,35 @@
   "A new board every month: three bites, a new destination. We reveal it at the start of the month in @keikmodena’s stories: guess where it takes you.",
   "Cada mes una tabla nueva: tres bocados, un destino nuevo. La desvelamos a principios de mes en las historias de @keikmodena: adivina adónde te lleva.",
   "Chaque mois une nouvelle planche : trois bouchées, une nouvelle destination. On la dévoile en début de mois dans les stories de @keikmodena : devine où elle t’emmène."
+ ],
+ "Un tagliere con tre assaggi e un drink a scelta. A gennaio i taglieri sono due: scegli tu la rotta.": [
+  "A board with three bites and a drink of your choice. In January there are two boards: you choose the route.",
+  "Una tabla con tres bocados y una bebida a elegir. En enero hay dos tablas: la ruta la eliges tú.",
+  "Une planche de trois bouchées et une boisson au choix. En janvier, il y a deux planches : à toi de choisir la route."
+ ],
+ "A gennaio i taglieri sono due: scegli tu la rotta.": [
+  "In January there are two boards: you choose the route.",
+  "En enero hay dos tablas: la ruta la eliges tú.",
+  "En janvier, il y a deux planches : à toi de choisir la route."
+ ],
+ "World Tour: Corea, Venezuela e Medio Oriente": [
+  "World Tour: Korea, Venezuela and the Middle East",
+  "World Tour: Corea, Venezuela y Oriente Medio",
+  "World Tour : Corée, Venezuela et Moyen-Orient"
+ ],
+ "Il tagliere World Tour su un tavolo di KEIK: pollo croccante con salsa gochujang, tre tostones con pico de gallo e due falafel con hummus": [
+  "The World Tour board on a table at KEIK: crispy chicken with gochujang sauce, three tostones with pico de gallo and two falafel with hummus",
+  "La tabla World Tour en una mesa de KEIK: pollo crujiente con salsa gochujang, tres tostones con pico de gallo y dos falafel con hummus",
+  "La planche World Tour sur une table de KEIK : poulet croustillant sauce gochujang, trois tostones avec pico de gallo et deux falafels avec houmous"
+ ],
+ "Spritz, cocktail della casa, analcolici e birre artigianali. Per i tavoli da quattro, lo spritz arriva anche in caraffa.": [
+  "Spritz, house cocktails, alcohol-free drinks and craft beers. For tables of four, the spritz also comes by the jug.",
+  "Spritz, cócteles de la casa, bebidas sin alcohol y cervezas artesanas. Para las mesas de cuatro, el spritz también llega en jarra.",
+  "Spritz, cocktails maison, boissons sans alcool et bières artisanales. Pour les tables de quatre, le spritz arrive aussi en carafe."
+ ],
+ "Sì: Hummus & Falafel è vegano, e nel tagliere con Corea, Venezuela e Medio Oriente tostones e falafel sono vegetali. Chiedi allo staff come adattarlo.": [
+  "Yes: Hummus & Falafel is vegan, and on the Korea, Venezuela and Middle East board the tostones and falafel are plant-based. Ask the staff how to adapt it.",
+  "Sí: Hummus & Falafel es vegano, y en la tabla de Corea, Venezuela y Oriente Medio los tostones y el falafel son vegetales. Pregunta al personal cómo adaptarla.",
+  "Oui : Hummus & Falafel est vegan, et dans la planche Corée, Venezuela et Moyen-Orient les tostones et les falafels sont végétaux. Demande à l’équipe comment l’adapter."
  ]
 }
