@@ -22,7 +22,7 @@ class Component extends DCLogic {
         img: '/_blob/@@st_mamma@@', alt: 'Illustrazione in stile manifesto di viaggio: mamma e figlia viste di spalle in una caffetteria, con due caffè fumanti e un cupcake, davanti a un paesino innevato con il gazebo', cta: 'Prenota la colazione', code: 'USA', dest: 'Stati Uniti', time: '9:00' },
       { id: 'kpop', days: ['2027-01-23'], stamp: '/_blob/@@seoul@@', sh: 460, stampAlt: 'Timbro KEIK Modena, Seoul', mapWhen: 'Sab 23/1', mapTitle: 'KPop Demon Hunters', title: 'Colazione KPop Demon Hunters', when: 'Sabato 23 gennaio, 9:00–10:30',
         text: 'Deviazione a Seoul con tutta la famiglia, ispirata al film che i vostri figli (e voi) sapete a memoria.',
-        facts: ['Pancake a tema', 'Playlist del film e quiz speciale al tavolo'], todo: 'Bozza: prezzo da decidere',
+        facts: ['Pancake di Rumi: cioccolato bianco, sciroppo ai frutti di bosco e fragole fresche', 'Pancake dei Saja Boys: colata al pistacchio, crumble di Oreo e mirtilli', 'Playlist del film e quiz speciale al tavolo'], todo: 'Bozza: prezzo da decidere',
         img: '/_blob/@@st_kpop@@', alt: 'Illustrazione in stile manifesto di viaggio: la silhouette di uno spirito del folklore coreano davanti alla luna, sopra i tetti di Seoul, con luci da concerto e bastoncini luminosi', cta: 'Prenota la colazione', code: 'ICN', dest: 'Seoul', time: '9:00' },
       { id: 'delitto', days: ['2027-01-28'], stamp: '/_blob/@@tokyo@@', sh: 347, stampAlt: 'Timbro KEIK Modena, Tokyo Express', mapWhen: 'Gio 28/1', mapTitle: 'Delitto sul Tokyo Express', title: 'Delitto sul Tokyo Express', when: 'Giovedì 28 gennaio, 19:30–22:00',
         text: 'Un treno notturno, un colpevole a bordo: ogni tavolo indaga e nessuno deve recitare.',
