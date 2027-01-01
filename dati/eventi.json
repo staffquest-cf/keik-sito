@@ -1,86 +1,133 @@
 {
   "_nota": "Fonte unica degli eventi per il Capitano Brady. Ogni mese aggiorna solo questo file: date, testi, prezzi e link dei moduli di prenotazione.",
-  "aggiornato": "2026-12-01",
-  "mese": "dicembre 2026",
-  "destinazione": "Il Natale",
+  "aggiornato": "2027-01-01",
+  "mese": "gennaio 2027",
+  "destinazione": "Il Giappone",
   "whatsapp": "393534732354",
   "eventi": [
     {
-      "id": "caracas",
-      "titolo": "Il Natale di Caracas",
+      "id": "tagliere",
+      "titolo": "Tagliere World Tour: Japan",
       "date": [
-        "2026-12-12"
+        "2027-01-07",
+        "2027-01-08",
+        "2027-01-09",
+        "2027-01-14",
+        "2027-01-15",
+        "2027-01-16",
+        "2027-01-21",
+        "2027-01-22",
+        "2027-01-23",
+        "2027-01-28",
+        "2027-01-29",
+        "2027-01-30"
       ],
-      "quando": "Sabato 12 dicembre, dalle 19:00",
-      "descrizione": "Il Natale venezuelano, da noi in Via Canalino: un aperitivo con il pan de jamón (il pane ripieno delle feste), il ponche crema e la gaita, la musica che in Venezuela accompagna tutto il Natale.",
+      "quando": "Giovedì, venerdì e sabato dalle 19:00, dal 7 al 30 gennaio",
+      "descrizione": "Il tagliere del mese fa tappa in Giappone: gyoza alla piastra con senape dolce, bao di carne con salsa di soia e tamagoyaki al formaggio con salsa HoneyKara, con un drink a scelta.",
       "dettagli": [
-        "Pan de jamón, il pane delle feste venezuelane",
-        "Ponche crema, lo «zabaione» del Natale venezuelano",
-        "Gaita, la musica del Natale venezuelano",
-        "Prenotazione consigliata"
+        "14,90 € a persona, drink incluso",
+        "12,90 € con il Passaporto Fidelity",
+        "Con Mango MIMO o Gin tonic +2 €"
       ],
-      "modulo": "https://forms.pienissimo.pro/?hashform=pw2h42fpguiftebdugzkzw6g3ce2zowg&id=L3CL2J",
-      "whatsapp_testo": "Ciao KEIK! Vorrei prenotare un tavolo per il Natale di Caracas di sabato 12 dicembre"
+      "modulo": "https://forms.pienissimo.pro/?hashform=pw2h42fpguiftebdugzkzw6g3ce2zowg&id=MbjDTW",
+      "whatsapp_testo": "Ciao KEIK! Vorrei prenotare per il tagliere World Tour: Japan"
     },
     {
-      "id": "cookielab",
-      "titolo": "Cookie Lab in English",
+      "id": "littlechef",
+      "titolo": "Little Chef: lab di decorazione biscotti",
       "date": [
-        "2026-12-14"
+        "2027-01-14"
       ],
-      "quando": "Lunedì 14 dicembre",
-      "descrizione": "Decoriamo insieme i biscotti di Natale, e al tavolo si parla solo inglese: un modo divertente per allenare la lingua. Lo organizziamo con Wonder English.",
+      "quando": "Giovedì 14 gennaio, alle 18:00",
+      "descrizione": "Un laboratorio per bambini con la scuola Kids & Us: si decorano biscotti a tema invernale, tutto in inglese. Attenzione: si tiene da Kids & Us, in viale IV Novembre 6 a Modena, non da KEIK.",
       "dettagli": [
-        "Decorazione dei biscotti di Natale",
-        "Tutto in inglese",
-        "Si prenota direttamente con Wonder English, con il loro modulo (orario e dettagli sono lì)"
+        "20 € a bambino",
+        "Per bambini nati dal 2019 al 2023",
+        "Da Kids & Us, viale IV Novembre 6, Modena (non in Via Canalino)"
       ],
-      "whatsapp_testo": "Ciao KEIK! Vorrei informazioni sul Cookie Lab in English di lunedì 14 dicembre",
-      "modulo": "https://docs.google.com/forms/d/e/1FAIpQLSeATFilwI9ZZ6I_QciuPc4t2vP5VjP2yZAb2_PXOQ5a_V7vkw/viewform"
+      "modulo": "https://forms.pienissimo.pro/?hashform=pw2h42fpguiftebdugzkzw6g3ce2zowg&id=hqE9C7",
+      "whatsapp_testo": "Ciao KEIK! Vorrei prenotare il laboratorio Little Chef di giovedì 14 gennaio"
     },
     {
-      "id": "creativo",
-      "titolo": "Aperitivo creativo",
+      "id": "sushigo",
+      "titolo": "Torneo di Sushi Go!",
       "date": [
-        "2026-12-17"
+        "2027-01-15",
+        "2027-01-22"
       ],
-      "quando": "Giovedì 17 dicembre, dalle 18:30 alle 20:30",
-      "stato": "posti limitati",
-      "descrizione": "Con Pensieri a Colori, edizione natalizia: aperitivo, pittura su tela e DJ set, per rallentare tra arte e convivialità.",
+      "quando": "Venerdì 15 e venerdì 22 gennaio, dalle 19:00",
+      "stato": "16 posti a serata",
+      "descrizione": "Un torneo di Sushi Go!, il gioco di carte in cui si pescano i piatti migliori prima degli altri. Si può venire anche da soli: i gruppi li formiamo noi.",
       "dettagli": [
-        "35 € a persona, kit incluso (tela, colori, pennelli)",
-        "Solo per maggiorenni, posti limitati",
-        "Prenotazione obbligatoria con Pensieri a Colori: 346 5829849 (anche WhatsApp)"
+        "10 € a persona, con spritz o analcolico",
+        "Ogni sera in palio una gift card KEIK da 25 €",
+        "Solo 16 posti a serata"
       ],
-      "whatsapp_testo": "Ciao KEIK! Vorrei informazioni sull'Aperitivo creativo di giovedì 17 dicembre",
-      "prenotazione": "obbligatoria e solo con Pensieri a Colori, al 346 5829849 (anche WhatsApp), non con KEIK"
+      "modulo": "https://forms.pienissimo.pro/?hashform=pw2h42fpguiftebdugzkzw6g3ce2zowg&id=M2kmtO",
+      "whatsapp_testo": "Ciao KEIK! Vorrei iscrivermi al torneo di Sushi Go!"
     },
     {
-      "id": "uglysweater",
-      "titolo": "Ugly Sweater Party",
+      "id": "mamma",
+      "titolo": "Colazione Una mamma per amica",
       "date": [
-        "2026-12-18"
+        "2027-01-16"
       ],
-      "quando": "Venerdì 18 dicembre, dalle 18:00 alle 22:00",
-      "descrizione": "Vieni col maglione di Natale più brutto che hai: con la tua consumazione, il drink lo offriamo noi.",
+      "quando": "Sabato 16 gennaio, dalle 9:00 alle 10:30",
+      "descrizione": "Una colazione ispirata alla serie: un paesino americano sotto la neve, caffè e chiacchiere con mamma, figlia o l’amica di sempre.",
       "dettagli": [
-        "Drink offerto con la consumazione a chi viene col maglione di Natale",
-        "Esclusi Mango Mimosa e gin tonic",
-        "Prenotazione consigliata"
+        "Tre piatti speciali, da 8,90 €, bevande a parte",
+        "Pancake ai mirtilli con sciroppo d’acero: 8,90 €",
+        "Pancake con banana, gocce di cioccolato fondente e Nutella: 8,90 €",
+        "Uovo all’occhio di bue, bacon e pane di patate semidolce tostato: 9,90 €",
+        "Con camicia a quadri e cappellino, con la consumazione il cupcake è in omaggio",
+        "Si arriva tra le 9:00 e le 9:30"
       ],
-      "modulo": "https://forms.pienissimo.pro/?hashform=pw2h42fpguiftebdugzkzw6g3ce2zowg&id=omHSVS",
-      "whatsapp_testo": "Ciao KEIK! Vorrei prenotare un tavolo per l'Ugly Sweater Party di venerdì 18 dicembre"
+      "modulo": "https://forms.pienissimo.pro/?hashform=pw2h42fpguiftebdugzkzw6g3ce2zowg&id=S88eUH",
+      "whatsapp_testo": "Ciao KEIK! Vorrei prenotare la colazione Una mamma per amica di sabato 16 gennaio"
     },
     {
-      "id": "ponche",
-      "titolo": "Ponche Crema, il drink del mese",
-      "quando": "Per tutto dicembre",
-      "descrizione": "Il drink di dicembre è il Ponche Crema, lo «zabaione» del Natale venezuelano. Non si prenota: si ordina al tavolo.",
-      "dettagli": [
-        "Per tutto dicembre",
-        "Sabato 12 anche al Natale di Caracas"
+      "id": "kpop",
+      "titolo": "Colazione KPop Demon Hunters",
+      "date": [
+        "2027-01-23"
       ],
-      "whatsapp_testo": "Ciao KEIK! Vorrei informazioni sul Ponche Crema",
+      "quando": "Sabato 23 gennaio, dalle 9:00 alle 10:30",
+      "descrizione": "Una colazione per tutta la famiglia ispirata al film, con playlist e quiz speciale al tavolo.",
+      "dettagli": [
+        "8,90 € a piatto, bevande a parte",
+        "Pancake di Rumi: cioccolato bianco, sciroppo ai frutti di bosco e fragole fresche",
+        "Pancake dei Saja Boys: colata al pistacchio, crumble di Oreo e mirtilli",
+        "Si arriva tra le 9:00 e le 9:30"
+      ],
+      "modulo": "https://forms.pienissimo.pro/?hashform=pw2h42fpguiftebdugzkzw6g3ce2zowg&id=rAcK9o",
+      "whatsapp_testo": "Ciao KEIK! Vorrei prenotare la colazione KPop di sabato 23 gennaio"
+    },
+    {
+      "id": "delitto",
+      "titolo": "Delitto sul Tokyo Express",
+      "date": [
+        "2027-01-28"
+      ],
+      "quando": "Giovedì 28 gennaio, dalle 19:30 alle 22:00",
+      "stato": "20 posti",
+      "descrizione": "Un’apericena con delitto in quattro atti: un treno notturno, un colpevole a bordo e ogni tavolo che indaga. Nessuno deve recitare.",
+      "dettagli": [
+        "25 € a persona, apericena e un drink inclusi",
+        "Si prenota per tavoli da almeno 4 persone",
+        "Solo 20 posti"
+      ],
+      "modulo": "https://forms.pienissimo.pro/?hashform=pw2h42fpguiftebdugzkzw6g3ce2zowg&id=rdkNBI",
+      "whatsapp_testo": "Ciao KEIK! Vorrei prenotare un tavolo per Delitto sul Tokyo Express di giovedì 28 gennaio"
+    },
+    {
+      "id": "spritz",
+      "titolo": "Tokyo Spritz, il drink del mese",
+      "quando": "Per tutto gennaio",
+      "descrizione": "Il drink di gennaio è il Tokyo Spritz, con yuzu e prosecco. Non si prenota: si ordina al tavolo.",
+      "dettagli": [
+        "Per tutto gennaio"
+      ],
+      "whatsapp_testo": "Ciao KEIK! Vorrei informazioni sul Tokyo Spritz",
       "prenotazione": "non si prenota: si ordina al tavolo"
     }
   ],

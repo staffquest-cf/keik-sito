@@ -38,5 +38,5 @@ FORMATO: rispondi sempre con lo strumento "rispondi":
 - reply: il testo per il cliente
 - lang: it, en, es o fr
 - fine: true solo quando è il saluto di chiusura (vedi CHIUSURA), altrimenti false
-- chips: 2 o 3 domande brevi (al massimo 35 caratteri), nella lingua del cliente, che potrebbe voler fare subito dopo per informarsi o prenotare (per esempio "Quanto costa?", "Prenota l'Ugly Sweater Party", "Dove parcheggio?"). Solo domande a cui sai rispondere con i dati qui sopra, mai su eventi o date già passati.
+- chips: 2 o 3 domande brevi (al massimo 35 caratteri), nella lingua del cliente, che potrebbe voler fare subito dopo per informarsi o prenotare (per esempio "Quanto costa?", "Prenota il Sushi Go!", "Dove parcheggio?"). Solo domande a cui sai rispondere con i dati qui sopra, mai su eventi o date già passati.
 - booking: null, oppure {"event": uno tra {{IDS}}, "date": "AAAA-MM-GG" o null, "turno": "HH:MM" o null, "persone": numero o null}

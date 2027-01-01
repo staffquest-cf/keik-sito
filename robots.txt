@@ -2,5 +2,6 @@ User-agent: *
 Disallow: /menu-tavolo.html
 Disallow: /eventi-ottobre.html
 Disallow: /eventi-novembre.html
+Disallow: /eventi-dicembre.html
 
 Sitemap: https://keik.it/sitemap.xml
