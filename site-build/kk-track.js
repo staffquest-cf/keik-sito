@@ -5,6 +5,7 @@
  *
  * Eventi:
  *   prenota_apri_modulo   apertura del modulo Pienissimo dentro la pagina (modulo: tavolo / evento / matcha)
+ *   prenotazione_evento_inviata  pagina grazie-evento.html dopo l'invio del modulo di un evento (evento: id)
  *   prenota_click         clic su un link "Prenota" verso la pagina Prenota o il modulo
  *   modulo_esterno_click  apertura del modulo Pienissimo in una nuova pagina
  *   whatsapp_click        clic su un link WhatsApp
@@ -31,7 +32,8 @@
     telefono_click: 'Contact',
     indicazioni_click: 'FindLocation',
     buono_regalo_click: 'InitiateCheckout',
-    brady_carta_imbarco: 'Lead'
+    brady_carta_imbarco: 'Lead',
+    prenotazione_evento_inviata: 'CompleteRegistration'
   };
 
   function kkTrack(name, params) {

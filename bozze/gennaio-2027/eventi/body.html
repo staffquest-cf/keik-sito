@@ -1,0 +1,115 @@
+<main id="contenuto" class="g">
+
+<!-- CARTELLINO + MAPPA DEL MESE -->
+<section id="top" class="g-hero">
+<svg class="g-sky" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><g fill="#7A1F80" opacity=".5"><circle cx="1170" cy="300" r="190"/><path d="M930 640V470h-46l20-22h46v-52h-34l18-20h36v-46h-22l14-18h28v-62h8v62h28l14 18h-22v46h36l18 20h-34v52h46l20 22h-46v170z"/></g></svg>
+<div class="g-wrap">
+<nav aria-label="Percorso" class="g-crumb"><a href="Main.dc.html">Home</a> / <span aria-current="page">Eventi</span></nav>
+<div class="g-top">
+<div class="g-open0">
+<div class="g-win"><div class="g-glass"><video id="fuji" src="/_blob/@@fuji@@" poster="/_blob/@@fujifoto@@" width="560" height="808" preload="none" playsinline aria-label="Dal finestrino di un aereo: il monte Fuji, Tokyo dall’alto e l’incrocio di Shibuya"></video><div class="g-blind" aria-hidden="true"></div></div><svg class="g-flag" viewBox="0 0 120 150" role="img" aria-label="Bandierina del Giappone"><path d="M20 8 34 146" stroke="#8A5A2B" stroke-width="6" stroke-linecap="round"/><path d="M20 8 34 146" stroke="#D9A866" stroke-width="3" stroke-linecap="round"/><path d="M20 12C48 2 78 22 112 8L118 72C84 86 56 64 27 76Z" fill="#fff" stroke="#D8CCDA" stroke-width="1.5" stroke-linejoin="round"/><ellipse cx="69.500" cy="42.500" rx="19.500" ry="19.500" fill="#BC002D"/><path d="M20 12C48 2 78 22 112 8L118 72C84 86 56 64 27 76Z" fill="url(#gfl)"/><defs><linearGradient id="gfl"><stop offset=".1" stop-color="#2A0830" stop-opacity=".14"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/><stop offset=".65" stop-color="#2A0830" stop-opacity=".12"/><stop offset=".9" stop-color="#fff" stop-opacity="0"/></linearGradient></defs></svg><button type="button" id="fuji-b" aria-label="Metti in pausa il video del finestrino" style="min-height: 44px" hidden><span></span></button></div>
+<div>
+<h1>Il viaggio di gennaio</h1>
+<p class="g-tagline"><strong>Tappa Giappone</strong> <span>Eventi a Modena, 2027</span></p>
+</div>
+</div>
+<div class="g-intro">
+<p class="g-lead">Gennaio non si corre. Si viaggia. Una fermata a settimana, a pochi passi da casa.</p>
+<div class="g-btns"><a class="g-btn g-btn-y" style="min-height: 48px" href="#rotta">Scegli l’evento</a><a class="g-btn g-btn-o" style="min-height: 48px" href="#video" id="to-video">Guarda il video</a><a class="g-btn g-btn-o" style="min-height: 48px" href="#viaggio">Come funziona?</a></div>
+</div>
+</div>
+<div class="g-mapbox">
+<img class="g-brady" src="/_blob/@@brady@@" alt="Brady, il bradipo di KEIK, cammina con la mappa in mano e la macchina fotografica al collo" width="609" height="688">
+<div class="g-map" id="mappa">
+<svg class="g-mapsky" viewBox="0 0 1000 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="#A5008A" opacity=".09"><circle cx="800" cy="480" r="150"/><path d="M240 330h300v26h-34v170h-28V356H302v170h-28V356h-34zM256 384h268v18H256z"/><path d="M560 700l130-230 40 44 34-40 146 226z"/></g></svg>
+<svg class="g-route" id="g-route" aria-hidden="true"></svg>
+<p class="g-tap"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V11"></path><path d="M12 10.5V9a1.5 1.5 0 0 1 3 0v2"></path><path d="M15 10.5a1.5 1.5 0 0 1 3 0V15a6 6 0 0 1-6 6h-1a6 6 0 0 1-5-2.7L3.6 14.6a1.5 1.5 0 0 1 2.4-1.8L9 15"></path></svg><span>Clicca sui timbri per andare direttamente all’evento</span></p>
+<ol class="g-stops">
+<sc-for list="{{stops}}" as="s" hint-placeholder-count="6">
+<li class="{{s.cls}}"><a href="{{s.href}}" style="min-height: 48px"><img src="{{s.stamp}}" alt="" width="460" height="{{s.sh}}"><span class="g-when">{{s.mapWhen}}</span><strong>{{s.mapTitle}}</strong></a></li>
+</sc-for>
+</ol>
+</div>
+</div>
+</div>
+</section>
+
+<!-- LA ROTTA -->
+<div id="rotta">
+<svg class="g-ribbon" id="g-ribbon" aria-hidden="true"></svg><svg class="g-fly" id="g-fly" aria-hidden="true"></svg>
+<sc-for list="{{legs}}" as="l" hint-placeholder-count="3">
+<section class="g-leg">
+<img class="g-legbg" src="{{l.bg}}" alt="" loading="lazy">
+<div class="g-wrap">
+<div class="g-legh"><p class="g-dates">{{l.dates}}</p>
+<h2>{{l.title}}</h2></div>
+<sc-for list="{{l.stops}}" as="s" hint-placeholder-count="2">
+<article id="{{s.id}}" class="{{s.cardCls}}">
+<img class="g-stamp" src="{{s.stamp}}" alt="{{s.stampAlt}}" width="460" height="{{s.sh}}" loading="lazy">
+<img class="g-ph" src="{{s.img}}" alt="{{s.alt}}" loading="lazy">
+<sc-if value="{{s.off}}" hint-placeholder-val="{{ false }}"><p class="g-off"><span>Tappa</span> <b>fuori</b> <span>percorso</span></p></sc-if>
+<div class="g-body">
+<h3>{{s.title}}</h3>
+<p class="g-date">{{s.when}}</p>
+<p>{{s.text}}</p>
+<ul><sc-for list="{{s.facts}}" as="f" hint-placeholder-count="3"><li>{{f.t}}</li></sc-for></ul>
+<sc-if value="{{s.deal}}" hint-placeholder-val="{{ true }}"><p class="g-deal"><sc-if value="{{s.price}}" hint-placeholder-val="{{ true }}"><b>{{s.price}}</b></sc-if><sc-if value="{{s.pnote}}" hint-placeholder-val="{{ true }}"><span>{{s.pnote}}</span></sc-if><sc-if value="{{s.seats}}" hint-placeholder-val="{{ false }}"><em>{{s.seats}}</em></sc-if></p></sc-if>
+<sc-if value="{{s.todo}}" hint-placeholder-val="{{ true }}"><p class="g-todo">{{s.todo}}</p></sc-if>
+<div class="g-act"><sc-if value="{{s.isForm}}" hint-placeholder-val="{{ true }}"><button type="button" class="g-btn g-btn-m g-open" data-open="{{s.id}}" aria-expanded="false" aria-controls="{{s.fid}}">{{s.cta}}</button></sc-if><sc-if value="{{s.isLink}}" hint-placeholder-val="{{ false }}"><a class="g-btn g-btn-m" style="min-height: 48px" href="{{s.href2}}">{{s.cta}}</a></sc-if><sc-if value="{{s.inv}}" hint-placeholder-val="{{ false }}"><a class="g-inv" style="min-height: 48px" href="{{s.invite}}" target="_blank" rel="noopener">Invita chi viaggia con te</a></sc-if></div>
+</div>
+<sc-if value="{{s.isForm}}" hint-placeholder-val="{{ true }}">
+<div class="kp-body g-tenda" id="{{s.fid}}">
+<div class="g-frame"></div>
+<div class="g-foot"><span>Il modulo non si apre? <a style="min-height: 0" href="{{s.form}}" target="_blank" rel="noopener">Aprilo in una nuova pagina</a></span><a style="min-height: 0" href="{{s.wa}}" target="_blank" rel="noopener">Preferisci WhatsApp?</a></div>
+</div>
+</sc-if>
+</article>
+</sc-for>
+</div>
+</section>
+</sc-for>
+</div>
+
+<!-- VIDEO: Elena racconta le tappe; i timbri saltano al momento giusto -->
+<section id="video" class="g-elena">
+<div class="g-wrap g-elenagrid">
+<figure><div class="g-vid"><video id="vd" src="/_blob/@@video@@" poster="/_blob/@@poster@@" width="720" height="1280" preload="none" playsinline aria-label="Elena racconta gli eventi di gennaio, con i sottotitoli"></video><button type="button" id="vd-play" class="g-play" aria-label="Guarda il video"><svg width="34" height="34" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></button><button type="button" id="vd-sound" class="g-sound" hidden><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg><span>Attiva l’audio</span></button></div><figcaption>Elena, fondatrice di KEIK</figcaption></figure>
+<div>
+<h2>Gennaio, raccontato da Elena</h2>
+<p>Meno di un minuto, con i sottotitoli: tutte le tappe del mese, una dopo l’altra.</p>
+<a class="g-btn g-btn-m g-vcta" style="min-height: 52px" href="#rotta">Scegli l’evento</a>
+</div>
+</div>
+</section>
+
+<!-- COS'E' IL VIAGGIA COL GUSTO -->
+<section id="viaggio" class="g-why">
+<div class="g-wrap">
+<div class="g-whytop">
+<div>
+<h2>Viaggia col gusto: ogni mese un Paese, senza fare la valigia</h2>
+<p class="g-whyp">KEIK è un angolo internazionale con cucina aperta tutto il giorno, nel centro di Modena: brunch, pranzo, merenda e cena con piatti ispirati a cucine da tutto il mondo.</p>
+<p class="g-whyp">Viaggia col gusto è il nostro modo di farti partire senza prendere l’aereo. Ogni mese scegliamo un Paese e lo trovi nel piatto, nel bicchiere e negli eventi. A gennaio la tappa è il Giappone.</p>
+<p class="g-whyp">Non serve conoscere nessuno, né saper tenere le bacchette. Basta avere fame e un po’ di curiosità.</p>
+</div>
+<div class="g-cards">
+<div class="g-albh"><h3>Cartoline dai viaggi già fatti</h3><div class="g-arrows"><button type="button" id="al-prev" aria-label="Cartoline precedenti">‹</button><button type="button" id="al-next" aria-label="Cartoline successive">›</button></div></div>
+<div class="g-strip" id="al" tabindex="0" role="region" aria-label="Foto degli eventi passati">
+<sc-for list="{{past}}" as="p" hint-placeholder-count="7">
+<figure class="g-post"><img src="{{p.img}}" alt="{{p.alt}}" loading="lazy" style="object-position: {{p.pos}}"><figcaption><strong>{{p.name}}</strong><span>{{p.text}}</span></figcaption></figure>
+</sc-for>
+</div>
+<p class="g-eri">Eri a bordo anche tu? Tagga <a style="min-height: 0" href="https://www.instagram.com/keikmodena/" target="_blank" rel="noopener">@keikmodena</a>: la prossima cartolina può essere la tua.</p>
+</div>
+</div>
+<details class="g-come" id="come"><summary><h3>Come funziona</h3><span aria-hidden="true"></span></summary>
+<ul class="g-what">
+<li><img src="/_blob/822ac942ed1ea20c43512025eab7bba3" alt="Un tagliere con assaggi diversi da condividere, sul tavolo di KEIK" loading="lazy"><div><h4>Ogni mese una nuova tappa</h4><p>Scegliamo un Paese e lo raccontiamo a tavola, un piatto e un evento alla volta.</p></div></li>
+<li><img src="/_blob/@@piatto@@" alt="Un piatto con gimbap e ravioli coreani, preparato per il mese della Corea" loading="lazy"><div><h4>La cucina assaggia per te</h4><p>Accanto al menu di sempre arrivano piatti e drink speciali, da provare finché dura la tappa.</p></div></li>
+<li><img src="/_blob/39dfaacde6662d28a4f88a9f36a133f9" alt="Due amiche si fanno assaggiare i piatti al tavolo di KEIK" loading="lazy"><div><h4>Ci si diverte a tavola</h4><p>Colazioni a tema, tornei, laboratori per bambini, serate con delitto: vieni in due, in famiglia o con tutto il gruppo.</p></div></li>
+<li><img src="/_blob/d20ebb438cec213379bad0a538195500" alt="Il Passaporto del Gusto di carta consegnato alla cassa" loading="lazy"><div><h4>Torni a casa con un timbro</h4><p>Alle colazioni, al torneo e al delitto timbriamo il Passaporto del Gusto, il nostro passaporto di carta. Lo chiedi alla cassa.</p></div></li>
+</ul>
+</details>
+</div>
+</section>
+
