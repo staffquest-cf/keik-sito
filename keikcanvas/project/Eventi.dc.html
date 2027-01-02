@@ -517,7 +517,7 @@ class Component extends DCLogic {
       let d = 'M' + pts[0].x + ' ' + pts[0].y;
       for (let i = 1; i < pts.length; i++) { const a = pts[i - 1], z = pts[i], m = (z.y - a.y) * .5; d += 'C' + a.x + ' ' + (a.y + m) + ' ' + z.x + ' ' + (z.y - m) + ' ' + z.x + ' ' + z.y; }
       $('#g-ribbon').innerHTML = '<path d="' + d + '" fill="none" stroke="#EBCFE4" stroke-width="' + (sm ? 22 : 30) + '"/><path d="' + d + '" fill="none" stroke="#A5008A" stroke-width="' + (sm ? 5 : 7) + '" stroke-linecap="round" stroke-dasharray="0 ' + (sm ? 14 : 18) + '"/>';
-      $('#g-fly').innerHTML = '<g><g transform="scale(' + (sm ? .8 : 1.1) + ')"><rect x="-40" y="-15" width="80" height="30" rx="13" fill="#580259" stroke="#1B0A33" stroke-width="4"/><path d="M-30-7H22M-30 7H22" stroke="#F2DB0D" stroke-width="5" stroke-dasharray="8 5"/><circle cx="33" cy="0" r="5" fill="#FBF3E0"/></g></g>';
+      $('#g-fly').innerHTML = '<g><circle r="' + (sm ? 24 : 33) + '" fill="#F2DB0D"/><path d="' + PL + '" fill="#54005A" transform="scale(' + (sm ? 1.35 : 1.8) + ') rotate(90) translate(-11.5 -12)"/></g>';
       const path = $('#g-ribbon path'); R = { path, len: path.getTotalLength(), pl: $('#g-fly g'), S, cards, H }; kick();
     };
     const at = (y) => { let lo = 0, hi = R.len; for (let k = 0; k < 18; k++) { const m = (lo + hi) / 2; if (R.path.getPointAtLength(m).y < y) lo = m; else hi = m; } return lo; };

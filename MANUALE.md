@@ -139,5 +139,5 @@ Repository: `staffquest-cf/keik-sito` (pubblico).
 - Dal 19/11 il sito usa solo l'indirizzo completo `https://forms.pienissimo.pro/?hashform=pw2h42fpguiftebdugzkzw6g3ce2zowg&id=vLZP8Y` (dal 21/11; `MbjDTW` è il modulo serale di KEIK by Night e va SOLO nella pagina bynight) (negli attributi href con `&amp;`). Non usare più link brevi pnssm.pro.
 - Se una pagina online sembra rotta: cPanel → Imunify360 → Malware Scanner (elenco «Cleaned») e confrontare la dimensione del file online con quella del ramo keik-it.
 
-## Eventi in stile stampa (ramo `sorgente-stampa`, 2/1/2027)
-Blocco «Stile stampa» in fondo agli stili di `Eventi.dc.html`: carta, cornice e font Josefin Sans sono in `blobs/`. Le date grandi delle schede sono i campi `d1`, `d2`, `d3` di ogni evento (`when` resta per gli inviti). Il treno è in `drawLegs`. In attesa dell'ok di Elena: poi unire in `sorgente` e pubblicare con `pubprod.sh`.
+## Eventi in stile stampa (online dal 2/1/2027)
+Blocco «Stile stampa» in fondo agli stili di `Eventi.dc.html`: carta, cornice e font Josefin Sans sono in `blobs/`. Le date grandi delle schede sono i campi `d1`, `d2`, `d3` di ogni evento (`when` resta per gli inviti). Sulla ferrovia rossa viaggia l'aereo, non il treno (scelta di Elena): è in `drawLegs`.
