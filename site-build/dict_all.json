@@ -13229,30 +13229,15 @@
   "Gyoza a la plancha",
   "Gyoza à la plancha"
  ],
- "Con senape dolce.": [
-  "With sweet mustard.",
-  "Con mostaza dulce.",
-  "Avec moutarde douce."
- ],
  "Bao di carne": [
   "Meat bao",
   "Bao de carne",
   "Bao à la viande"
  ],
- "Con salsa di soia.": [
-  "With soy sauce.",
-  "Con salsa de soja.",
-  "Avec sauce soja."
- ],
  "Tamagoyaki al formaggio": [
   "Cheese tamagoyaki",
   "Tamagoyaki de queso",
   "Tamagoyaki au fromage"
- ],
- "Con salsa HoneyKara.": [
-  "With HoneyKara sauce.",
-  "Con salsa HoneyKara.",
-  "Avec sauce HoneyKara."
  ],
  "Tre assaggi, una destinazione nuova": [
   "Three bites, a new destination",
@@ -13298,5 +13283,15 @@
   "Yes: Hummus & Falafel is vegan, and on the Korea, Venezuela and Middle East board the tostones and falafel are plant-based. Ask the staff how to adapt it.",
   "Sí: Hummus & Falafel es vegano, y en la tabla de Corea, Venezuela y Oriente Medio los tostones y el falafel son vegetales. Pregunta al personal cómo adaptarla.",
   "Oui : Hummus & Falafel est vegan, et dans la planche Corée, Venezuela et Moyen-Orient les tostones et les falafels sont végétaux. Demande à l’équipe comment l’adapter."
+ ],
+ "Menu dedicato, dolce o salato": [
+  "Dedicated menu, sweet or savoury",
+  "Menú especial, dulce o salado",
+  "Menu dédié, sucré ou salé"
+ ],
+ "Menu dedicato: pancake di Rumi o dei Saja Boys": [
+  "Dedicated menu: Rumi’s or Saja Boys’ pancakes",
+  "Menú especial: pancakes de Rumi o de los Saja Boys",
+  "Menu dédié : pancakes de Rumi ou des Saja Boys"
  ]
 }
