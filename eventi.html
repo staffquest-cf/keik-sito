@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <script>if(!navigator.webdriver&&Date.now()<Date.parse('2027-01-01T00:00:00+01:00'))location.replace('eventi-dicembre.html'+location.search+location.hash);</script>
-<script>(function(){var L=['it','en','es','fr'],l=null,q=(location.search.match(/[?&]lang=([a-z]{2})/)||[])[1];if(q&&L.indexOf(q)>=0){l=q;try{localStorage.setItem('keik-lang',q)}catch(e){}}if(!l){try{l=localStorage.getItem('keik-lang')}catch(e){}if(L.indexOf(l)<0)l=null;}if(!l&&/bot|crawl|spider|slurp|lighthouse|headless/i.test(navigator.userAgent))l='it';if(!l){var n=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||'it'],f=null;for(var i=0;i<n.length;i++){var c=String(n[i]).slice(0,2).toLowerCase();if(c==='it'){f='it';break;}if(!f&&L.indexOf(c)>0)f=c;}l=f||'en';}window.__KLANG__=l;document.documentElement.lang=l;if(l!=='it')document.write('<script src="assets/i18n/'+l+'.js?v=259d9c63"><\/script>');})();</script>
+<script>(function(){var L=['it','en','es','fr'],l=null,q=(location.search.match(/[?&]lang=([a-z]{2})/)||[])[1];if(q&&L.indexOf(q)>=0){l=q;try{localStorage.setItem('keik-lang',q)}catch(e){}}if(!l){try{l=localStorage.getItem('keik-lang')}catch(e){}if(L.indexOf(l)<0)l=null;}if(!l&&/bot|crawl|spider|slurp|lighthouse|headless/i.test(navigator.userAgent))l='it';if(!l){var n=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||'it'],f=null;for(var i=0;i<n.length;i++){var c=String(n[i]).slice(0,2).toLowerCase();if(c==='it'){f='it';break;}if(!f&&L.indexOf(c)>0)f=c;}l=f||'en';}window.__KLANG__=l;document.documentElement.lang=l;if(l!=='it')document.write('<script src="assets/i18n/'+l+'.js?v=0faa195c"><\/script>');})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Eventi a Modena, gennaio 2027 · KEIK Via Canalino</title>
 <meta property="og:type" content="website">
@@ -293,6 +293,34 @@ a{color:#91007D}a:hover{color:#3B0B40}
 /* bandierina del mese, infilata nel bordo del finestrino come quelle sui piatti */
 .g-flag{position:absolute;left:-5%;bottom:-5%;width:40%;height:auto;z-index:2;transform:rotate(-7deg);transform-origin:28% 98%;filter:drop-shadow(0 6px 7px rgba(20,0,24,.4));animation:gflag 4.5s ease-in-out infinite alternate;pointer-events:none}@keyframes gflag{from{transform:rotate(-9deg)}to{transform:rotate(-4deg)}}
 @media (prefers-reduced-motion:reduce){.g-flag{animation:none}}
+
+@font-face{font-family:'Josefin Sans';font-weight:700;font-display:swap;src:url(assets/img/16d2ecf3463181d82b53434a9278927b.woff2) format('woff2')}
+/* Stile stampa: solo la parte delle tappe (#rotta) */
+#rotta{--ink:#1B0A33;--ver:#D9452F;--car:#FBF3E0}
+#rotta h2,#rotta .g-card h3{font-family:'Josefin Sans','Montserrat',sans-serif;font-weight:700;letter-spacing:-.015em}
+#rotta .g-legh h2{font-size:clamp(44px,5.6vw,78px);line-height:.98;color:#FBF3E0;text-shadow:4px 4px 0 var(--ver)}
+#rotta .g-legbg{filter:none}
+#rotta .g-leg::before{background:linear-gradient(rgba(66,0,72,.9) 0,rgba(66,0,72,.18) 22%,rgba(66,0,72,.18) 78%,rgba(66,0,72,.9))}
+#rotta .g-leg::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:url(assets/img/a194036b8b8224a0f3435ce76dfd9a6b.webp) 0 0/300px;mix-blend-mode:multiply;opacity:.55}
+/* scheda: foglio di carta con cornice a inchiostro e colore fuori registro */
+#rotta .g-card,#rotta .g-card.is-here{border-radius:0;border:10px solid transparent;border-image:url(assets/img/550671145d82ef59f17f483ada1e5e6b.webp) 24 stretch;background:var(--car) url(assets/img/a194036b8b8224a0f3435ce76dfd9a6b.webp) 0 0/300px;background-clip:border-box;background-origin:border-box;padding-bottom:0}
+#rotta .g-card{box-shadow:inset 0 0 0 0 transparent,9px 10px 0 -3px var(--ver)}
+#rotta .g-card.is-here{box-shadow:10px 11px 0 -3px var(--y)}
+#rotta .g-ph{border-radius:0;border-bottom:5px solid var(--ink)}
+#rotta .g-card h3{font-size:clamp(31px,3.2vw,42px);line-height:1;padding-top:.08em}
+#rotta .g-date{display:flex;align-items:center;gap:14px;line-height:1.15;font-size:18px}
+#rotta .g-date b{font:700 78px/.8 'Josefin Sans',sans-serif;letter-spacing:-.03em;color:#C9301C;white-space:nowrap;flex:none;padding-top:.14em}
+#rotta .g-date.is-two b{font-size:60px}
+#rotta .g-card li::before{background:var(--ver);border-radius:0;transform:rotate(45deg);width:8px;height:8px}
+#rotta .g-deal b{font-family:'Josefin Sans',sans-serif;font-size:40px;padding-top:.12em}
+#rotta .g-deal em{border-radius:0;border:2px solid var(--ink)}
+#rotta .g-card .g-btn{border-radius:0;border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink);background-image:url(assets/img/a194036b8b8224a0f3435ce76dfd9a6b.webp);background-size:300px;background-blend-mode:multiply}
+#rotta .g-card .g-btn:active{transform:translate(4px,4px);box-shadow:1px 1px 0 var(--ink)}
+#rotta .g-tenda{background:transparent;border-radius:0;border-color:var(--ink)}
+/* la linea diventa la ferrovia rossa della mappa */
+#rotta .g-ribbon path:first-of-type{stroke:#E23A1E;stroke-width:20;filter:drop-shadow(0 0 0 var(--ink))}
+#rotta .g-ribbon path:last-of-type{stroke:#FBF3E0;stroke-width:12;stroke-linecap:butt;stroke-dasharray:5 15}
+@media(max-width:959px){#rotta .g-ribbon path:first-of-type{stroke-width:15}#rotta .g-ribbon path:last-of-type{stroke-width:9;stroke-dasharray:4 11}#rotta .g-card{box-shadow:6px 7px 0 -3px var(--ver)}#rotta .g-date{font-size:16px;gap:11px}#rotta .g-date b{font-size:64px}#rotta .g-date.is-two{flex-direction:column;align-items:flex-start;gap:8px}#rotta .g-date.is-two b{font-size:58px}}
 </style>
 </head>
 <body>
@@ -362,21 +390,21 @@ a{color:#91007D}a:hover{color:#3B0B40}
 
 
 <div id="rotta">
-<svg class="g-ribbon" id="g-ribbon" aria-hidden="true"><path d="M720 -10C720 139.75 760 139.75 760 289.5C760 489.75 680 489.75 680 690C680 1125.25 760 1125.25 760 1560.5C760 1760.5 680 1760.5 680 1960.5C680 2409.25 760 2409.25 760 2858C760 3048.5 680 3048.5 680 3239C680 3649.5859375 720 3649.5859375 720 4060.171875" fill="none" stroke="#EBCFE4" stroke-width="30"></path><path d="M720 -10C720 139.75 760 139.75 760 289.5C760 489.75 680 489.75 680 690C680 1125.25 760 1125.25 760 1560.5C760 1760.5 680 1760.5 680 1960.5C680 2409.25 760 2409.25 760 2858C760 3048.5 680 3048.5 680 3239C680 3649.5859375 720 3649.5859375 720 4060.171875" fill="none" stroke="#A5008A" stroke-width="7" stroke-linecap="round" stroke-dasharray="0 18"></path></svg><svg class="g-fly" id="g-fly" aria-hidden="true"><g transform="translate(720.7632446289062 23.99387550354004) rotate(87.29402187069708)"><circle r="33" fill="#F2DB0D"></circle><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z" fill="#54005A" transform="scale(1.8) rotate(90) translate(-11.5 -12)"></path></g></svg>
+<svg class="g-ribbon" id="g-ribbon" aria-hidden="true"><path d="M720 -10C720 139.75 760 139.75 760 289.5C760 489.75 660 489.75 660 690C660 1175.25 760 1175.25 760 1660.5C760 1860.5 660 1860.5 660 2060.5C660 2554.25 760 2554.25 760 3048C760 3238.5 660 3238.5 660 3429C660 3884.9453125 720 3884.9453125 720 4340.890625" fill="none" stroke="#EBCFE4" stroke-width="30"></path><path d="M720 -10C720 139.75 760 139.75 760 289.5C760 489.75 660 489.75 660 690C660 1175.25 760 1175.25 760 1660.5C760 1860.5 660 1860.5 660 2060.5C660 2554.25 760 2554.25 760 3048C760 3238.5 660 3238.5 660 3429C660 3884.9453125 720 3884.9453125 720 4340.890625" fill="none" stroke="#A5008A" stroke-width="7" stroke-linecap="round" stroke-dasharray="0 18"></path></svg><svg class="g-fly" id="g-fly" aria-hidden="true"><g transform="translate(720.7632446289062 23.993806838989258) rotate(87.29343963610602)"><circle r="33" fill="#F2DB0D"></circle><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z" fill="#54005A" transform="scale(1.8) rotate(90) translate(-11.5 -12)"></path></g></svg>
 
 <section class="g-leg">
-<img class="g-legbg" src="assets/img/1052df8078b2425597a48b937cead26a-960.webp" alt="" loading="lazy" srcset="assets/img/1052df8078b2425597a48b937cead26a-240.webp 240w, assets/img/1052df8078b2425597a48b937cead26a-480.webp 480w, assets/img/1052df8078b2425597a48b937cead26a-720.webp 720w, assets/img/1052df8078b2425597a48b937cead26a-960.webp 960w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="1066" height="800" decoding="async" data-kki="">
+<img class="g-legbg" src="assets/img/642a003791b6a476345c42ccad718c8d.webp" alt="" loading="lazy">
 <div class="g-wrap">
 <div class="g-legh"><p class="g-dates">Dal 7 al 14 gennaio</p>
 <h2>Si parte da Modena.</h2></div>
 
 <article id="tagliere" class="g-card">
 <img class="g-stamp" src="assets/img/52cd9458ff72f9d78f85c47301d938a6.webp" alt="Timbro KEIK Modena, Partenza" width="460" height="457" loading="lazy">
-<img class="g-ph" src="assets/img/5cc5e29142cd878673ffbd5dba999595-960.webp" alt="Illustrazione in stile manifesto di viaggio giapponese: il monte Fuji davanti a un grande sole rosso, un treno e un tagliere con 3 gyoza, 2 bao, 4 tamagoyaki e un calice" loading="lazy" srcset="assets/img/5cc5e29142cd878673ffbd5dba999595-480.webp 480w, assets/img/5cc5e29142cd878673ffbd5dba999595-960.webp 960w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="1280" height="760" decoding="async" data-kki="">
+<img class="g-ph" src="assets/img/5337a2baa9325c11d90ee53cee3a0efe-960.webp" alt="Illustrazione in stile stampa giapponese anni Trenta: un tagliere con 3 gyoza, 2 bao, 4 tamagoyaki e un calice, davanti al Fuji" loading="lazy" srcset="assets/img/5337a2baa9325c11d90ee53cee3a0efe-480.webp 480w, assets/img/5337a2baa9325c11d90ee53cee3a0efe-960.webp 960w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="1280" height="760" decoding="async" data-kki="">
 
 <div class="g-body">
+<p class="g-date is-two"><b>Dal 7/1</b><span>Giovedì, venerdì<br>e sabato dalle 19</span></p>
 <h3>Tagliere World Tour: Japan</h3>
-<p class="g-date">Giovedì, venerdì e sabato dalle 19, dal 7 gennaio</p>
 <p>Tre specialità giapponesi e un drink a scelta, da condividere senza fretta.</p>
 <ul><li>Gyoza alla piastra, bao di carne e tamagoyaki al formaggio</li><li>12,90 € con il Passaporto Fidelity</li></ul>
 <p class="g-deal"><b>14,90 €</b><span>a persona, drink incluso</span></p>
@@ -393,11 +421,11 @@ a{color:#91007D}a:hover{color:#3B0B40}
 
 <article id="chef" class="g-card g-flip">
 <img class="g-stamp" src="assets/img/1026ce553522d1a9d8e595191a0cbfa5.webp" alt="Timbro KEIK Modena, Little Chef" width="460" height="460" loading="lazy">
-<img class="g-ph" src="assets/img/dd91ce478d4c0242b7c8e58618535c91-960.webp" alt="Locandina Kids &amp; Us: Little Chef, Let’s cook in English, con un grande cupcake colorato" loading="lazy" srcset="assets/img/dd91ce478d4c0242b7c8e58618535c91-480.webp 480w, assets/img/dd91ce478d4c0242b7c8e58618535c91-960.webp 960w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="1280" height="760" decoding="async" data-kki="">
+<img class="g-ph" src="assets/img/4ad1c236ec7cb2e232f0888886541f22-960.webp" alt="Illustrazione in stile stampa: biscotti decorati e sac à poche davanti a una casetta di biscotti nella neve" loading="lazy" srcset="assets/img/4ad1c236ec7cb2e232f0888886541f22-480.webp 480w, assets/img/4ad1c236ec7cb2e232f0888886541f22-960.webp 960w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="1280" height="760" decoding="async" data-kki="">
 
 <div class="g-body">
+<p class="g-date"><b>14</b><span>Giovedì<br>gennaio, ore 18</span></p>
 <h3>Little Chef: lab di decorazione biscotti</h3>
-<p class="g-date">Giovedì 14 gennaio, ore 18</p>
 <p>Un pomeriggio dolce come la neve: si decorano biscotti a tema invernale, tutto in inglese, con la scuola Kids &amp; Us.</p>
 <ul><li>Per bambini nati dal 2019 al 2023</li><li>Da Kids &amp; Us, viale IV Novembre 6</li></ul>
 <p class="g-deal"><b>20 €</b><span>a bambino</span></p>
@@ -416,18 +444,18 @@ a{color:#91007D}a:hover{color:#3B0B40}
 </section>
 
 <section class="g-leg">
-<img class="g-legbg" src="assets/img/5121c028a87009618c614799b2b94269-960.webp" alt="" loading="lazy" srcset="assets/img/5121c028a87009618c614799b2b94269-480.webp 480w, assets/img/5121c028a87009618c614799b2b94269-960.webp 960w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="1536" height="1106" decoding="async" data-kki="">
+<img class="g-legbg" src="assets/img/5f331a6e5e076a61ea0363ca57e9a693.webp" alt="" loading="lazy">
 <div class="g-wrap">
 <div class="g-legh"><p class="g-dates">Dal 15 al 22 gennaio</p>
 <h2>Poi si prende quota.</h2></div>
 
 <article id="sushi" class="g-card">
 <img class="g-stamp" src="assets/img/940759fa475b4a58c1188d85a0fc5020.webp" alt="Timbro KEIK Modena, Sushi Go" width="460" height="458" loading="lazy">
-<img class="g-ph" src="assets/img/ff504f783373e9edd67558de37214e35-960.webp" alt="Illustrazione in stile manifesto di viaggio giapponese: due mani con cinque carte da gioco con il sushi, in una via di Tokyo con le lanterne rosse" loading="lazy" srcset="assets/img/ff504f783373e9edd67558de37214e35-480.webp 480w, assets/img/ff504f783373e9edd67558de37214e35-960.webp 960w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="1280" height="760" decoding="async" data-kki="">
+<img class="g-ph" src="assets/img/0dacc91f1b866d8c4da3c40423c755b9-960.webp" alt="Illustrazione in stile stampa: due mani con cinque carte con il sushi, davanti al mare" loading="lazy" srcset="assets/img/0dacc91f1b866d8c4da3c40423c755b9-480.webp 480w, assets/img/0dacc91f1b866d8c4da3c40423c755b9-960.webp 960w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="1280" height="760" decoding="async" data-kki="">
 
 <div class="g-body">
+<p class="g-date is-two"><b>15 e 22</b><span>Venerdì<br>gennaio, dalle 19</span></p>
 <h3>Torneo di Sushi Go!</h3>
-<p class="g-date">Venerdì 15 e 22 gennaio, dalle 19:00</p>
 <p>Carte in mano, bacchette pronte: pesca i piatti migliori prima che lo faccia chi ti siede accanto.</p>
 <ul><li>Ogni sera in palio una gift card KEIK da 25 €</li><li>Vieni anche da solo: i gruppi li formiamo noi</li></ul>
 <p class="g-deal"><b>10 €</b><span>con spritz o analcolico</span><em>Solo 16 posti</em></p>
@@ -444,11 +472,11 @@ a{color:#91007D}a:hover{color:#3B0B40}
 
 <article id="mamma" class="g-card g-flip">
 <img class="g-stamp" src="assets/img/764dfac66205fbb7a15aa91e7317fa36.webp" alt="Timbro KEIK Modena, Colazione USA" width="460" height="457" loading="lazy">
-<img class="g-ph" src="assets/img/1ee9169b7b0232b4a2150509cf84a316-960.webp" alt="Illustrazione in stile manifesto di viaggio: mamma e figlia viste di spalle in una caffetteria, con due caffè fumanti e un cupcake, davanti a un paesino innevato con il gazebo" loading="lazy" srcset="assets/img/1ee9169b7b0232b4a2150509cf84a316-480.webp 480w, assets/img/1ee9169b7b0232b4a2150509cf84a316-960.webp 960w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="1280" height="760" decoding="async" data-kki="">
+<img class="g-ph" src="assets/img/5236b43a69053f53b99f037171746bc1-960.webp" alt="Illustrazione in stile stampa: mamma e figlia di spalle alla finestra di un caffè, davanti a un paesino innevato con il gazebo" loading="lazy" srcset="assets/img/5236b43a69053f53b99f037171746bc1-480.webp 480w, assets/img/5236b43a69053f53b99f037171746bc1-960.webp 960w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="1280" height="760" decoding="async" data-kki="">
 <p class="g-off"><span>Tappa</span> <b>fuori</b> <span>percorso</span></p>
 <div class="g-body">
+<p class="g-date"><b>16</b><span>Sabato<br>gennaio, 9:00–10:30</span></p>
 <h3>Colazione Una mamma per amica</h3>
-<p class="g-date">Sabato 16 gennaio, 9:00–10:30</p>
 <p>Un paesino americano sotto la neve, caffè e chiacchiere con mamma, figlia o l’amica di sempre.</p>
 <ul><li>Menu dedicato, dolce o salato</li><li>Camicia a quadri e cappellino? Con la tua consumazione il cupcake è in omaggio</li></ul>
 <p class="g-deal"><b>Da 8,90 €</b><span>a piatto, bevande a parte</span></p>
@@ -467,18 +495,18 @@ a{color:#91007D}a:hover{color:#3B0B40}
 </section>
 
 <section class="g-leg">
-<img class="g-legbg" src="assets/img/335ba7f6638144b36d70efb0986ee7b7-960.webp" alt="" loading="lazy" srcset="assets/img/335ba7f6638144b36d70efb0986ee7b7-240.webp 240w, assets/img/335ba7f6638144b36d70efb0986ee7b7-480.webp 480w, assets/img/335ba7f6638144b36d70efb0986ee7b7-720.webp 720w, assets/img/335ba7f6638144b36d70efb0986ee7b7-960.webp 960w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="1100" height="1651" decoding="async" data-kki="">
+<img class="g-legbg" src="assets/img/ff4ed93778841b8aafca5f98219996e4.webp" alt="" loading="lazy">
 <div class="g-wrap">
 <div class="g-legh"><p class="g-dates">Dal 23 al 28 gennaio</p>
 <h2>E si va lontano.</h2></div>
 
 <article id="kpop" class="g-card">
 <img class="g-stamp" src="assets/img/36cfb15c32a8f018fdb51c9ee7fba4ad.webp" alt="Timbro KEIK Modena, Seoul" width="460" height="460" loading="lazy">
-<img class="g-ph" src="assets/img/05e7f04d49512a61d3b44ed1d2200af9-960.webp" alt="Illustrazione in stile manifesto di viaggio: la silhouette di uno spirito del folklore coreano davanti alla luna, sopra i tetti di Seoul, con luci da concerto e bastoncini luminosi" loading="lazy" srcset="assets/img/05e7f04d49512a61d3b44ed1d2200af9-480.webp 480w, assets/img/05e7f04d49512a61d3b44ed1d2200af9-960.webp 960w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="1280" height="760" decoding="async" data-kki="">
+<img class="g-ph" src="assets/img/608f9a1a019548754f8e874b238fe8d4-960.webp" alt="Illustrazione in stile stampa: un grande microfono davanti alla luna, con la torre di Seoul e le luci del pubblico" loading="lazy" srcset="assets/img/608f9a1a019548754f8e874b238fe8d4-480.webp 480w, assets/img/608f9a1a019548754f8e874b238fe8d4-960.webp 960w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="1280" height="760" decoding="async" data-kki="">
 <p class="g-off"><span>Tappa</span> <b>fuori</b> <span>percorso</span></p>
 <div class="g-body">
+<p class="g-date"><b>23</b><span>Sabato<br>gennaio, 9:00–10:30</span></p>
 <h3>Colazione KPop Demon Hunters</h3>
-<p class="g-date">Sabato 23 gennaio, 9:00–10:30</p>
 <p>Deviazione a Seoul con tutta la famiglia, ispirata al film che i vostri figli (e voi) sapete a memoria.</p>
 <ul><li>Menu dedicato: pancake di Rumi o dei Saja Boys</li><li>Playlist del film e quiz speciale al tavolo</li></ul>
 <p class="g-deal"><b>8,90 €</b><span>a piatto, bevande a parte</span></p>
@@ -495,11 +523,11 @@ a{color:#91007D}a:hover{color:#3B0B40}
 
 <article id="delitto" class="g-card g-flip">
 <img class="g-stamp" src="assets/img/dad9038318bb1b2dea4a85cf701f9a16.webp" alt="Timbro KEIK Modena, Tokyo Express" width="460" height="347" loading="lazy">
-<img class="g-ph" src="assets/img/76b5e9ab8fdc24942a5f2a0c7e70f367-960.webp" alt="Illustrazione in stile manifesto di viaggio giapponese: un treno di notte davanti al monte Fuji, una sagoma al finestrino, una lente e un biglietto strappato" loading="lazy" srcset="assets/img/76b5e9ab8fdc24942a5f2a0c7e70f367-480.webp 480w, assets/img/76b5e9ab8fdc24942a5f2a0c7e70f367-960.webp 960w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="1280" height="760" decoding="async" data-kki="">
+<img class="g-ph" src="assets/img/ec4296d9bee33c438855f88abaeb1cb9-960.webp" alt="Illustrazione in stile stampa: un treno viola di notte davanti al Fuji, una sagoma al finestrino, una lente e un biglietto" loading="lazy" srcset="assets/img/ec4296d9bee33c438855f88abaeb1cb9-480.webp 480w, assets/img/ec4296d9bee33c438855f88abaeb1cb9-960.webp 960w" sizes="(max-width: 700px) calc(100vw - 32px), 50vw" width="1280" height="760" decoding="async" data-kki="">
 
 <div class="g-body">
+<p class="g-date"><b>28</b><span>Giovedì<br>gennaio, 19:30–22:00</span></p>
 <h3>Delitto sul Tokyo Express</h3>
-<p class="g-date">Giovedì 28 gennaio, 19:30–22:00</p>
 <p>Un treno notturno, un colpevole a bordo: ogni tavolo indaga e nessuno deve recitare.</p>
 <ul><li>Apericena in quattro atti, tra un assaggio e l’altro</li><li>Si prenota per tavoli da almeno 4 persone</li></ul>
 <p class="g-deal"><b>25 €</b><span>a persona, apericena e un drink inclusi</span><em>Solo 20 posti</em></p>
@@ -695,8 +723,8 @@ a{color:#91007D}a:hover{color:#3B0B40}
 <img class="g-ph" src="{{s.img}}" alt="{{s.alt}}" loading="lazy">
 <sc-if value="{{s.off}}" hint-placeholder-val="{{ false }}"><p class="g-off"><span>Tappa</span> <b>fuori</b> <span>percorso</span></p></sc-if>
 <div class="g-body">
+<p class="{{s.dateCls}}"><b>{{s.d1}}</b><span>{{s.d2}}<br>{{s.d3}}</span></p>
 <h3>{{s.title}}</h3>
-<p class="g-date">{{s.when}}</p>
 <p>{{s.text}}</p>
 <ul><sc-for list="{{s.facts}}" as="f" hint-placeholder-count="3"><li>{{f.t}}</li></sc-for></ul>
 <sc-if value="{{s.deal}}" hint-placeholder-val="{{ true }}"><p class="g-deal"><sc-if value="{{s.price}}" hint-placeholder-val="{{ true }}"><b>{{s.price}}</b></sc-if><sc-if value="{{s.pnote}}" hint-placeholder-val="{{ true }}"><span>{{s.pnote}}</span></sc-if><sc-if value="{{s.seats}}" hint-placeholder-val="{{ false }}"><em>{{s.seats}}</em></sc-if></p></sc-if>
@@ -818,30 +846,30 @@ class Component extends DCLogic {
   forms() { return { tagliere: 'MbjDTW', chef: 'hqE9C7', sushi: 'M2kmtO', mamma: 'S88eUH', kpop: 'rAcK9o', delitto: 'rdkNBI' }; }
   data() {
     return [
-      { id: 'tagliere', always: true, first: '2027-01-07', last: '2027-01-30', stamp: 'assets/img/52cd9458ff72f9d78f85c47301d938a6.webp', sh: 457, stampAlt: 'Timbro KEIK Modena, Partenza', mapWhen: 'Dal 7/1', mapTitle: 'World Tour: Japan', title: 'Tagliere World Tour: Japan', when: 'Giovedì, venerdì e sabato dalle 19, dal 7 gennaio',
+      { id: 'tagliere', d1: 'Dal 7/1', d2: 'Giovedì, venerdì', d3: 'e sabato dalle 19', always: true, first: '2027-01-07', last: '2027-01-30', stamp: 'assets/img/52cd9458ff72f9d78f85c47301d938a6.webp', sh: 457, stampAlt: 'Timbro KEIK Modena, Partenza', mapWhen: 'Dal 7/1', mapTitle: 'World Tour: Japan', title: 'Tagliere World Tour: Japan', when: 'Giovedì, venerdì e sabato dalle 19, dal 7 gennaio',
         text: 'Tre specialità giapponesi e un drink a scelta, da condividere senza fretta.',
         facts: ['Gyoza alla piastra, bao di carne e tamagoyaki al formaggio', '12,90 € con il Passaporto Fidelity'], price: '14,90 €', pnote: 'a persona, drink incluso',
-        img: 'assets/img/5cc5e29142cd878673ffbd5dba999595.webp', alt: 'Illustrazione in stile manifesto di viaggio giapponese: il monte Fuji davanti a un grande sole rosso, un treno e un tagliere con 3 gyoza, 2 bao, 4 tamagoyaki e un calice', cta: 'Prenota la serata' },
-      { id: 'chef', days: ['2027-01-14'], stamp: 'assets/img/1026ce553522d1a9d8e595191a0cbfa5.webp', sh: 460, stampAlt: 'Timbro KEIK Modena, Little Chef', mapWhen: 'Gio 14/1', mapTitle: 'Little Chef', title: 'Little Chef: lab di decorazione biscotti', when: 'Giovedì 14 gennaio, ore 18',
+        img: 'assets/img/5337a2baa9325c11d90ee53cee3a0efe.webp', alt: 'Illustrazione in stile stampa giapponese anni Trenta: un tagliere con 3 gyoza, 2 bao, 4 tamagoyaki e un calice, davanti al Fuji', cta: 'Prenota la serata' },
+      { id: 'chef', d1: '14', d2: 'Giovedì', d3: 'gennaio, ore 18', days: ['2027-01-14'], stamp: 'assets/img/1026ce553522d1a9d8e595191a0cbfa5.webp', sh: 460, stampAlt: 'Timbro KEIK Modena, Little Chef', mapWhen: 'Gio 14/1', mapTitle: 'Little Chef', title: 'Little Chef: lab di decorazione biscotti', when: 'Giovedì 14 gennaio, ore 18',
         text: 'Un pomeriggio dolce come la neve: si decorano biscotti a tema invernale, tutto in inglese, con la scuola Kids & Us.',
         facts: ['Per bambini nati dal 2019 al 2023', 'Da Kids & Us, viale IV Novembre 6'], price: '20 €', pnote: 'a bambino',
-        img: 'assets/img/dd91ce478d4c0242b7c8e58618535c91.webp', alt: 'Locandina Kids & Us: Little Chef, Let’s cook in English, con un grande cupcake colorato', cta: 'Prenota il laboratorio', code: 'KID', dest: 'Kids & Us', time: '18:00', gate: 'Viale IV Novembre 6' },
-      { id: 'sushi', days: ['2027-01-15', '2027-01-22'], stamp: 'assets/img/940759fa475b4a58c1188d85a0fc5020.webp', sh: 458, stampAlt: 'Timbro KEIK Modena, Sushi Go', mapWhen: 'Ven 15 e 22/1', mapTitle: 'Torneo di Sushi Go!', title: 'Torneo di Sushi Go!', when: 'Venerdì 15 e 22 gennaio, dalle 19:00',
+        img: 'assets/img/4ad1c236ec7cb2e232f0888886541f22.webp', alt: 'Illustrazione in stile stampa: biscotti decorati e sac à poche davanti a una casetta di biscotti nella neve', cta: 'Prenota il laboratorio', code: 'KID', dest: 'Kids & Us', time: '18:00', gate: 'Viale IV Novembre 6' },
+      { id: 'sushi', d1: '15 e 22', d2: 'Venerdì', d3: 'gennaio, dalle 19', days: ['2027-01-15', '2027-01-22'], stamp: 'assets/img/940759fa475b4a58c1188d85a0fc5020.webp', sh: 458, stampAlt: 'Timbro KEIK Modena, Sushi Go', mapWhen: 'Ven 15 e 22/1', mapTitle: 'Torneo di Sushi Go!', title: 'Torneo di Sushi Go!', when: 'Venerdì 15 e 22 gennaio, dalle 19:00',
         text: 'Carte in mano, bacchette pronte: pesca i piatti migliori prima che lo faccia chi ti siede accanto.',
         facts: ['Ogni sera in palio una gift card KEIK da 25 €', 'Vieni anche da solo: i gruppi li formiamo noi'], price: '10 €', pnote: 'con spritz o analcolico', seats: 'Solo 16 posti', inv: true,
-        img: 'assets/img/ff504f783373e9edd67558de37214e35.webp', alt: 'Illustrazione in stile manifesto di viaggio giapponese: due mani con cinque carte da gioco con il sushi, in una via di Tokyo con le lanterne rosse', cta: 'Iscriviti al torneo', code: 'HND', dest: 'Tokyo', time: '19:00' },
-      { id: 'mamma', days: ['2027-01-16'], stamp: 'assets/img/764dfac66205fbb7a15aa91e7317fa36.webp', sh: 457, stampAlt: 'Timbro KEIK Modena, Colazione USA', mapWhen: 'Sab 16/1', mapTitle: 'Una mamma per amica', title: 'Colazione Una mamma per amica', when: 'Sabato 16 gennaio, 9:00–10:30',
+        img: 'assets/img/0dacc91f1b866d8c4da3c40423c755b9.webp', alt: 'Illustrazione in stile stampa: due mani con cinque carte con il sushi, davanti al mare', cta: 'Iscriviti al torneo', code: 'HND', dest: 'Tokyo', time: '19:00' },
+      { id: 'mamma', d1: '16', d2: 'Sabato', d3: 'gennaio, 9:00–10:30', days: ['2027-01-16'], stamp: 'assets/img/764dfac66205fbb7a15aa91e7317fa36.webp', sh: 457, stampAlt: 'Timbro KEIK Modena, Colazione USA', mapWhen: 'Sab 16/1', mapTitle: 'Una mamma per amica', title: 'Colazione Una mamma per amica', when: 'Sabato 16 gennaio, 9:00–10:30',
         text: 'Un paesino americano sotto la neve, caffè e chiacchiere con mamma, figlia o l’amica di sempre.',
         facts: ['Menu dedicato, dolce o salato', 'Camicia a quadri e cappellino? Con la tua consumazione il cupcake è in omaggio'], price: 'Da 8,90 €', pnote: 'a piatto, bevande a parte',
-        img: 'assets/img/1ee9169b7b0232b4a2150509cf84a316.webp', alt: 'Illustrazione in stile manifesto di viaggio: mamma e figlia viste di spalle in una caffetteria, con due caffè fumanti e un cupcake, davanti a un paesino innevato con il gazebo', cta: 'Prenota la colazione', code: 'USA', dest: 'Stati Uniti', time: '9:00' },
-      { id: 'kpop', days: ['2027-01-23'], stamp: 'assets/img/36cfb15c32a8f018fdb51c9ee7fba4ad.webp', sh: 460, stampAlt: 'Timbro KEIK Modena, Seoul', mapWhen: 'Sab 23/1', mapTitle: 'KPop Demon Hunters', title: 'Colazione KPop Demon Hunters', when: 'Sabato 23 gennaio, 9:00–10:30',
+        img: 'assets/img/5236b43a69053f53b99f037171746bc1.webp', alt: 'Illustrazione in stile stampa: mamma e figlia di spalle alla finestra di un caffè, davanti a un paesino innevato con il gazebo', cta: 'Prenota la colazione', code: 'USA', dest: 'Stati Uniti', time: '9:00' },
+      { id: 'kpop', d1: '23', d2: 'Sabato', d3: 'gennaio, 9:00–10:30', days: ['2027-01-23'], stamp: 'assets/img/36cfb15c32a8f018fdb51c9ee7fba4ad.webp', sh: 460, stampAlt: 'Timbro KEIK Modena, Seoul', mapWhen: 'Sab 23/1', mapTitle: 'KPop Demon Hunters', title: 'Colazione KPop Demon Hunters', when: 'Sabato 23 gennaio, 9:00–10:30',
         text: 'Deviazione a Seoul con tutta la famiglia, ispirata al film che i vostri figli (e voi) sapete a memoria.',
         facts: ['Menu dedicato: pancake di Rumi o dei Saja Boys', 'Playlist del film e quiz speciale al tavolo'], price: '8,90 €', pnote: 'a piatto, bevande a parte',
-        img: 'assets/img/05e7f04d49512a61d3b44ed1d2200af9.webp', alt: 'Illustrazione in stile manifesto di viaggio: la silhouette di uno spirito del folklore coreano davanti alla luna, sopra i tetti di Seoul, con luci da concerto e bastoncini luminosi', cta: 'Prenota la colazione', code: 'ICN', dest: 'Seoul', time: '9:00' },
-      { id: 'delitto', days: ['2027-01-28'], stamp: 'assets/img/dad9038318bb1b2dea4a85cf701f9a16.webp', sh: 347, stampAlt: 'Timbro KEIK Modena, Tokyo Express', mapWhen: 'Gio 28/1', mapTitle: 'Delitto sul Tokyo Express', title: 'Delitto sul Tokyo Express', when: 'Giovedì 28 gennaio, 19:30–22:00',
+        img: 'assets/img/608f9a1a019548754f8e874b238fe8d4.webp', alt: 'Illustrazione in stile stampa: un grande microfono davanti alla luna, con la torre di Seoul e le luci del pubblico', cta: 'Prenota la colazione', code: 'ICN', dest: 'Seoul', time: '9:00' },
+      { id: 'delitto', d1: '28', d2: 'Giovedì', d3: 'gennaio, 19:30–22:00', days: ['2027-01-28'], stamp: 'assets/img/dad9038318bb1b2dea4a85cf701f9a16.webp', sh: 347, stampAlt: 'Timbro KEIK Modena, Tokyo Express', mapWhen: 'Gio 28/1', mapTitle: 'Delitto sul Tokyo Express', title: 'Delitto sul Tokyo Express', when: 'Giovedì 28 gennaio, 19:30–22:00',
         text: 'Un treno notturno, un colpevole a bordo: ogni tavolo indaga e nessuno deve recitare.',
         facts: ['Apericena in quattro atti, tra un assaggio e l’altro', 'Si prenota per tavoli da almeno 4 persone'], price: '25 €', pnote: 'a persona, apericena e un drink inclusi', seats: 'Solo 20 posti', inv: true,
-        img: 'assets/img/76b5e9ab8fdc24942a5f2a0c7e70f367.webp', alt: 'Illustrazione in stile manifesto di viaggio giapponese: un treno di notte davanti al monte Fuji, una sagoma al finestrino, una lente e un biglietto strappato', cta: 'Prenota il tuo tavolo', code: 'TKX', dest: 'Tokyo Express', time: '19:30' }
+        img: 'assets/img/ec4296d9bee33c438855f88abaeb1cb9.webp', alt: 'Illustrazione in stile stampa: un treno viola di notte davanti al Fuji, una sagoma al finestrino, una lente e un biglietto', cta: 'Prenota il tuo tavolo', code: 'TKX', dest: 'Tokyo Express', time: '19:30' }
     ];
   }
   renderVals() {
@@ -856,7 +884,7 @@ class Component extends DCLogic {
       if (e.past) { e.cta = 'Già partito: scrivici'; e.href2 = 'https://wa.me/393534732354'; e.ev = ''; }
       e.facts = e.facts.map((t) => ({ t })); e.todo = e.todo || ''; ['price', 'pnote', 'seats'].forEach((k) => { e[k] = e.past ? '' : e[k] || ''; }); e.deal = !!(e.price || e.seats); e.inv = !!e.inv && !e.past; e.off = e.id === 'mamma' || e.id === 'kpop';
       e.invite = 'https://wa.me/?text=' + encodeURIComponent('Vieni con me da KEIK? ' + e.title + ', ' + e.when.charAt(0).toLowerCase() + e.when.slice(1) + '. https://keik.it/eventi.html#' + e.id);
-      e.fid = 'modulo-' + e.id;
+      e.fid = 'modulo-' + e.id; e.dateCls = 'g-date' + (e.d1.length > 3 ? ' is-two' : '');
       e.form = 'https://forms.pienissimo.pro/?hashform=pw2h42fpguiftebdugzkzw6g3ce2zowg&id=' + (F[e.id] || 'vLZP8Y');
       e.wa = 'https://wa.me/393534732354?text=' + encodeURIComponent('Ciao KEIK! Vorrei prenotare: ' + e.title + ', ' + e.when.charAt(0).toLowerCase() + e.when.slice(1));
     });
@@ -867,9 +895,9 @@ class Component extends DCLogic {
     rows.sort((a, b) => a.iso.localeCompare(b.iso));
     const next = rows.find((r) => !r.past);
     const legs = [
-      { dates: 'Dal 7 al 14 gennaio', title: 'Si parte da Modena.', bg: 'assets/img/1052df8078b2425597a48b937cead26a.jpg', stops: D.slice(0, 2) },
-      { dates: 'Dal 15 al 22 gennaio', title: 'Poi si prende quota.', bg: 'assets/img/5121c028a87009618c614799b2b94269.jpg', stops: D.slice(2, 4) },
-      { dates: 'Dal 23 al 28 gennaio', title: 'E si va lontano.', bg: 'assets/img/335ba7f6638144b36d70efb0986ee7b7.jpg', stops: D.slice(4, 6) }];
+      { dates: 'Dal 7 al 14 gennaio', title: 'Si parte da Modena.', bg: 'assets/img/642a003791b6a476345c42ccad718c8d.webp', stops: D.slice(0, 2) },
+      { dates: 'Dal 15 al 22 gennaio', title: 'Poi si prende quota.', bg: 'assets/img/5f331a6e5e076a61ea0363ca57e9a693.webp', stops: D.slice(2, 4) },
+      { dates: 'Dal 23 al 28 gennaio', title: 'E si va lontano.', bg: 'assets/img/ff4ed93778841b8aafca5f98219996e4.webp', stops: D.slice(4, 6) }];
     const past = [
       { name: 'Corea', text: 'Gimbap, mandu e pancake al kimchi, senza prendere l’aereo.', img: 'assets/img/1fe9d0c6847acb77f5e263b00f1b1abc.jpg', alt: 'Il piatto coreano di KEIK con gimbap, mandu e la bandierina della Corea', pos: 'center' },
       { name: 'Messico', text: 'Un vassoio di nachos grande quanto il tavolo. E qualcuno che lo guarda così.', img: 'assets/img/0fc840776f0103b60cc67409e57b623c.jpg', alt: 'Una ragazza con occhiali a cuore e cappellino KEIK regge un enorme vassoio di nachos', pos: 'center 40%' },
@@ -1021,7 +1049,7 @@ class Component extends DCLogic {
 </script>
 <script>window.__DC_PROPS__ = {};window.__DC_OVERRIDE__ = {};</script>
 <script src="assets/js/morphdom.min.js?v=0b337db4"></script>
-<script src="assets/js/kimg.js?v=1de9271e"></script>
+<script src="assets/js/kimg.js?v=c59924f5"></script>
 <script src="assets/js/keik-dc.js?v=90af8532"></script>
 <script src="assets/js/kk-track.js?v=e71e7986"></script>
 <script>/* KK-HIDE: su iPhone la barra Prenota si nasconde scorrendo giù (Safari 26 la copre) e riappare scorrendo su */(function(){var y=0,d=document.documentElement;addEventListener("scroll",function(){var n=scrollY;if(Math.abs(n-y)<8)return;d.classList.toggle("kk-down",n>y&&n>160);y=n;},{passive:true});})();</script>
